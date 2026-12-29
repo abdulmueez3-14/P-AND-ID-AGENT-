@@ -1,0 +1,801 @@
+source,drawing,trial,task,class,supported,reason
+Dataset PID,109,0,real,general,1,unique visible contact with incoming line
+Dataset PID,109,0,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,109,0,other,general,0,occupied or ambiguous port
+Dataset PID,109,0,existing,general,0,occupied or ambiguous port
+Dataset PID,109,0,erased,general,0,insufficient port or symbol evidence
+Dataset PID,109,1,real,arrow,1,unique visible contact with incoming line
+Dataset PID,109,1,wrong_type,arrow,0,only solid attachment addition supported
+Dataset PID,109,1,other,arrow,0,occupied or ambiguous port
+Dataset PID,109,1,existing,arrow,0,occupied or ambiguous port
+Dataset PID,109,1,erased,arrow,0,insufficient port or symbol evidence
+Dataset PID,109,2,real,arrow,1,unique visible contact with incoming line
+Dataset PID,109,2,wrong_type,arrow,0,only solid attachment addition supported
+Dataset PID,109,2,other,arrow,0,occupied or ambiguous port
+Dataset PID,109,2,existing,arrow,0,occupied or ambiguous port
+Dataset PID,109,2,erased,arrow,0,insufficient port or symbol evidence
+Dataset PID,109,3,real,general,1,unique visible contact with incoming line
+Dataset PID,109,3,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,109,3,other,general,0,occupied or ambiguous port
+Dataset PID,109,3,existing,general,0,occupied or ambiguous port
+Dataset PID,109,3,erased,general,0,insufficient port or symbol evidence
+Dataset PID,109,4,real,general,1,unique visible contact with incoming line
+Dataset PID,109,4,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,109,4,other,general,0,occupied or ambiguous port
+Dataset PID,109,4,existing,general,0,occupied or ambiguous port
+Dataset PID,109,4,erased,general,0,insufficient port or symbol evidence
+Dataset PID,118,0,real,valve,1,unique visible contact with incoming line
+Dataset PID,118,0,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,118,0,other,valve,0,occupied or ambiguous port
+Dataset PID,118,0,existing,valve,0,occupied or ambiguous port
+Dataset PID,118,0,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,118,1,real,general,1,unique visible contact with incoming line
+Dataset PID,118,1,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,118,1,other,general,0,occupied or ambiguous port
+Dataset PID,118,1,existing,general,0,occupied or ambiguous port
+Dataset PID,118,1,erased,general,0,insufficient port or symbol evidence
+Dataset PID,118,2,real,instrumentation,1,unique visible contact with incoming line
+Dataset PID,118,2,wrong_type,instrumentation,0,only solid attachment addition supported
+Dataset PID,118,2,other,instrumentation,0,occupied or ambiguous port
+Dataset PID,118,2,existing,instrumentation,0,occupied or ambiguous port
+Dataset PID,118,2,erased,instrumentation,0,insufficient port or symbol evidence
+Dataset PID,118,3,real,valve,1,unique visible contact with incoming line
+Dataset PID,118,3,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,118,3,other,valve,0,occupied or ambiguous port
+Dataset PID,118,3,existing,valve,0,occupied or ambiguous port
+Dataset PID,118,3,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,118,4,real,instrumentation,1,unique visible contact with incoming line
+Dataset PID,118,4,wrong_type,instrumentation,0,only solid attachment addition supported
+Dataset PID,118,4,other,instrumentation,0,occupied or ambiguous port
+Dataset PID,118,4,existing,instrumentation,0,occupied or ambiguous port
+Dataset PID,118,4,erased,instrumentation,0,insufficient port or symbol evidence
+Dataset PID,140,0,real,general,1,unique visible contact with incoming line
+Dataset PID,140,0,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,140,0,other,general,0,occupied or ambiguous port
+Dataset PID,140,0,existing,general,0,occupied or ambiguous port
+Dataset PID,140,0,erased,general,0,insufficient port or symbol evidence
+Dataset PID,140,1,real,general,1,unique visible contact with incoming line
+Dataset PID,140,1,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,140,1,other,general,0,occupied or ambiguous port
+Dataset PID,140,1,existing,general,0,occupied or ambiguous port
+Dataset PID,140,1,erased,general,0,insufficient port or symbol evidence
+Dataset PID,140,2,real,general,1,unique visible contact with incoming line
+Dataset PID,140,2,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,140,2,other,general,0,occupied or ambiguous port
+Dataset PID,140,2,existing,general,0,occupied or ambiguous port
+Dataset PID,140,2,erased,general,0,insufficient port or symbol evidence
+Dataset PID,140,3,real,valve,1,unique visible contact with incoming line
+Dataset PID,140,3,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,140,3,other,valve,0,occupied or ambiguous port
+Dataset PID,140,3,existing,valve,0,occupied or ambiguous port
+Dataset PID,140,3,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,140,4,real,valve,1,unique visible contact with incoming line
+Dataset PID,140,4,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,140,4,other,valve,0,occupied or ambiguous port
+Dataset PID,140,4,existing,valve,0,occupied or ambiguous port
+Dataset PID,140,4,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,174,0,real,valve,1,unique visible contact with incoming line
+Dataset PID,174,0,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,174,0,other,valve,0,occupied or ambiguous port
+Dataset PID,174,0,existing,valve,0,occupied or ambiguous port
+Dataset PID,174,0,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,174,1,real,valve,1,unique visible contact with incoming line
+Dataset PID,174,1,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,174,1,other,valve,0,occupied or ambiguous port
+Dataset PID,174,1,existing,valve,0,occupied or ambiguous port
+Dataset PID,174,1,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,174,2,real,valve,1,unique visible contact with incoming line
+Dataset PID,174,2,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,174,2,other,valve,0,occupied or ambiguous port
+Dataset PID,174,2,existing,valve,0,occupied or ambiguous port
+Dataset PID,174,2,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,174,3,real,valve,1,unique visible contact with incoming line
+Dataset PID,174,3,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,174,3,other,valve,0,occupied or ambiguous port
+Dataset PID,174,3,existing,valve,0,occupied or ambiguous port
+Dataset PID,174,3,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,174,4,real,arrow,1,unique visible contact with incoming line
+Dataset PID,174,4,wrong_type,arrow,0,only solid attachment addition supported
+Dataset PID,174,4,other,arrow,0,occupied or ambiguous port
+Dataset PID,174,4,existing,arrow,0,occupied or ambiguous port
+Dataset PID,174,4,erased,arrow,0,insufficient port or symbol evidence
+Dataset PID,190,0,real,valve,1,unique visible contact with incoming line
+Dataset PID,190,0,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,190,0,other,valve,0,occupied or ambiguous port
+Dataset PID,190,0,existing,valve,0,occupied or ambiguous port
+Dataset PID,190,0,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,190,1,real,valve,1,unique visible contact with incoming line
+Dataset PID,190,1,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,190,1,other,valve,0,occupied or ambiguous port
+Dataset PID,190,1,existing,valve,0,occupied or ambiguous port
+Dataset PID,190,1,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,190,2,real,general,1,unique visible contact with incoming line
+Dataset PID,190,2,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,190,2,other,general,0,occupied or ambiguous port
+Dataset PID,190,2,existing,general,0,occupied or ambiguous port
+Dataset PID,190,2,erased,general,0,insufficient port or symbol evidence
+Dataset PID,190,3,real,instrumentation,1,unique visible contact with incoming line
+Dataset PID,190,3,wrong_type,instrumentation,0,only solid attachment addition supported
+Dataset PID,190,3,other,instrumentation,0,occupied or ambiguous port
+Dataset PID,190,3,existing,instrumentation,0,occupied or ambiguous port
+Dataset PID,190,3,erased,instrumentation,0,insufficient port or symbol evidence
+Dataset PID,190,4,real,valve,1,unique visible contact with incoming line
+Dataset PID,190,4,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,190,4,other,valve,0,occupied or ambiguous port
+Dataset PID,190,4,existing,valve,0,occupied or ambiguous port
+Dataset PID,190,4,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,209,0,real,valve,1,unique visible contact with incoming line
+Dataset PID,209,0,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,209,0,other,valve,0,occupied or ambiguous port
+Dataset PID,209,0,existing,valve,0,occupied or ambiguous port
+Dataset PID,209,0,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,209,1,real,valve,1,unique visible contact with incoming line
+Dataset PID,209,1,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,209,1,other,valve,0,occupied or ambiguous port
+Dataset PID,209,1,existing,valve,0,occupied or ambiguous port
+Dataset PID,209,1,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,209,2,real,valve,1,unique visible contact with incoming line
+Dataset PID,209,2,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,209,2,other,valve,0,occupied or ambiguous port
+Dataset PID,209,2,existing,valve,0,occupied or ambiguous port
+Dataset PID,209,2,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,209,3,real,valve,1,unique visible contact with incoming line
+Dataset PID,209,3,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,209,3,other,valve,0,occupied or ambiguous port
+Dataset PID,209,3,existing,valve,0,occupied or ambiguous port
+Dataset PID,209,3,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,209,4,real,valve,1,unique visible contact with incoming line
+Dataset PID,209,4,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,209,4,other,valve,0,occupied or ambiguous port
+Dataset PID,209,4,existing,valve,0,occupied or ambiguous port
+Dataset PID,209,4,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,233,0,real,general,1,unique visible contact with incoming line
+Dataset PID,233,0,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,233,0,other,general,0,occupied or ambiguous port
+Dataset PID,233,0,existing,general,0,occupied or ambiguous port
+Dataset PID,233,0,erased,general,0,insufficient port or symbol evidence
+Dataset PID,233,1,real,instrumentation,1,unique visible contact with incoming line
+Dataset PID,233,1,wrong_type,instrumentation,0,only solid attachment addition supported
+Dataset PID,233,1,other,instrumentation,0,occupied or ambiguous port
+Dataset PID,233,1,existing,instrumentation,0,occupied or ambiguous port
+Dataset PID,233,1,erased,instrumentation,0,insufficient port or symbol evidence
+Dataset PID,233,2,real,general,1,unique visible contact with incoming line
+Dataset PID,233,2,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,233,2,other,general,0,occupied or ambiguous port
+Dataset PID,233,2,existing,general,0,occupied or ambiguous port
+Dataset PID,233,2,erased,general,0,insufficient port or symbol evidence
+Dataset PID,233,3,real,valve,1,unique visible contact with incoming line
+Dataset PID,233,3,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,233,3,other,valve,0,occupied or ambiguous port
+Dataset PID,233,3,existing,valve,0,occupied or ambiguous port
+Dataset PID,233,3,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,233,4,real,general,1,unique visible contact with incoming line
+Dataset PID,233,4,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,233,4,other,general,0,occupied or ambiguous port
+Dataset PID,233,4,existing,general,0,occupied or ambiguous port
+Dataset PID,233,4,erased,general,0,insufficient port or symbol evidence
+Dataset PID,236,0,real,instrumentation,1,unique visible contact with incoming line
+Dataset PID,236,0,wrong_type,instrumentation,0,only solid attachment addition supported
+Dataset PID,236,0,other,instrumentation,0,occupied or ambiguous port
+Dataset PID,236,0,existing,instrumentation,0,occupied or ambiguous port
+Dataset PID,236,0,erased,instrumentation,0,insufficient port or symbol evidence
+Dataset PID,236,1,real,instrumentation,1,unique visible contact with incoming line
+Dataset PID,236,1,wrong_type,instrumentation,0,only solid attachment addition supported
+Dataset PID,236,1,other,instrumentation,0,occupied or ambiguous port
+Dataset PID,236,1,existing,instrumentation,0,occupied or ambiguous port
+Dataset PID,236,1,erased,instrumentation,0,insufficient port or symbol evidence
+Dataset PID,236,2,real,valve,1,unique visible contact with incoming line
+Dataset PID,236,2,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,236,2,other,valve,0,occupied or ambiguous port
+Dataset PID,236,2,existing,valve,0,occupied or ambiguous port
+Dataset PID,236,2,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,236,3,real,valve,1,unique visible contact with incoming line
+Dataset PID,236,3,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,236,3,other,valve,0,occupied or ambiguous port
+Dataset PID,236,3,existing,valve,0,occupied or ambiguous port
+Dataset PID,236,3,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,236,4,real,valve,1,unique visible contact with incoming line
+Dataset PID,236,4,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,236,4,other,valve,0,occupied or ambiguous port
+Dataset PID,236,4,existing,valve,0,occupied or ambiguous port
+Dataset PID,236,4,erased,valve,0,insufficient port or symbol evidence
+PID2Graph Synthetic,102,0,real,tank,1,unique visible contact with incoming line
+PID2Graph Synthetic,102,0,wrong_type,tank,0,only solid attachment addition supported
+PID2Graph Synthetic,102,0,other,tank,0,occupied or ambiguous port
+PID2Graph Synthetic,102,0,existing,tank,0,occupied or ambiguous port
+PID2Graph Synthetic,102,0,erased,tank,0,insufficient port or symbol evidence
+PID2Graph Synthetic,102,1,real,valve,0,insufficient port or symbol evidence
+PID2Graph Synthetic,102,1,wrong_type,valve,0,only solid attachment addition supported
+PID2Graph Synthetic,102,1,other,valve,0,occupied or ambiguous port
+PID2Graph Synthetic,102,1,existing,valve,0,occupied or ambiguous port
+PID2Graph Synthetic,102,1,erased,valve,0,insufficient port or symbol evidence
+PID2Graph Synthetic,102,2,real,tank,1,unique visible contact with incoming line
+PID2Graph Synthetic,102,2,wrong_type,tank,0,only solid attachment addition supported
+PID2Graph Synthetic,102,2,other,tank,0,occupied or ambiguous port
+PID2Graph Synthetic,102,2,existing,tank,0,occupied or ambiguous port
+PID2Graph Synthetic,102,2,erased,tank,0,insufficient port or symbol evidence
+PID2Graph Synthetic,102,3,real,valve,1,unique visible contact with incoming line
+PID2Graph Synthetic,102,3,wrong_type,valve,0,only solid attachment addition supported
+PID2Graph Synthetic,102,3,other,valve,0,occupied or ambiguous port
+PID2Graph Synthetic,102,3,existing,valve,0,occupied or ambiguous port
+PID2Graph Synthetic,102,3,erased,valve,0,insufficient port or symbol evidence
+PID2Graph Synthetic,102,4,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,102,4,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,102,4,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,102,4,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,102,4,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,134,0,real,tank,1,unique visible contact with incoming line
+PID2Graph Synthetic,134,0,wrong_type,tank,0,only solid attachment addition supported
+PID2Graph Synthetic,134,0,other,tank,0,occupied or ambiguous port
+PID2Graph Synthetic,134,0,existing,tank,0,occupied or ambiguous port
+PID2Graph Synthetic,134,0,erased,tank,0,insufficient port or symbol evidence
+PID2Graph Synthetic,134,1,real,tank,1,unique visible contact with incoming line
+PID2Graph Synthetic,134,1,wrong_type,tank,0,only solid attachment addition supported
+PID2Graph Synthetic,134,1,other,tank,0,occupied or ambiguous port
+PID2Graph Synthetic,134,1,existing,tank,0,occupied or ambiguous port
+PID2Graph Synthetic,134,1,erased,tank,0,insufficient port or symbol evidence
+PID2Graph Synthetic,134,2,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,134,2,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,134,2,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,134,2,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,134,2,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,134,3,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,134,3,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,134,3,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,134,3,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,134,3,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,134,4,real,valve,1,unique visible contact with incoming line
+PID2Graph Synthetic,134,4,wrong_type,valve,0,only solid attachment addition supported
+PID2Graph Synthetic,134,4,other,valve,0,occupied or ambiguous port
+PID2Graph Synthetic,134,4,existing,valve,0,occupied or ambiguous port
+PID2Graph Synthetic,134,4,erased,valve,0,insufficient port or symbol evidence
+PID2Graph Synthetic,141,0,real,valve,1,unique visible contact with incoming line
+PID2Graph Synthetic,141,0,wrong_type,valve,0,only solid attachment addition supported
+PID2Graph Synthetic,141,0,other,valve,0,occupied or ambiguous port
+PID2Graph Synthetic,141,0,existing,valve,0,occupied or ambiguous port
+PID2Graph Synthetic,141,0,erased,valve,0,insufficient port or symbol evidence
+PID2Graph Synthetic,141,1,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,141,1,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,141,1,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,141,1,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,141,1,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,141,2,real,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,141,2,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,141,2,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,141,2,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,141,2,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,141,3,real,tank,1,unique visible contact with incoming line
+PID2Graph Synthetic,141,3,wrong_type,tank,0,only solid attachment addition supported
+PID2Graph Synthetic,141,3,other,tank,0,occupied or ambiguous port
+PID2Graph Synthetic,141,3,existing,tank,0,occupied or ambiguous port
+PID2Graph Synthetic,141,3,erased,tank,0,insufficient port or symbol evidence
+PID2Graph Synthetic,141,4,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,141,4,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,141,4,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,141,4,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,141,4,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,198,0,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,198,0,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,198,0,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,198,0,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,198,0,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,198,1,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,198,1,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,198,1,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,198,1,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,198,1,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,198,2,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,198,2,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,198,2,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,198,2,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,198,2,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,198,3,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,198,3,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,198,3,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,198,3,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,198,3,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,198,4,real,valve,1,unique visible contact with incoming line
+PID2Graph Synthetic,198,4,wrong_type,valve,0,only solid attachment addition supported
+PID2Graph Synthetic,198,4,other,valve,0,occupied or ambiguous port
+PID2Graph Synthetic,198,4,existing,valve,0,occupied or ambiguous port
+PID2Graph Synthetic,198,4,erased,valve,0,insufficient port or symbol evidence
+PID2Graph Synthetic,227,0,real,valve,1,unique visible contact with incoming line
+PID2Graph Synthetic,227,0,wrong_type,valve,0,only solid attachment addition supported
+PID2Graph Synthetic,227,0,other,valve,0,occupied or ambiguous port
+PID2Graph Synthetic,227,0,existing,valve,0,occupied or ambiguous port
+PID2Graph Synthetic,227,0,erased,valve,0,insufficient port or symbol evidence
+PID2Graph Synthetic,227,1,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,227,1,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,227,1,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,227,1,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,227,1,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,227,2,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,227,2,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,227,2,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,227,2,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,227,2,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,227,3,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,227,3,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,227,3,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,227,3,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,227,3,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,227,4,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,227,4,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,227,4,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,227,4,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,227,4,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,46,0,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,46,0,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,46,0,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,46,0,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,46,0,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,46,1,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,46,1,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,46,1,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,46,1,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,46,1,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,46,2,real,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,46,2,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,46,2,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,46,2,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,46,2,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,46,3,real,tank,1,unique visible contact with incoming line
+PID2Graph Synthetic,46,3,wrong_type,tank,0,only solid attachment addition supported
+PID2Graph Synthetic,46,3,other,tank,0,occupied or ambiguous port
+PID2Graph Synthetic,46,3,existing,tank,0,occupied or ambiguous port
+PID2Graph Synthetic,46,3,erased,tank,0,insufficient port or symbol evidence
+PID2Graph Synthetic,46,4,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,46,4,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,46,4,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,46,4,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,46,4,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,71,0,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,71,0,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,71,0,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,71,0,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,71,0,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,71,1,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,71,1,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,71,1,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,71,1,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,71,1,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,71,2,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,71,2,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,71,2,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,71,2,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,71,2,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,71,3,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,71,3,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,71,3,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,71,3,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,71,3,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,71,4,real,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,71,4,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,71,4,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,71,4,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,71,4,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,84,0,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,84,0,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,84,0,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,84,0,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,84,0,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,84,1,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,84,1,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,84,1,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,84,1,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,84,1,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,84,2,real,tank,1,unique visible contact with incoming line
+PID2Graph Synthetic,84,2,wrong_type,tank,0,only solid attachment addition supported
+PID2Graph Synthetic,84,2,other,tank,0,occupied or ambiguous port
+PID2Graph Synthetic,84,2,existing,tank,0,occupied or ambiguous port
+PID2Graph Synthetic,84,2,erased,tank,0,insufficient port or symbol evidence
+PID2Graph Synthetic,84,3,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,84,3,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,84,3,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,84,3,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,84,3,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,84,4,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,84,4,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,84,4,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,84,4,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,84,4,erased,general,0,insufficient port or symbol evidence
+Dataset PID,113,0,real,general,1,unique visible contact with incoming line
+Dataset PID,113,0,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,113,0,other,general,0,occupied or ambiguous port
+Dataset PID,113,0,existing,general,0,occupied or ambiguous port
+Dataset PID,113,0,erased,general,0,insufficient port or symbol evidence
+Dataset PID,113,1,real,instrumentation,1,unique visible contact with incoming line
+Dataset PID,113,1,wrong_type,instrumentation,0,only solid attachment addition supported
+Dataset PID,113,1,other,instrumentation,0,occupied or ambiguous port
+Dataset PID,113,1,existing,instrumentation,0,occupied or ambiguous port
+Dataset PID,113,1,erased,instrumentation,0,insufficient port or symbol evidence
+Dataset PID,113,2,real,valve,1,unique visible contact with incoming line
+Dataset PID,113,2,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,113,2,other,valve,0,occupied or ambiguous port
+Dataset PID,113,2,existing,valve,0,occupied or ambiguous port
+Dataset PID,113,2,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,113,3,real,instrumentation,1,unique visible contact with incoming line
+Dataset PID,113,3,wrong_type,instrumentation,0,only solid attachment addition supported
+Dataset PID,113,3,other,instrumentation,0,occupied or ambiguous port
+Dataset PID,113,3,existing,instrumentation,0,occupied or ambiguous port
+Dataset PID,113,3,erased,instrumentation,0,insufficient port or symbol evidence
+Dataset PID,113,4,real,valve,1,unique visible contact with incoming line
+Dataset PID,113,4,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,113,4,other,valve,0,occupied or ambiguous port
+Dataset PID,113,4,existing,valve,0,occupied or ambiguous port
+Dataset PID,113,4,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,116,0,real,valve,1,unique visible contact with incoming line
+Dataset PID,116,0,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,116,0,other,valve,0,occupied or ambiguous port
+Dataset PID,116,0,existing,valve,0,occupied or ambiguous port
+Dataset PID,116,0,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,116,1,real,general,1,unique visible contact with incoming line
+Dataset PID,116,1,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,116,1,other,general,0,occupied or ambiguous port
+Dataset PID,116,1,existing,general,0,occupied or ambiguous port
+Dataset PID,116,1,erased,general,0,insufficient port or symbol evidence
+Dataset PID,116,2,real,valve,1,unique visible contact with incoming line
+Dataset PID,116,2,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,116,2,other,valve,0,occupied or ambiguous port
+Dataset PID,116,2,existing,valve,0,occupied or ambiguous port
+Dataset PID,116,2,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,116,3,real,valve,1,unique visible contact with incoming line
+Dataset PID,116,3,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,116,3,other,valve,0,occupied or ambiguous port
+Dataset PID,116,3,existing,valve,0,occupied or ambiguous port
+Dataset PID,116,3,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,116,4,real,instrumentation,1,unique visible contact with incoming line
+Dataset PID,116,4,wrong_type,instrumentation,0,only solid attachment addition supported
+Dataset PID,116,4,other,instrumentation,0,occupied or ambiguous port
+Dataset PID,116,4,existing,instrumentation,0,occupied or ambiguous port
+Dataset PID,116,4,erased,instrumentation,0,insufficient port or symbol evidence
+Dataset PID,120,0,real,general,1,unique visible contact with incoming line
+Dataset PID,120,0,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,120,0,other,general,0,occupied or ambiguous port
+Dataset PID,120,0,existing,general,0,occupied or ambiguous port
+Dataset PID,120,0,erased,general,0,insufficient port or symbol evidence
+Dataset PID,120,1,real,instrumentation,1,unique visible contact with incoming line
+Dataset PID,120,1,wrong_type,instrumentation,0,only solid attachment addition supported
+Dataset PID,120,1,other,instrumentation,0,occupied or ambiguous port
+Dataset PID,120,1,existing,instrumentation,0,occupied or ambiguous port
+Dataset PID,120,1,erased,instrumentation,0,insufficient port or symbol evidence
+Dataset PID,120,2,real,general,1,unique visible contact with incoming line
+Dataset PID,120,2,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,120,2,other,general,0,occupied or ambiguous port
+Dataset PID,120,2,existing,general,0,occupied or ambiguous port
+Dataset PID,120,2,erased,general,0,insufficient port or symbol evidence
+Dataset PID,120,3,real,valve,1,unique visible contact with incoming line
+Dataset PID,120,3,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,120,3,other,valve,0,occupied or ambiguous port
+Dataset PID,120,3,existing,valve,0,occupied or ambiguous port
+Dataset PID,120,3,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,120,4,real,valve,1,unique visible contact with incoming line
+Dataset PID,120,4,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,120,4,other,valve,0,occupied or ambiguous port
+Dataset PID,120,4,existing,valve,0,occupied or ambiguous port
+Dataset PID,120,4,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,156,0,real,valve,1,unique visible contact with incoming line
+Dataset PID,156,0,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,156,0,other,valve,0,occupied or ambiguous port
+Dataset PID,156,0,existing,valve,0,occupied or ambiguous port
+Dataset PID,156,0,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,156,1,real,valve,1,unique visible contact with incoming line
+Dataset PID,156,1,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,156,1,other,valve,0,occupied or ambiguous port
+Dataset PID,156,1,existing,valve,0,occupied or ambiguous port
+Dataset PID,156,1,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,156,2,real,valve,1,unique visible contact with incoming line
+Dataset PID,156,2,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,156,2,other,valve,0,occupied or ambiguous port
+Dataset PID,156,2,existing,valve,0,occupied or ambiguous port
+Dataset PID,156,2,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,156,3,real,instrumentation,1,unique visible contact with incoming line
+Dataset PID,156,3,wrong_type,instrumentation,0,only solid attachment addition supported
+Dataset PID,156,3,other,instrumentation,0,occupied or ambiguous port
+Dataset PID,156,3,existing,instrumentation,0,occupied or ambiguous port
+Dataset PID,156,3,erased,instrumentation,0,insufficient port or symbol evidence
+Dataset PID,156,4,real,valve,1,unique visible contact with incoming line
+Dataset PID,156,4,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,156,4,other,valve,0,occupied or ambiguous port
+Dataset PID,156,4,existing,valve,0,occupied or ambiguous port
+Dataset PID,156,4,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,167,0,real,instrumentation,1,unique visible contact with incoming line
+Dataset PID,167,0,wrong_type,instrumentation,0,only solid attachment addition supported
+Dataset PID,167,0,other,instrumentation,0,occupied or ambiguous port
+Dataset PID,167,0,existing,instrumentation,0,occupied or ambiguous port
+Dataset PID,167,0,erased,instrumentation,0,insufficient port or symbol evidence
+Dataset PID,167,1,real,general,1,unique visible contact with incoming line
+Dataset PID,167,1,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,167,1,other,general,0,occupied or ambiguous port
+Dataset PID,167,1,existing,general,0,occupied or ambiguous port
+Dataset PID,167,1,erased,general,0,insufficient port or symbol evidence
+Dataset PID,167,2,real,valve,1,unique visible contact with incoming line
+Dataset PID,167,2,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,167,2,other,valve,0,occupied or ambiguous port
+Dataset PID,167,2,existing,valve,0,occupied or ambiguous port
+Dataset PID,167,2,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,167,3,real,instrumentation,1,unique visible contact with incoming line
+Dataset PID,167,3,wrong_type,instrumentation,0,only solid attachment addition supported
+Dataset PID,167,3,other,instrumentation,0,occupied or ambiguous port
+Dataset PID,167,3,existing,instrumentation,0,occupied or ambiguous port
+Dataset PID,167,3,erased,instrumentation,0,insufficient port or symbol evidence
+Dataset PID,167,4,real,valve,1,unique visible contact with incoming line
+Dataset PID,167,4,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,167,4,other,valve,0,occupied or ambiguous port
+Dataset PID,167,4,existing,valve,0,occupied or ambiguous port
+Dataset PID,167,4,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,184,0,real,instrumentation,1,unique visible contact with incoming line
+Dataset PID,184,0,wrong_type,instrumentation,0,only solid attachment addition supported
+Dataset PID,184,0,other,instrumentation,0,occupied or ambiguous port
+Dataset PID,184,0,existing,instrumentation,0,occupied or ambiguous port
+Dataset PID,184,0,erased,instrumentation,0,insufficient port or symbol evidence
+Dataset PID,184,1,real,valve,1,unique visible contact with incoming line
+Dataset PID,184,1,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,184,1,other,valve,0,occupied or ambiguous port
+Dataset PID,184,1,existing,valve,0,occupied or ambiguous port
+Dataset PID,184,1,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,184,2,real,valve,1,unique visible contact with incoming line
+Dataset PID,184,2,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,184,2,other,valve,0,occupied or ambiguous port
+Dataset PID,184,2,existing,valve,0,occupied or ambiguous port
+Dataset PID,184,2,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,184,3,real,valve,1,unique visible contact with incoming line
+Dataset PID,184,3,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,184,3,other,valve,0,occupied or ambiguous port
+Dataset PID,184,3,existing,valve,0,occupied or ambiguous port
+Dataset PID,184,3,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,184,4,real,general,1,unique visible contact with incoming line
+Dataset PID,184,4,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,184,4,other,general,0,occupied or ambiguous port
+Dataset PID,184,4,existing,general,0,occupied or ambiguous port
+Dataset PID,184,4,erased,general,0,insufficient port or symbol evidence
+Dataset PID,202,0,real,valve,1,unique visible contact with incoming line
+Dataset PID,202,0,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,202,0,other,valve,0,occupied or ambiguous port
+Dataset PID,202,0,existing,valve,0,occupied or ambiguous port
+Dataset PID,202,0,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,202,1,real,general,1,unique visible contact with incoming line
+Dataset PID,202,1,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,202,1,other,general,0,occupied or ambiguous port
+Dataset PID,202,1,existing,general,0,occupied or ambiguous port
+Dataset PID,202,1,erased,general,0,insufficient port or symbol evidence
+Dataset PID,202,2,real,valve,1,unique visible contact with incoming line
+Dataset PID,202,2,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,202,2,other,valve,0,occupied or ambiguous port
+Dataset PID,202,2,existing,valve,0,occupied or ambiguous port
+Dataset PID,202,2,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,202,3,real,valve,1,unique visible contact with incoming line
+Dataset PID,202,3,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,202,3,other,valve,0,occupied or ambiguous port
+Dataset PID,202,3,existing,valve,0,occupied or ambiguous port
+Dataset PID,202,3,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,202,4,real,valve,1,unique visible contact with incoming line
+Dataset PID,202,4,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,202,4,other,valve,0,occupied or ambiguous port
+Dataset PID,202,4,existing,valve,0,occupied or ambiguous port
+Dataset PID,202,4,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,219,0,real,valve,1,unique visible contact with incoming line
+Dataset PID,219,0,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,219,0,other,valve,0,occupied or ambiguous port
+Dataset PID,219,0,existing,valve,0,occupied or ambiguous port
+Dataset PID,219,0,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,219,1,real,general,1,unique visible contact with incoming line
+Dataset PID,219,1,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,219,1,other,general,0,occupied or ambiguous port
+Dataset PID,219,1,existing,general,0,occupied or ambiguous port
+Dataset PID,219,1,erased,general,0,insufficient port or symbol evidence
+Dataset PID,219,2,real,valve,1,unique visible contact with incoming line
+Dataset PID,219,2,wrong_type,valve,0,only solid attachment addition supported
+Dataset PID,219,2,other,valve,0,occupied or ambiguous port
+Dataset PID,219,2,existing,valve,0,occupied or ambiguous port
+Dataset PID,219,2,erased,valve,0,insufficient port or symbol evidence
+Dataset PID,219,3,real,general,1,unique visible contact with incoming line
+Dataset PID,219,3,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,219,3,other,general,0,occupied or ambiguous port
+Dataset PID,219,3,existing,general,0,occupied or ambiguous port
+Dataset PID,219,3,erased,general,0,insufficient port or symbol evidence
+Dataset PID,219,4,real,general,1,unique visible contact with incoming line
+Dataset PID,219,4,wrong_type,general,0,only solid attachment addition supported
+Dataset PID,219,4,other,general,0,occupied or ambiguous port
+Dataset PID,219,4,existing,general,0,occupied or ambiguous port
+Dataset PID,219,4,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,109,0,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,109,0,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,109,0,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,109,0,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,109,0,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,109,1,real,pump,1,unique visible contact with incoming line
+PID2Graph Synthetic,109,1,wrong_type,pump,0,only solid attachment addition supported
+PID2Graph Synthetic,109,1,other,pump,0,occupied or ambiguous port
+PID2Graph Synthetic,109,1,existing,pump,0,occupied or ambiguous port
+PID2Graph Synthetic,109,1,erased,pump,0,insufficient port or symbol evidence
+PID2Graph Synthetic,109,2,real,valve,1,unique visible contact with incoming line
+PID2Graph Synthetic,109,2,wrong_type,valve,0,only solid attachment addition supported
+PID2Graph Synthetic,109,2,other,valve,0,occupied or ambiguous port
+PID2Graph Synthetic,109,2,existing,valve,0,occupied or ambiguous port
+PID2Graph Synthetic,109,2,erased,valve,0,insufficient port or symbol evidence
+PID2Graph Synthetic,109,3,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,109,3,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,109,3,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,109,3,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,109,3,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,109,4,real,tank,1,unique visible contact with incoming line
+PID2Graph Synthetic,109,4,wrong_type,tank,0,only solid attachment addition supported
+PID2Graph Synthetic,109,4,other,tank,0,occupied or ambiguous port
+PID2Graph Synthetic,109,4,existing,tank,0,occupied or ambiguous port
+PID2Graph Synthetic,109,4,erased,tank,0,insufficient port or symbol evidence
+PID2Graph Synthetic,128,0,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,128,0,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,128,0,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,128,0,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,128,0,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,128,1,real,pump,1,unique visible contact with incoming line
+PID2Graph Synthetic,128,1,wrong_type,pump,0,only solid attachment addition supported
+PID2Graph Synthetic,128,1,other,pump,0,occupied or ambiguous port
+PID2Graph Synthetic,128,1,existing,pump,0,occupied or ambiguous port
+PID2Graph Synthetic,128,1,erased,pump,0,insufficient port or symbol evidence
+PID2Graph Synthetic,128,2,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,128,2,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,128,2,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,128,2,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,128,2,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,128,3,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,128,3,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,128,3,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,128,3,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,128,3,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,128,4,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,128,4,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,128,4,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,128,4,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,128,4,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,139,0,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,139,0,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,139,0,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,139,0,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,139,0,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,139,1,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,139,1,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,139,1,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,139,1,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,139,1,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,139,2,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,139,2,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,139,2,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,139,2,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,139,2,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,139,3,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,139,3,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,139,3,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,139,3,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,139,3,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,139,4,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,139,4,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,139,4,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,139,4,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,139,4,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,158,0,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,158,0,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,158,0,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,158,0,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,158,0,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,158,1,real,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,158,1,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,158,1,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,158,1,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,158,1,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,158,2,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,158,2,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,158,2,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,158,2,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,158,2,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,158,3,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,158,3,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,158,3,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,158,3,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,158,3,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,158,4,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,158,4,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,158,4,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,158,4,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,158,4,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,183,0,real,valve,1,unique visible contact with incoming line
+PID2Graph Synthetic,183,0,wrong_type,valve,0,only solid attachment addition supported
+PID2Graph Synthetic,183,0,other,valve,0,occupied or ambiguous port
+PID2Graph Synthetic,183,0,existing,valve,0,occupied or ambiguous port
+PID2Graph Synthetic,183,0,erased,valve,0,insufficient port or symbol evidence
+PID2Graph Synthetic,183,1,real,pump,1,unique visible contact with incoming line
+PID2Graph Synthetic,183,1,wrong_type,pump,0,only solid attachment addition supported
+PID2Graph Synthetic,183,1,other,pump,0,occupied or ambiguous port
+PID2Graph Synthetic,183,1,existing,pump,0,occupied or ambiguous port
+PID2Graph Synthetic,183,1,erased,pump,0,insufficient port or symbol evidence
+PID2Graph Synthetic,183,2,real,pump,1,unique visible contact with incoming line
+PID2Graph Synthetic,183,2,wrong_type,pump,0,only solid attachment addition supported
+PID2Graph Synthetic,183,2,other,pump,0,occupied or ambiguous port
+PID2Graph Synthetic,183,2,existing,pump,0,occupied or ambiguous port
+PID2Graph Synthetic,183,2,erased,pump,0,insufficient port or symbol evidence
+PID2Graph Synthetic,183,3,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,183,3,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,183,3,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,183,3,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,183,3,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,183,4,real,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,183,4,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,183,4,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,183,4,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,183,4,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,217,0,real,pump,1,unique visible contact with incoming line
+PID2Graph Synthetic,217,0,wrong_type,pump,0,only solid attachment addition supported
+PID2Graph Synthetic,217,0,other,pump,0,occupied or ambiguous port
+PID2Graph Synthetic,217,0,existing,pump,0,occupied or ambiguous port
+PID2Graph Synthetic,217,0,erased,pump,0,insufficient port or symbol evidence
+PID2Graph Synthetic,217,1,real,valve,0,insufficient port or symbol evidence
+PID2Graph Synthetic,217,1,wrong_type,valve,0,only solid attachment addition supported
+PID2Graph Synthetic,217,1,other,valve,0,occupied or ambiguous port
+PID2Graph Synthetic,217,1,existing,valve,0,occupied or ambiguous port
+PID2Graph Synthetic,217,1,erased,valve,0,insufficient port or symbol evidence
+PID2Graph Synthetic,217,2,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,217,2,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,217,2,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,217,2,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,217,2,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,217,3,real,pump,0,insufficient port or symbol evidence
+PID2Graph Synthetic,217,3,wrong_type,pump,0,only solid attachment addition supported
+PID2Graph Synthetic,217,3,other,pump,0,occupied or ambiguous port
+PID2Graph Synthetic,217,3,existing,pump,0,occupied or ambiguous port
+PID2Graph Synthetic,217,3,erased,pump,0,insufficient port or symbol evidence
+PID2Graph Synthetic,217,4,real,arrow,1,unique visible contact with incoming line
+PID2Graph Synthetic,217,4,wrong_type,arrow,0,only solid attachment addition supported
+PID2Graph Synthetic,217,4,other,arrow,0,occupied or ambiguous port
+PID2Graph Synthetic,217,4,existing,arrow,0,occupied or ambiguous port
+PID2Graph Synthetic,217,4,erased,arrow,0,insufficient port or symbol evidence
+PID2Graph Synthetic,240,0,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,240,0,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,240,0,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,240,0,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,240,0,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,240,1,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,240,1,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,240,1,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,240,1,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,240,1,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,240,2,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,240,2,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,240,2,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,240,2,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,240,2,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,240,3,real,pump,1,unique visible contact with incoming line
+PID2Graph Synthetic,240,3,wrong_type,pump,0,only solid attachment addition supported
+PID2Graph Synthetic,240,3,other,pump,0,occupied or ambiguous port
+PID2Graph Synthetic,240,3,existing,pump,0,occupied or ambiguous port
+PID2Graph Synthetic,240,3,erased,pump,0,insufficient port or symbol evidence
+PID2Graph Synthetic,240,4,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,240,4,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,240,4,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,240,4,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,240,4,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,53,0,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,53,0,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,53,0,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,53,0,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,53,0,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,53,1,real,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,53,1,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,53,1,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,53,1,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,53,1,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,53,2,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,53,2,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,53,2,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,53,2,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,53,2,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,53,3,real,general,1,unique visible contact with incoming line
+PID2Graph Synthetic,53,3,wrong_type,general,0,only solid attachment addition supported
+PID2Graph Synthetic,53,3,other,general,0,occupied or ambiguous port
+PID2Graph Synthetic,53,3,existing,general,0,occupied or ambiguous port
+PID2Graph Synthetic,53,3,erased,general,0,insufficient port or symbol evidence
+PID2Graph Synthetic,53,4,real,tank,1,unique visible contact with incoming line
+PID2Graph Synthetic,53,4,wrong_type,tank,0,only solid attachment addition supported
+PID2Graph Synthetic,53,4,other,tank,0,occupied or ambiguous port
+PID2Graph Synthetic,53,4,existing,tank,0,occupied or ambiguous port
+PID2Graph Synthetic,53,4,erased,tank,0,insufficient port or symbol evidence

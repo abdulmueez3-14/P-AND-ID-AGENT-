@@ -66,6 +66,9 @@ def issues(g):
 
 
 class Run:
+    verifier_class = Verifier
+    policy_name = None
+
     def __init__(self, image, candidate, out, planner=None, budget=8):
         if type(budget) is not int or not 0 <= budget <= 128:
             raise ValueError("Budget must be 0..128")
@@ -100,7 +103,7 @@ class Run:
         if self.used >= self.budget:
             raise RuntimeError("Budget exceeded")
         if self.tools is None:
-            self.tools = Verifier(
+            self.tools = self.verifier_class(
                 self.image,
                 self.g,
                 self.folder / "evidence",
@@ -231,7 +234,11 @@ class Run:
         _, op, u, v, _ = self.item
         _, ev = self.observations.pop((u, v))
         label = (
-            ev["result"]["segments"][0]["pattern"]
+            (
+                "solid"
+                if ev["tool"] == "inspect_attachment"
+                else ev["result"]["segments"][0]["pattern"]
+            )
             if op == "add"
             else next(iter(self.g[u][v].values()))["edge_label"]
         )
@@ -295,7 +302,7 @@ class Run:
             "budget": self.budget,
             "calls": self.used,
             "version": self.version,
-            "policy": "E3" if self.planner is not None else "E2",
+            "policy": self.policy_name or ("E3" if self.planner is not None else "E2"),
             "elapsed": elapsed,
             "patches": self.patches,
             "review": self.review,
@@ -310,7 +317,10 @@ class Run:
             draw = ImageDraw.Draw(canvas)
             committed = {p["evidence_id"] for p in self.patches}
             for event in self.history:
-                if event.get("tool") == "trace_connection" and event["status"] == "ok":
+                if (
+                    event.get("tool") in {"trace_connection", "inspect_attachment"}
+                    and event["status"] == "ok"
+                ):
                     draw.rectangle(
                         event["result"]["region"],
                         outline="green"

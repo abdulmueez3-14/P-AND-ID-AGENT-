@@ -30,7 +30,10 @@ def audit(initial, final, report):
     for version, p in enumerate(report["patches"]):
         ev = events[p["evidence_id"]]
         gate = events[p["approval"]]
-        assert ev["tool"] == "trace_connection" and gate["tool"] == "verify_patch"
+        assert (
+            ev["tool"] in {"trace_connection", "inspect_attachment"}
+            and gate["tool"] == "verify_patch"
+        )
         assert (
             gate["result"]["supported"]
             and gate["parameters"]["evidence_id"] == p["evidence_id"]

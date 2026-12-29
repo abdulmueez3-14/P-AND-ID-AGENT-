@@ -16,6 +16,8 @@ If evidence contradicts a proposal move on. Stop when no useful checks remain.""
 
 
 class LocalPlanner:
+    system = SYSTEM
+
     def __init__(self, model="qwen3:8b"):
         self.model = model
         self.http = requests.Session()
@@ -38,7 +40,7 @@ class LocalPlanner:
                 "think": False,
                 "keep_alive": "15m",
                 "messages": [
-                    {"role": "system", "content": SYSTEM},
+                    {"role": "system", "content": self.system},
                     {"role": "user", "content": content},
                 ],
                 "options": {

@@ -125,3 +125,30 @@ Node F1 was 1 throughout because nodes are fixed. E3 selected a non-first menu o
 **Coverage limit.** Of 32 mixed-case deletions, 13 were symbol attachments (seven general, five valve, one instrumentation). The current wire-link gate excludes them, setting a ceiling of 51/64 recoveries in the mixed subset even with unlimited calls. Kept them in the denominator. The comparison is against an E2 fixed-order pipeline using the same gate and screen, not the broader Phase 1.5 heuristics. Prioritize attachment verification and planner ranking experiments before attributing the observed gap to LLMs in general.
 
 **Checkpoint.** All 58 unit tests and Ruff passed. The first local model warm-up took about 203 seconds. Extended the request timeout to 300 seconds and bounded queued verification choices for unusually large budgets. Neither change affects the recorded 8- or 12-call menus. Phase 4 remains paused.
+
+## Phase 3.5 comparison
+
+2026-12-29 · Extended the paired trial to 32 complete validation drawings, 16 each from Dataset PID and PID2Graph Synthetic. Preserved all original 16 Phase 3 E2 and E3 measurements. Reran those policies on 16 additional drawings at eligible positions 1, 3, 6, 9, 11, 14, 18 and 22 per source. These are additional to Phase 3 and appeared in earlier tool development. No sealed test drawing was used.
+
+**Design.** Identical stress.py trial 0, seed 1506, with one clean, crossing deletion, aligned insertion and four-error case per drawing. Eight calls on 128 paired inputs (192 errors), plus 12 calls on the same 32 mixed inputs (128 errors). Each inspection and gate costs one call. Multiple policies evaluated on the same drawing are paired observations. Six policies yield 960 run records. Model, inference settings and hardware follow Phase 3. Timing is indicative only because the original measurements were reused, some local processes overlapped and rules controls ran in parallel.
+
+**Policies.** E2 follows the original fixed queue, E3 makes local Qwen choices per action. Fixed_contact adds high-priority attachment inspections to E2. Ranked also orders by topology. Both hybrid prompts use that ranking with at most two model strategy choices. Clear evidence receives immediate verification. The first prompt always chose missing branches first across 241 choices, so a revised prompt removed this instruction and supplied counts of straight-branch and two-corner candidates. Both runs are retained. Comparisons are exploratory because the revised prompt was introduced after the pilot.
+
+**Attachment checks.** The inspector measures a unique port boundary, wire orientation, forward ink and separate symbol ink. A second tool checks the same session, evidence hash, typed endpoints, graph version, degree, operation and visual support. Sampled five attachments per drawing using seed 3501, removed all five in the targeted candidate and tested the specified links. Supported 151/160 (94.4%). Declined all 160 nearest wrong symbols, 160 existing links, 160 erased-contact proposals and 160 wrong line types. These are known-location checks. The autonomous benchmark below receives no target pair.
+
+**Reproduction.** See README for commands. The unchanged E2 and E3 controller defaults are retained via overridable verifier and prompt attributes. Earlier negative results remain in the Phase 3 CSVs. The 233 mixed demonstration at 12 calls added the missing valve and instrument contacts and removed the two false crossing links in 11 calls.
+
+**Results.** All six arms preserved all 32 clean graphs and introduced zero observed new errors. Replayed 1,455 approved edits across 960 runs with gate and version checks. Phase 3.5 restored all 24 missing equipment contacts in the mixed benchmark at each budget.
+
+| Policy | Errors fixed at 8 / 192 | Mixed errors fixed at 12 / 128 | Exact mixed at 12 / 32 | Mean seconds at 8 |
+|---|---:|---:|---:|---:|
+| E2 | 143 | 93 | 4 | 0.308 |
+| E3 | 91 | 60 | 0 | 1.718 |
+| Fixed with attachment | 151 | 116 | 20 | 0.286 |
+| Ranked rules | 151 | 116 | 20 | 0.287 |
+| First hybrid prompt | 151 | 116 | 20 | 0.522 |
+| Phase 3.5 adaptive | 151 | 116 | 20 | 0.532 |
+
+At eight calls, E3.5 recovered 29/32 crossing deletions, 27/32 false links and 95/128 mixed errors. Equivalent E2 counts were 29, 27 and 87. E3 recovered 19, 24 and 48. The cap permits at most three repairs after validation. E2 and E3.5 fully restored 56/96 corrupted graphs and E3 restored 43/96. On the 16-drawing extension alone the respective E2, E3 and E3.5 recovery counts were 74, 46 and 77 out of 96. Input plus output tokens fell from 228,957 for E3 to 35,357 for E3.5. Tool usage increased from 849 to 901 calls. Drawing-level bootstrap (seed 3501, 10,000 paired resamples) gave 95% intervals for E3.5 gains over E2 of 2.08–6.77 percentage points at eight and 12.50–23.44 at twelve, conditional on this cohort and protocol.
+
+**Interpretation.** The revised prompt changed strategy choices. It did not change any final graph compared with either rules control or the first hybrid prompt. The attachment-enabled fixed policy accounts for the observed gain over E2. There is no evidence here of an additional model planning benefit. Preserve this control for future work. Tests passed (71 total) and lint passed. Pause before Phase 4.

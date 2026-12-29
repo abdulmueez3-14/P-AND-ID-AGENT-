@@ -211,3 +211,43 @@ An eight-call cap allows only three verified edits after validation. We therefor
 .venv\Scripts\python compare.py --budget 12
 .venv\Scripts\python phase3_summary.py runs/phase3/mixed12.csv --audit
 ```
+
+## Phase 3.5 · Strategy planning and symbol attachments
+
+[Paired results](results/phase35.csv) · [Attachment controls](results/phase35_contacts.csv) · [Research notes](LOG.md#phase-35-comparison)
+
+The new LangGraph policy uses local Qwen3 to choose an investigation strategy. It can reconsider once after strong anomalies have been processed. Deterministic code ranks the remaining candidates, reserves one call for verification and immediately checks a supported trace. A model failure ends the run with issues for review.
+
+Attachment verification requires an unoccupied degree-one port, one matching symbol boundary, an outward-facing wire, visible contact, incoming line support and ink inside the symbol away from the wire. The verifier supports solid attachment additions only. The original wire verifier remains active for all other changes.
+
+### Run one drawing
+
+After the Phase 3 setup, provide a drawing and an uncorrected GraphML with matching coordinates. This example uses the earlier mixed case.
+
+```powershell
+.venv\Scripts\python hybrid.py "data/PID2Graph/Complete/Dataset PID/233.png" "runs/phase3/Dataset PID/233/mixed4/initial.graphml" --budget 12 --out runs/demo35
+```
+
+Use --rules to run ranked deterministic checks without Ollama. The CLI writes final.graphml, report.json, overlay.png and source evidence. Green regions mark approved changes. Other inspected regions are orange.
+
+### Reproduce the comparison
+
+Run summary35.py without arguments to inspect the published results. To regenerate the extension, prepare the Phase 3 cohort with --limit 26. Retain the original Phase 3 CSVs. The final local audit also needs the two original compare.py runs and their local evidence directories.
+
+```powershell
+.venv\Scripts\python -m unittest
+.venv\Scripts\python phase35_cases.py
+.venv\Scripts\python contact_bench.py
+.venv\Scripts\python compare35.py rules
+.venv\Scripts\python compare35.py model
+.venv\Scripts\python compare35.py adaptive
+Copy-Item runs/phase35/contacts.csv results/phase35_contacts.csv
+.venv\Scripts\python summary35.py --assemble
+.venv\Scripts\python audit35.py
+```
+
+The assembly step replaces the published Phase 3.5 CSV. E2 and E3 use the original Phase 3 policies. The fixed_contact control adds attachment checks to fixed ordering. The ranked control also changes anomaly priorities. Hybrid is the first model prompt and adaptive is the revised Phase 3.5 prompt. The 12-call rows repeat only mixed cases and must be analyzed separately.
+
+### Phase 3.5 outcome
+
+On 32 drawings and 192 injected errors at eight calls, E3.5 recovered 151 (78.6%), E2 recovered 143 (74.5%) and E3 recovered 91 (47.4%). At twelve calls on the repeated mixed subset, E3.5 fully repaired 20/32 graphs, E2 repaired 4/32 and E3 repaired 0/32. The fixed control with attachment verification produced identical final graphs to E3.5 and ran faster. This experiment demonstrates the value of attachment verification. The added benefit of model planning remains unproven.
