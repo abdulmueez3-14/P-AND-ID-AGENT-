@@ -1,11 +1,12 @@
-"""Index PID2Graph v1 and read three complete drawings via HTTP ranges."""
-from pathlib import Path
-from collections import Counter
-import hashlib
+"""Index PID2Graph v1 and read four complete drawings via HTTP ranges."""
+
 import csv
+import hashlib
+import io
 import subprocess
 import zipfile
-import io
+from collections import Counter
+from pathlib import Path
 
 ROOT = Path("data")
 URL = "https://zenodo.org/records/14803338/files/PID2Graph.zip?download=1"
@@ -17,9 +18,22 @@ HEAD = 16653107
 def download(name, start, length):
     path = ROOT / name
     if not path.exists() or path.stat().st_size != length:
-        subprocess.run(["curl", "-fsSL", "--retry", "3", "--range",
-                        f"{start}-{start + length - 1}", "--max-filesize", str(length),
-                        URL, "-o", str(path)], check=True)
+        subprocess.run(
+            [
+                "curl",
+                "-fsSL",
+                "--retry",
+                "3",
+                "--range",
+                f"{start}-{start + length - 1}",
+                "--max-filesize",
+                str(length),
+                URL,
+                "-o",
+                str(path),
+            ],
+            check=True,
+        )
     if path.stat().st_size != length:
         raise ValueError("Incomplete archive range")
     return path.read_bytes()
@@ -27,8 +41,11 @@ def download(name, start, length):
 
 class Sample(io.BytesIO):
     """Seek over the unrequested middle of a ZIP64 archive."""
+
     def __init__(self):
-        super().__init__(download("head", 0, HEAD))
+        super().__init__(
+            download("head", 0, HEAD) + download("validation", HEAD, 6009560)
+        )
         self.tail = download("tail", SIZE - TAIL, TAIL)
 
     def seek(self, offset, whence=0):
@@ -39,12 +56,12 @@ class Sample(io.BytesIO):
     def read(self, n=-1):
         pos = self.tell()
         if pos >= SIZE - TAIL:
-            chunk = self.tail[pos - SIZE + TAIL:]
+            chunk = self.tail[pos - SIZE + TAIL :]
             if n >= 0:
                 chunk = chunk[:n]
             self.seek(pos + len(chunk))
             return chunk
-        if pos >= HEAD:
+        if pos >= HEAD + 6009560:
             raise ValueError("Outside sample")
         return super().read(n)
 
@@ -66,9 +83,11 @@ def inventory(names):
     for key, suffixes in sorted(pairs.items()):
         if sorted(suffixes) not in ([".graphml", ".png"], [".graphml", ".jpg"]):
             raise ValueError(f"Unpaired file at {key}")
-        _, kind, source, drawing, *patch = key.split("/")
+        _, kind, source, drawing, *_patch = key.split("/")
         parent = f"{source}/{drawing}"
-        rows.append((parent, split(parent), kind, key + max(suffixes), key + ".graphml"))
+        rows.append(
+            (parent, split(parent), kind, key + max(suffixes), key + ".graphml")
+        )
     return rows
 
 
@@ -77,7 +96,10 @@ def main():
     full = ROOT / "PID2Graph.zip"
     if full.exists():
         with full.open("rb") as f:
-            if hashlib.file_digest(f, "md5").hexdigest() != "90f782220de97e7e249d2595c49ddc1c":
+            if (
+                hashlib.file_digest(f, "md5").hexdigest()
+                != "90f782220de97e7e249d2595c49ddc1c"
+            ):
                 raise ValueError("Archive differs from Zenodo checksum")
     with zipfile.ZipFile(full if full.exists() else Sample()) as archive:
         rows = inventory(archive.namelist())
@@ -86,7 +108,7 @@ def main():
             writer = csv.writer(f)
             writer.writerow(["parent", "split", "kind", "image", "graph"])
             writer.writerows(rows)
-        for drawing in ("0", "1", "10"):
+        for drawing in ("0", "1", "10", "100"):
             for ext in ("png", "graphml"):
                 name = f"PID2Graph/Complete/Dataset PID/{drawing}.{ext}"
                 target = ROOT / name
