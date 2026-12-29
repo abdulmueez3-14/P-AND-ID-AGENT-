@@ -89,7 +89,7 @@ class RetrievalRun(Hybrid):
 
     def tool(self, name, **args):
         if self.tools is None:
-            self.tools = SearchTools(
+            self.tools = self.verifier_class(
                 self.image,
                 self.g,
                 self.folder / "evidence",
@@ -112,6 +112,10 @@ class RetrievalRun(Hybrid):
             items.sort(key=key)
         return items
 
+    def shortlist(self, pool):
+        # Reserve two places for potential shortcuts even on dense plans.
+        return pool[:6] + sorted(pool[6:], key=lambda i: i[1] != "remove")[:2]
+
     def plan(self, state):
         if not self.searched and not self.observations and state["remaining"] >= 3:
             queue = self.pending()
@@ -122,10 +126,7 @@ class RetrievalRun(Hybrid):
                     if all(self.g.nodes[n]["label"] == "crossing" for n in item[2:4])
                 ]
                 if pool:
-                    # Reserve two places for potential shortcuts even on dense plans.
-                    pairs = pool[:6]
-                    rest = pool[6:]
-                    pairs += sorted(rest, key=lambda i: i[1] != "remove")[:2]
+                    pairs = self.shortlist(pool)
                     self.searched = True
                     ev = self.tool(
                         "visual_search", pairs=[{"u": i[2], "v": i[3]} for i in pairs]

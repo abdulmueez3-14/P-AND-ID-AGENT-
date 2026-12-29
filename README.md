@@ -296,3 +296,37 @@ $graph = "runs/phase3/Dataset PID/109/crossing/initial.graphml"
 | E5 visual, shape and graph | 153 | 58 | 122 | 26 |
 
 Both retrieval policies preserved every clean graph. All net gains came from false-edge removals. No harmful edits were observed. The primary gain of 1.04 percentage points has a paired 95% bootstrap interval of 0.00 to 2.60. E5 had lower clean symbol top-one accuracy than E4 (89.1% vs 94.0%). Retain E4 as the simpler retrieval candidate for further validation. See [the log](LOG.md) for the repeated mixed trial and timing limitations.
+
+## Phase 4.5 · Prioritizing missing branches
+
+The Phase 4 replay showed that some missing links never reached the verifier. FocusGraph screens up to 128 weak crossing pairs in one search call. For additions it takes the weaker of two directional ink measurements. For removals it takes the weaker indication of absent ink. It searches the visual index for the eight strongest candidates and combines the screen (75%) with the reference vote (25%). The planner may search again once the graph changes. Source tracing, attachment checks, approval and revision rules remain unchanged.
+
+FocusVisual uses the same screen and CLIP. FocusGraph adds a small context adjustment (98% CLIP, 2% agreement on the remaining directions and edge types). The symbol experiment also tests a separate 2% shape adjustment. The earlier E5 used 20% graph and 25% shape. These weights are validation choices.
+
+MedianGraph adds a second measurement to the same trace call for uncertain, unblocked missing links with visible endpoints, 28–90% coverage and at least five gaps. A 3×3 median filter suppresses isolated speckles. The filtered line must satisfy the existing non-solid classifier and have at least five gaps. Reports retain the original crop and both measurements when this succeeds. Existing edges are never filtered.
+
+Use the Phase 4 prerequisites and this example to inspect a mixed case. Omit --median for FocusGraph or replace it with --visual-only for FocusVisual.
+
+```powershell
+.venv\Scripts\python focus.py "data/PID2Graph/Complete/Dataset PID/140.png" "runs/phase3/Dataset PID/140/mixed4/initial.graphml" --out runs/demo45 --median
+```
+
+Run summary45.py directly to read [published results](results/phase45). To regenerate locally, run the following from the repository root. The last copy replaces those tables.
+
+```powershell
+.venv\Scripts\python compare45.py E4
+.venv\Scripts\python compare45.py FocusVisual
+.venv\Scripts\python compare45.py FocusGraph
+.venv\Scripts\python compare45.py MedianGraph
+.venv\Scripts\python symbols45.py
+.venv\Scripts\python negative45.py
+.venv\Scripts\python audit45.py
+Copy-Item runs/phase45/*.csv results/phase45/
+.venv\Scripts\python summary45.py
+```
+
+Each mixed case has two deleted and two added edges. The 12-call experiment reuses the same 32 validation drawings and historical original-image E4 results. Hard images combine Gaussian blur (7×7, sigma 1.15), Gaussian noise (standard deviation 34 on an 8-bit scale) and 1% salt-and-pepper noise. A drawing-specific seed gives every policy identical damage. The original and damaged copies are paired observations. The original E4 and FocusVisual mixed cases have no additional intact controls in this phase. Candidate screening and repeat searches change the compute per call. See [the log](LOG.md) for results and limits.
+
+### Phase 4.5 outcome
+
+At twelve calls MedianGraph restored 61/64 missing edges on original drawings and 62/64 on damaged copies. E4 restored 59 and 58 respectively. MedianGraph removed 63/64 false edges on originals and 62/64 on damaged copies. It fully repaired 28/32 mixed graphs in each condition with zero observed harmful edits. Screening improved repair. The separate graph-context comparison showed no extra repairs. Median filtering was added after inspecting noisy failures on these same validation drawings. The results need independent confirmation.

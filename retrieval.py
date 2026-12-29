@@ -33,6 +33,9 @@ def compatibility(query, ref, hidden=None):
 
 
 class Library:
+    def combine(self, visual, geometry, graph):
+        return 0.55 * visual + 0.25 * geometry + 0.20 * graph
+
     def __init__(self, folder=INDEX):
         self.folder = folder
         self.meta = json.loads((folder / "meta.json").read_text(encoding="utf8"))
@@ -80,7 +83,7 @@ class Library:
             visual = float(np.clip(similarity, 0, 1))
             geometry = float(np.clip(template @ self.shapes[i], 0, 1))
             graph = compatibility(query, row["context"], hidden) if rerank else None
-            score = 0.55 * visual + 0.25 * geometry + 0.20 * graph if rerank else visual
+            score = self.combine(visual, geometry, graph) if rerank else visual
             hits.append(
                 {
                     **row,

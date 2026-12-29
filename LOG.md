@@ -173,3 +173,39 @@ At eight calls the two additional repairs were isolated false links (29/32 vs 27
 Known-box symbol retrieval used seed 4002. Clean top-one and top-five counts were 361 and 381 for E4, 342 and 380 for E5. With synthetic noise these were 334 and 378 for E4, 335 and 371 for E5. Each denominator is 384. General and valve account for 323 boxes. The first diagnostic stopped when 48 matches lacked five distinct parents. Expanded symbol search and reran all queries. E5 combines shape and graph cues, so these data cannot isolate the effect of graph context.
 
 All 80 tests and Ruff passed. Audited 2,431 reference files, 19,384 returned hits, 1,384 source crops and 550 edits across 320 runs. Replayed revisions and found identical E4 and E5 final graphs in all 160 pairs. CLI rollback on Dataset PID/109 restored the original graph exactly. Retain E4 for further studies. Missing-link recovery remains unchanged. Await review before Phase 5.
+
+## Phase 4.5 · 2026-12-29 to 2026-12-30
+
+Resumed at 74fdbc5. Inspected the five Phase 4 missed additions on the 12-call mixed validation cohort. Three were queued but never inspected. One had a one-pixel offset and one had a short dashed pattern. The goal was to exceed 95% missing-edge recovery on this same task while measuring harmful edits at every revision. No test drawings were used.
+
+Ran compare45.py with E4 on damaged images, FocusVisual on both mixed conditions and FocusGraph on both mixed and intact inputs. Used original E4 mixed results from results/rag.csv. Added MedianGraph after examining noisy validation failures on Synthetic/84 and Dataset PID/219. This is an exploratory follow-up on the same cases. The weights, screening changes and filter need independent testing before generalization claims. Noisy copies reuse the same graph errors. Jobs overlapped on one PC, so use the recorded seconds only as diagnostics. Search can inspect 128 pairs before retrieving eight and can repeat after a commit. Equal call limits do not imply equal compute.
+
+### Symbol retrieval
+
+Ran symbols45.py with the same known boxes as Phase 4. The 384 clean and 384 hard queries use neighboring graph annotations for the context variants. Counts show top-one / top-five hits.
+
+| Scoring | Clean | Hard |
+|---|---:|---:|
+| E4 visual | 361 / 381 | 284 / 350 |
+| E5 visual, shape and context | 342 / 380 | 301 / 347 |
+| 2% shape | 363 / 381 | 288 / 350 |
+| 2% context | 361 / 379 | 291 / 354 |
+
+Compared with E5, the light context adjustment recovered 19 clean first-place hits and seven hard top-five hits. It lost ten hard first-place hits and one clean top-five hit. E5 remains strongest on hard top-one. Known boxes and annotated neighbors make this an optimistic diagnostic for real extraction.
+
+### Safety and interpretation
+
+negative45.py screened every proposed missing wire on intact inputs. None of 388 absent pairs or their 388 damaged copies passed the median retry. This tests only the fallback on proposed pairs. It does not cover all possible absent edges. On Dataset PID/219 the original trace recognized a dashed line but the endpoint visibility check failed. Damage changed that visibility result and the filtered trace matched the reference. Treat the extra noisy recovery cautiously. A pixel-count visibility check can be sensitive to speckles. The one-pixel offset and short dashed link still need review.
+
+### Mixed graph repair at twelve calls
+
+| Policy | Original restored /64 | Original removed /64 | Original exact /32 | Hard restored /64 | Hard removed /64 | Hard exact /32 |
+|---|---:|---:|---:|---:|---:|---:|
+| E4 | 59 | 63 | 26 | 58 | 55 | 19 |
+| FocusVisual | 61 | 63 | 28 | 60 | 62 | 26 |
+| FocusGraph | 61 | 63 | 28 | 60 | 62 | 26 |
+| MedianGraph | 61 | 63 | 28 | 62 | 62 | 28 |
+
+MedianGraph restored 95.31% of missing edges on original drawings and 96.88% under synthetic noise. Both conditions recovered 124/128 total errors. All intact controls remained unchanged. Versus E4, paired missing-edge gains were 3.13 percentage points (95% bootstrap interval 0.00–7.81) and 6.25 (1.56–12.50) respectively. summary45.py resamples 32 drawings 10,000 times with seed 4501. These exploratory intervals measure change on this cohort. They do not establish a population recovery rate above 95%. MedianGraph screened 1,258 pairs on original mixed cases and 1,273 on hard mixed cases. It used 352 calls in each condition, as did E4.
+
+audit45.py replayed all 853 edits across 384 new runs, checked 2,548 crop hashes, 28,883 reference hits and both filtered traces. Zero harmful edits appeared at any revision. FocusVisual and FocusGraph produced identical graphs in all 64 paired mixed cases. The evidence supports better screening and two additional damaged-line recoveries from filtering. It does not show a graph-repair advantage for contextual reranking. All 90 unit tests and Ruff passed. Pause before Phase 5.
