@@ -1,0 +1,17 @@
+source,drawing,group,mode,errors,E2_restored,E2_removed,E2_harm,E2_exact,E2_calls,E2_seconds,E2_edge_f1,E2_decisions,E2_queries,E2_input_tokens,E2_output_tokens,E2_stop,E3_restored,E3_removed,E3_harm,E3_exact,E3_calls,E3_seconds,E3_edge_f1,E3_decisions,E3_queries,E3_input_tokens,E3_output_tokens,E3_stop
+Dataset PID,109,prior,mixed4,4,2,2,0,1,11,0.7687,1.0,10,0,0,0,insufficient budget,0,2,0,0,11,3.61,0.997737557,10,1,3163,32,insufficient budget
+Dataset PID,118,prior,mixed4,4,1,2,0,0,11,0.7427,0.998870056,10,0,0,0,insufficient budget,0,2,0,0,11,3.1724,0.997737557,10,0,3183,32,insufficient budget
+Dataset PID,140,prior,mixed4,4,1,2,0,0,11,0.674,0.998914224,10,0,0,0,insufficient budget,0,2,0,0,12,3.4444,0.997826087,11,1,3345,38,budget
+Dataset PID,174,prior,mixed4,4,1,2,0,0,11,0.7907,0.9991715,10,0,0,0,insufficient budget,1,2,0,0,12,3.5905,0.9991715,11,1,3427,37,budget
+Dataset PID,190,prior,mixed4,4,1,2,0,0,11,0.658,0.999018646,10,0,0,0,insufficient budget,0,2,0,0,11,3.1412,0.998035363,10,2,3144,30,insufficient budget
+Dataset PID,209,prior,mixed4,4,0,2,0,0,11,0.6456,0.998058252,10,0,0,0,insufficient budget,0,2,0,0,11,3.1079,0.998058252,10,1,3211,32,insufficient budget
+Dataset PID,233,new,mixed4,4,0,2,0,0,11,0.5359,0.997727273,10,0,0,0,insufficient budget,0,2,0,0,12,3.3815,0.997727273,11,1,3389,38,budget
+Dataset PID,236,new,mixed4,4,0,2,0,0,11,0.5363,0.997991968,10,0,0,0,insufficient budget,0,2,0,0,11,3.359,0.997991968,10,1,3186,33,insufficient budget
+PID2Graph Synthetic,102,prior,mixed4,4,1,2,0,0,11,0.6701,0.996168582,10,0,0,0,insufficient budget,0,1,0,0,11,2.979,0.988505747,10,1,3126,33,insufficient budget
+PID2Graph Synthetic,134,prior,mixed4,4,1,2,0,0,11,0.5486,0.996078431,10,0,0,0,insufficient budget,0,0,0,0,1,0.3199,0.984375,1,0,300,3,planner abstained
+PID2Graph Synthetic,141,prior,mixed4,4,0,2,0,0,11,0.4577,0.992248062,10,0,0,0,insufficient budget,0,2,0,0,10,3.1713,0.992248062,10,1,3174,32,planner abstained
+PID2Graph Synthetic,198,prior,mixed4,4,1,1,0,0,11,0.4596,0.993006993,10,0,0,0,insufficient budget,0,1,0,0,11,2.9083,0.989473684,10,0,3137,30,insufficient budget
+PID2Graph Synthetic,227,prior,mixed4,4,1,2,0,0,12,0.5079,0.995633188,11,0,0,0,budget,1,1,0,0,12,3.0373,0.991304348,11,0,3210,35,budget
+PID2Graph Synthetic,46,prior,mixed4,4,2,1,0,0,11,0.7093,0.995918367,10,0,0,0,insufficient budget,2,1,0,0,12,3.0956,0.995918367,11,2,3310,34,budget
+PID2Graph Synthetic,71,new,mixed4,4,2,1,0,0,11,0.648,0.996610169,10,0,0,0,insufficient budget,1,0,0,0,7,2.3058,0.989830508,7,0,2225,25,planner abstained
+PID2Graph Synthetic,84,new,mixed4,4,1,2,0,0,11,0.5699,0.996226415,10,0,0,0,insufficient budget,0,2,0,0,11,3.0873,0.992424242,10,1,3077,33,insufficient budget

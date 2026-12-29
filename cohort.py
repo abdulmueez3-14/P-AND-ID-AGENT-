@@ -57,7 +57,7 @@ if __name__ == "__main__":
     import argparse
 
     parser = argparse.ArgumentParser()
-    parser.add_argument("--limit", type=int, choices=(16, 24), default=16)
+    parser.add_argument("--limit", type=int, choices=(16, 24, 26), default=16)
     args = parser.parse_args()
     with zipfile.ZipFile(Sample()) as archive:
         pairs = [

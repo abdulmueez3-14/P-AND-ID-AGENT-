@@ -174,3 +174,40 @@ After the Phase 2 environment and cohort setup, run
 ```
 
 The first summary reads the committed results. The second reads the local rerun. Raw crops, snapshots and tool events stay under runs/verification.
+
+## Phase 3 · Single-agent repair
+
+[Paired metrics](results/phase3.csv) · [Trial details](LOG.md#phase-3-paired-comparison)
+
+The CLI accepts a drawing and a candidate GraphML. One LangGraph planning node gets a short menu of validated next actions, observations and remaining calls. In E3, local Qwen chooses a menu item. Deterministic nodes query the graph, trace pixels, request verification and apply approved edits to a copy. In E2 the same workflow follows a fixed order, tracing the first eligible pair and requesting verification immediately when supported. Neither policy receives the reference graph, corruption location or mode.
+
+### Run locally
+
+Install the pinned requirements and prepare the earlier dataset sample. E3 requires Ollama running on 127.0.0.1:11434 with qwen3:8b available locally. Check with `ollama list`. E2 and the unit tests work without a model. Model inference stays local. Leave external tracing disabled for private inputs.
+
+```powershell
+uv pip install -r requirements.txt
+.venv\Scripts\python -m unittest
+.venv\Scripts\python prepare.py
+.venv\Scripts\python cohort.py --limit 26
+.venv\Scripts\python compare.py
+.venv\Scripts\python phase3_summary.py runs/phase3/paired.csv --audit
+.venv\Scripts\python agent.py "data/PID2Graph/Complete/Dataset PID/233.png" "runs/phase3/Dataset PID/233/mixed4/initial.graphml" --out runs/demo-phase3
+```
+
+Add `--fixed` and use a separate output directory to run E2. Set `--budget 8` to reproduce the cap. The CLI exports final.graphml, report.json and overlay.png. Green marks committed regions and orange marks other inspections. Each local evidence folder contains the source snapshot metadata, image crops and event stream for a graph version. A failed planner call stops the run and leaves unresolved candidates for review. The comparison script aborts on planner failure. Running phase3_summary.py without arguments summarizes the published CSV.
+
+### Scope
+
+The deterministic issue screen considers aligned wire links and potential shortcuts. The model can choose among the first four pending issues, query two-hop context, trace, request verification of a staged candidate or abstain. Each pair can be queried and traced at most once per version. Inconclusive traces are deferred. Accepted changes invalidate other pending evidence. The verifier and global budget remain outside model control. The review queue includes unexamined hypotheses and does not count actual errors. Node repair, direct symbol attachments, arbitrary diagonal routes, visual retrieval and rollback are outside this experiment.
+
+### Paired validation outcome
+
+At eight tool calls, E2 fixed 69/96 errors and E3 fixed 45/96. Both preserved 16/16 clean controls. The fixed policy averaged 0.33 seconds per graph and the Qwen policy averaged 1.78 seconds. The adaptive policy was slower and less accurate on these cases. See the log for limitations, including 13 symbol attachments beyond the current action set.
+
+An eight-call cap allows only three verified edits after validation. We therefore also reran just the four-error cases at 12 calls. E2 recovered 44/64 errors and E3 recovered 29/64. [Supplemental results](results/phase3_mixed12.csv)
+
+```powershell
+.venv\Scripts\python compare.py --budget 12
+.venv\Scripts\python phase3_summary.py runs/phase3/mixed12.csv --audit
+```

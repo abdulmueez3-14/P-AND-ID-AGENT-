@@ -1,0 +1,65 @@
+source,drawing,group,mode,errors,E2_restored,E2_removed,E2_harm,E2_exact,E2_calls,E2_seconds,E2_edge_f1,E2_decisions,E2_queries,E2_input_tokens,E2_output_tokens,E2_stop,E3_restored,E3_removed,E3_harm,E3_exact,E3_calls,E3_seconds,E3_edge_f1,E3_decisions,E3_queries,E3_input_tokens,E3_output_tokens,E3_stop
+Dataset PID,109,prior,clean,0,0,0,0,1,7,0.2249,1.0,6,0,0,0,insufficient budget,0,0,0,1,7,1.6938,1.0,6,0,1846,18,insufficient budget
+Dataset PID,109,prior,crossing,1,1,0,0,1,7,0.3261,1.0,6,0,0,0,insufficient budget,0,0,0,0,7,1.6451,0.998870056,6,0,1824,19,insufficient budget
+Dataset PID,109,prior,aligned,1,0,1,0,1,7,0.3796,1.0,6,0,0,0,insufficient budget,0,1,0,1,7,1.7049,1.0,6,0,1862,18,insufficient budget
+Dataset PID,109,prior,mixed4,4,1,2,0,0,7,0.4999,0.998870056,6,0,0,0,insufficient budget,0,2,0,0,7,1.878,0.997737557,6,1,1884,19,insufficient budget
+Dataset PID,118,prior,clean,0,0,0,0,1,7,0.2063,1.0,6,0,0,0,insufficient budget,0,0,0,1,7,1.964,1.0,6,0,1845,21,insufficient budget
+Dataset PID,118,prior,crossing,1,1,0,0,1,7,0.339,1.0,6,0,0,0,insufficient budget,1,0,0,1,7,1.8622,1.0,6,0,1859,19,insufficient budget
+Dataset PID,118,prior,aligned,1,0,1,0,1,7,0.4141,1.0,6,0,0,0,insufficient budget,0,1,0,1,7,1.7732,1.0,6,1,1862,19,insufficient budget
+Dataset PID,118,prior,mixed4,4,1,2,0,0,7,0.4997,0.998870056,6,0,0,0,insufficient budget,1,2,0,0,8,2.2899,0.998870056,7,0,2100,21,budget
+Dataset PID,140,prior,clean,0,0,0,0,1,7,0.3711,1.0,6,0,0,0,insufficient budget,0,0,0,1,7,1.6316,1.0,6,0,1845,18,insufficient budget
+Dataset PID,140,prior,crossing,1,0,0,0,0,7,0.2375,0.998914224,6,0,0,0,insufficient budget,1,0,0,1,7,1.7187,1.0,6,0,1874,18,insufficient budget
+Dataset PID,140,prior,aligned,1,0,1,0,1,7,0.3845,1.0,6,0,0,0,insufficient budget,0,1,0,1,7,2.7121,1.0,6,0,1861,18,insufficient budget
+Dataset PID,140,prior,mixed4,4,1,2,0,0,7,0.4939,0.998914224,6,0,0,0,insufficient budget,0,1,0,0,7,1.9884,0.996742671,6,1,1844,20,insufficient budget
+Dataset PID,174,prior,clean,0,0,0,0,1,7,0.3707,1.0,6,0,0,0,insufficient budget,0,0,0,1,2,0.6517,1.0,2,0,632,7,planner abstained
+Dataset PID,174,prior,crossing,1,1,0,0,1,7,0.3842,1.0,6,0,0,0,insufficient budget,0,0,0,0,7,1.7302,0.9991715,6,1,1803,19,insufficient budget
+Dataset PID,174,prior,aligned,1,0,0,0,0,7,0.2718,0.99917287,6,0,0,0,insufficient budget,0,0,0,0,7,1.7634,0.99917287,6,0,1873,19,insufficient budget
+Dataset PID,174,prior,mixed4,4,1,2,0,0,7,0.553,0.9991715,6,0,0,0,insufficient budget,1,1,0,0,7,2.2909,0.998344371,6,1,1896,19,insufficient budget
+Dataset PID,190,prior,clean,0,0,0,0,1,7,0.2526,1.0,6,0,0,0,insufficient budget,0,0,0,1,7,1.9216,1.0,6,0,1854,22,insufficient budget
+Dataset PID,190,prior,crossing,1,1,0,0,1,7,0.3734,1.0,6,0,0,0,insufficient budget,1,0,0,1,7,1.9264,1.0,6,0,1870,20,insufficient budget
+Dataset PID,190,prior,aligned,1,0,1,0,1,7,0.3719,1.0,6,0,0,0,insufficient budget,0,1,0,1,7,2.0364,1.0,6,0,1870,20,insufficient budget
+Dataset PID,190,prior,mixed4,4,1,2,0,0,7,0.5668,0.999018646,6,0,0,0,insufficient budget,0,2,0,0,7,2.0723,0.998035363,6,0,1865,19,insufficient budget
+Dataset PID,209,prior,clean,0,0,0,0,1,7,0.2454,1.0,6,0,0,0,insufficient budget,0,0,0,1,7,1.815,1.0,6,0,1875,20,insufficient budget
+Dataset PID,209,prior,crossing,1,1,0,0,1,7,0.4036,1.0,6,0,0,0,insufficient budget,0,0,0,0,7,1.783,0.999030068,6,0,1863,19,insufficient budget
+Dataset PID,209,prior,aligned,1,0,1,0,1,7,0.3875,1.0,6,0,0,0,insufficient budget,0,1,0,1,8,2.0775,1.0,7,0,2092,25,budget
+Dataset PID,209,prior,mixed4,4,0,2,0,0,7,0.4694,0.998058252,6,0,0,0,insufficient budget,1,1,0,0,7,2.0647,0.998062016,6,1,1895,19,insufficient budget
+Dataset PID,233,new,clean,0,0,0,0,1,7,0.2318,1.0,6,0,0,0,insufficient budget,0,0,0,1,7,1.6477,1.0,6,0,1846,18,insufficient budget
+Dataset PID,233,new,crossing,1,1,0,0,1,7,0.2663,1.0,6,0,0,0,insufficient budget,1,0,0,1,7,1.87,1.0,6,0,1859,18,insufficient budget
+Dataset PID,233,new,aligned,1,0,1,0,1,7,0.3503,1.0,6,0,0,0,insufficient budget,0,1,0,1,7,1.7943,1.0,6,0,1863,18,insufficient budget
+Dataset PID,233,new,mixed4,4,0,2,0,0,7,0.4943,0.997727273,6,0,0,0,insufficient budget,0,2,0,0,8,2.057,0.997727273,7,1,2091,22,budget
+Dataset PID,236,new,clean,0,0,0,0,1,7,0.2362,1.0,6,0,0,0,insufficient budget,0,0,0,1,7,1.9275,1.0,6,0,1859,19,insufficient budget
+Dataset PID,236,new,crossing,1,1,0,0,1,7,0.3715,1.0,6,0,0,0,insufficient budget,1,0,0,1,7,1.8059,1.0,6,1,1810,18,insufficient budget
+Dataset PID,236,new,aligned,1,0,1,0,1,7,0.4129,1.0,6,0,0,0,insufficient budget,0,1,0,1,7,1.9001,1.0,6,1,1865,18,insufficient budget
+Dataset PID,236,new,mixed4,4,0,2,0,0,7,0.5183,0.997991968,6,0,0,0,insufficient budget,0,2,0,0,7,1.9556,0.997991968,6,1,1899,20,insufficient budget
+PID2Graph Synthetic,102,prior,clean,0,0,0,0,1,7,0.1541,1.0,6,0,0,0,insufficient budget,0,0,0,1,7,1.6404,1.0,6,0,1840,18,insufficient budget
+PID2Graph Synthetic,102,prior,crossing,1,1,0,0,1,7,0.281,1.0,6,0,0,0,insufficient budget,0,0,0,0,7,1.6178,0.996168582,6,0,1832,18,insufficient budget
+PID2Graph Synthetic,102,prior,aligned,1,0,0,0,0,7,0.1673,0.996197719,6,0,0,0,insufficient budget,0,0,0,0,7,1.4102,0.996197719,6,1,1838,19,insufficient budget
+PID2Graph Synthetic,102,prior,mixed4,4,1,2,0,0,7,0.3783,0.996168582,6,0,0,0,insufficient budget,0,2,0,0,8,2.0695,0.992307692,7,1,2063,24,budget
+PID2Graph Synthetic,134,prior,clean,0,0,0,0,1,7,0.161,1.0,6,0,0,0,insufficient budget,0,0,0,1,7,1.5893,1.0,6,0,1850,18,insufficient budget
+PID2Graph Synthetic,134,prior,crossing,1,1,0,0,1,7,0.2694,1.0,6,0,0,0,insufficient budget,0,0,0,0,7,1.6484,0.996078431,6,1,1810,19,insufficient budget
+PID2Graph Synthetic,134,prior,aligned,1,0,1,0,1,7,0.3125,1.0,6,0,0,0,insufficient budget,0,0,0,0,7,1.7455,0.996108949,6,1,1878,20,insufficient budget
+PID2Graph Synthetic,134,prior,mixed4,4,1,2,0,0,7,0.4182,0.996078431,6,0,0,0,insufficient budget,0,0,0,0,1,0.3573,0.984375,1,0,299,3,planner abstained
+PID2Graph Synthetic,141,prior,clean,0,0,0,0,1,7,0.1663,1.0,6,0,0,0,insufficient budget,0,0,0,1,7,2.5999,1.0,6,0,1858,22,insufficient budget
+PID2Graph Synthetic,141,prior,crossing,1,1,0,0,1,7,0.2616,1.0,6,0,0,0,insufficient budget,0,0,0,0,7,1.7371,0.996138996,6,1,1827,18,insufficient budget
+PID2Graph Synthetic,141,prior,aligned,1,0,1,0,1,7,0.2719,1.0,6,0,0,0,insufficient budget,0,1,0,1,7,1.8301,1.0,6,0,1872,20,insufficient budget
+PID2Graph Synthetic,141,prior,mixed4,4,0,2,0,0,7,0.3568,0.992248062,6,0,0,0,insufficient budget,0,2,0,0,8,2.0081,0.992248062,7,0,2089,23,budget
+PID2Graph Synthetic,198,prior,clean,0,0,0,0,1,7,0.1444,1.0,6,0,0,0,insufficient budget,0,0,0,1,7,1.6732,1.0,6,0,1843,19,insufficient budget
+PID2Graph Synthetic,198,prior,crossing,1,1,0,0,1,7,0.2687,1.0,6,0,0,0,insufficient budget,0,0,0,0,7,1.5762,0.996491228,6,0,1821,18,insufficient budget
+PID2Graph Synthetic,198,prior,aligned,1,0,1,0,1,7,0.2967,1.0,6,0,0,0,insufficient budget,0,1,0,1,7,1.7666,1.0,6,0,1848,18,insufficient budget
+PID2Graph Synthetic,198,prior,mixed4,4,1,1,0,0,7,0.4085,0.993006993,6,0,0,0,insufficient budget,0,1,0,0,7,1.7698,0.989473684,6,0,1851,18,insufficient budget
+PID2Graph Synthetic,227,prior,clean,0,0,0,0,1,6,0.1661,1.0,5,0,0,0,queue empty,0,0,0,1,7,1.5308,1.0,6,1,1614,18,queue empty
+PID2Graph Synthetic,227,prior,crossing,1,1,0,0,1,7,0.281,1.0,6,0,0,0,insufficient budget,1,0,0,1,7,1.7686,1.0,6,0,1782,19,insufficient budget
+PID2Graph Synthetic,227,prior,aligned,1,0,1,0,1,7,0.2836,1.0,6,0,0,0,insufficient budget,0,1,0,1,7,1.5364,1.0,6,1,1761,18,insufficient budget
+PID2Graph Synthetic,227,prior,mixed4,4,1,1,0,0,7,0.4543,0.991304348,6,0,0,0,insufficient budget,0,0,0,0,7,1.7524,0.982608696,6,0,1849,20,insufficient budget
+PID2Graph Synthetic,46,prior,clean,0,0,0,0,1,7,0.2113,1.0,6,0,0,0,insufficient budget,0,0,0,1,7,1.6872,1.0,6,0,1846,18,insufficient budget
+PID2Graph Synthetic,46,prior,crossing,1,1,0,0,1,7,0.3131,1.0,6,0,0,0,insufficient budget,1,0,0,1,7,1.8368,1.0,6,1,1823,19,insufficient budget
+PID2Graph Synthetic,46,prior,aligned,1,0,0,0,0,7,0.1717,0.995918367,6,0,0,0,insufficient budget,0,0,0,0,7,1.6961,0.995918367,6,0,1845,19,insufficient budget
+PID2Graph Synthetic,46,prior,mixed4,4,2,1,0,0,8,0.4159,0.995918367,7,0,0,0,budget,2,1,0,0,8,2.1431,0.995918367,7,0,2071,22,budget
+PID2Graph Synthetic,71,new,clean,0,0,0,0,1,7,0.1841,1.0,6,0,0,0,insufficient budget,0,0,0,1,7,1.7171,1.0,6,0,1824,20,insufficient budget
+PID2Graph Synthetic,71,new,crossing,1,1,0,0,1,7,0.2942,1.0,6,0,0,0,insufficient budget,1,0,0,1,8,1.8096,1.0,7,0,2044,21,budget
+PID2Graph Synthetic,71,new,aligned,1,0,0,0,0,7,0.2047,0.996610169,6,0,0,0,insufficient budget,0,0,0,0,7,1.6684,0.996610169,6,0,1835,19,insufficient budget
+PID2Graph Synthetic,71,new,mixed4,4,2,1,0,0,8,0.4773,0.996610169,7,0,0,0,budget,1,0,0,0,7,1.946,0.989830508,6,0,1838,21,insufficient budget
+PID2Graph Synthetic,84,new,clean,0,0,0,0,1,7,0.1891,1.0,6,0,0,0,queue empty,0,0,0,1,7,1.4887,1.0,6,1,1705,18,insufficient budget
+PID2Graph Synthetic,84,new,crossing,1,1,0,0,1,7,0.3249,1.0,6,0,0,0,insufficient budget,1,0,0,1,8,1.8753,1.0,7,0,1962,22,budget
+PID2Graph Synthetic,84,new,aligned,1,0,1,0,1,7,0.3093,1.0,6,0,0,0,insufficient budget,0,1,0,1,8,1.9363,1.0,7,0,1978,24,budget
+PID2Graph Synthetic,84,new,mixed4,4,1,2,0,0,7,0.4505,0.996226415,6,0,0,0,insufficient budget,0,0,0,0,1,0.3774,0.984962406,1,0,297,4,planner abstained

@@ -92,3 +92,36 @@ Clean removal support increased from 203 to 223 of 240 (+8.33 percentage points)
 **Complex bends.** Selected one eligible solid walk per drawing and available bend count (2–6), using seed 2027. Legs are at least 35 pixels, alternate axes, visit distinct nodes and fit within an 800,000-square-pixel bounding area. There were 237 routes, including 45 six-bend routes. Clean support by count was 47/48, 46/48, 46/48, 45/48 and 39/45 respectively. Aggregate intact support was 223/237 clean, 221/237 Gaussian and 223/237 impulse noise. All 711 interrupted variants were declined. For each drawing and condition we masked the middle 60% of a central leg per route on a shared copy, so overlapping routes can receive multiple interruptions. A separate dropout control masked five sampled solid crossing links per drawing (seed 1507). All 240 requests to remove these genuine links were declined.
 
 **Checkpoint.** The 47 unit tests and Ruff passed. Results are in results/verification.csv and results/bends.csv. The stressors are synthetic. This benchmark measures verification given proposed paths and endpoints, not autonomous route discovery. Six-turn paths and uncertain noisy regions remain review candidates. Stop for review before Phase 3.
+
+## Phase 3 paired comparison
+
+2026-12-29 · Implemented E2 and E3 in a shared LangGraph workflow. A single model picks one constrained menu action each turn. The screen, tool arguments, evidence IDs, line classification, budget, commit checks and stop handling are deterministic. Input is the source drawing and candidate MultiGraph. The model receives summarized observations and candidate hypotheses. Graph changes require a same-session approved trace on the current version. No model training or retrieval was performed.
+
+**Environment.** Python 3.12, langgraph 1.3.6, Ollama 0.40.26, local qwen3:8b Q4_K_M manifest digest 500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41. RTX 5060 Laptop, 100% GPU placement reported by Ollama. Temperature 0, seed 1508, context 2048, thinking disabled, JSON-enumerated action with eight output tokens maximum. No external inference. The initial cold load and warm-up were excluded. Expect timing and inference variation across environments.
+
+**Protocol.** Ran compare.py following the README. Per source select zero-based eligible validation positions 0, 4, 8, 12, 16, 20, 24, 25. Twelve drawings appeared in earlier validation and four were newly accessed (Dataset PID 233 and 236, Synthetic 71 and 84). Corrected the reporting group to use the full previous 24-per-source cohort. Group labels do not enter model or policy decisions. Kept the test split sealed. One clean case and trial 0 from stress.py (seed 1506) for a crossing deletion, aligned insertion and two arbitrary deletions plus two aligned insertions. Thus 64 paired cases, 96 initial errors. Evaluation alone accesses reference graphs. The model and fixed controller receive identical candidates. Unlike Phase 2 probes, no location is supplied.
+
+**Primary comparison.** Eight calls including validation, graph queries, tracing and verification. Each change requires a separate trace and verification. E2 always takes the first eligible action. E3 can change order, query context, stage multiple traces or stop. All calls are counted equally, even though costs differ. Model decisions are counted separately. Mean elapsed times cover workflow execution and evidence writes, excluding input loading, model warm-up, scoring and final artifact export. E2 ran first on each pair.
+
+| Metric | E2 fixed | E3 Qwen |
+|---|---:|---:|
+| Crossing deletions restored | 15/16 | 9/16 |
+| Aligned false edges removed | 12/16 | 11/16 |
+| Mixed errors repaired | 42/64 | 25/64 |
+| All errors repaired | 69/96 | 45/96 |
+| Fully restored corrupted graphs | 27/48 | 20/48 |
+| Clean graphs preserved | 16/16 | 16/16 |
+| New errors observed | 0 | 0 |
+| Mean typed edge F1 over all cases | 0.998953 | 0.997831 |
+| Mean seconds per graph | 0.327 | 1.778 |
+| Tool calls | 449 | 440 |
+
+Node F1 was 1 throughout because nodes are fixed. E3 selected a non-first menu option 277 times in 379 decisions. It used 19 graph queries, 311 traces and 46 verification attempts compared to 316 traces and 69 verification attempts in E2. One E3 proposal was vetoed. E3 used 115,479 prompt tokens and 1,204 generated tokens. The newer four drawings yielded 17/24 E2 and 12/24 E3 recoveries. Paired bootstrap over 16 drawings, 10,000 draws, seed 1508, estimated E3 minus E2 at −25.0 percentage points (95% percentile interval −36.46 to −15.62). This comparison did not support the adaptive advantage hypothesis. It tests one model, prompt, action menu and corruption seed on a small cohort. High F1 mostly reflects unchanged edges.
+
+**Trace audit.** Replayed all edits from initial GraphML, checked graph versions and verifier evidence links, and verified SHA-256 hashes of 627 trace images across both arms. On drawing 233 mixed4, E3 queried topology, inspected the image and removed two spurious links. Two missing edges remained. The CLI reproduces that local example and exports an overlay.
+
+**Supplemental budget experiment.** The primary budget cannot fully repair four errors since validation plus four trace/verify pairs requires at least nine calls. Reran the same 16 mixed cases with compare.py --budget 12, followed by phase3_summary.py runs/phase3/mixed12.csv --audit. E2 improved from 42 to 44/64, fully restoring 1/16. E3 improved from 25 to 29/64, fully restoring 0/16. No new errors observed. Verified another 224 images and replayed all commits. These are repeated cases, not additional independent drawings.
+
+**Coverage limit.** Of 32 mixed-case deletions, 13 were symbol attachments (seven general, five valve, one instrumentation). The current wire-link gate excludes them, setting a ceiling of 51/64 recoveries in the mixed subset even with unlimited calls. Kept them in the denominator. The comparison is against an E2 fixed-order pipeline using the same gate and screen, not the broader Phase 1.5 heuristics. Prioritize attachment verification and planner ranking experiments before attributing the observed gap to LLMs in general.
+
+**Checkpoint.** All 58 unit tests and Ruff passed. The first local model warm-up took about 203 seconds. Extended the request timeout to 300 seconds and bounded queued verification choices for unusually large budgets. Neither change affects the recorded 8- or 12-call menus. Phase 4 remains paused.
