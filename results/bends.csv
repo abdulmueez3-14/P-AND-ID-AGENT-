@@ -1,0 +1,1663 @@
+source,drawing,condition,task,trial,bends,supported,reason
+Dataset PID,109,clean,intact,0,2,1,supported
+Dataset PID,109,clean,intact,1,3,1,supported
+Dataset PID,109,clean,intact,2,4,1,supported
+Dataset PID,109,clean,intact,3,5,1,supported
+Dataset PID,109,clean,intact,4,6,1,supported
+Dataset PID,109,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,109,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,109,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,109,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,109,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,109,gaussian,intact,0,2,1,supported
+Dataset PID,109,gaussian,intact,1,3,1,supported
+Dataset PID,109,gaussian,intact,2,4,1,supported
+Dataset PID,109,gaussian,intact,3,5,1,supported
+Dataset PID,109,gaussian,intact,4,6,1,supported
+Dataset PID,109,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,109,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,109,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,109,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,109,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,109,speckle,intact,0,2,1,supported
+Dataset PID,109,speckle,intact,1,3,1,supported
+Dataset PID,109,speckle,intact,2,4,1,supported
+Dataset PID,109,speckle,intact,3,5,1,supported
+Dataset PID,109,speckle,intact,4,6,1,supported
+Dataset PID,109,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,109,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,109,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,109,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,109,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,109,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,109,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,109,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,109,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,109,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,113,clean,intact,0,2,1,supported
+Dataset PID,113,clean,intact,1,3,1,supported
+Dataset PID,113,clean,intact,2,4,1,supported
+Dataset PID,113,clean,intact,3,5,1,supported
+Dataset PID,113,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,113,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,113,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,113,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,113,gaussian,intact,0,2,1,supported
+Dataset PID,113,gaussian,intact,1,3,1,supported
+Dataset PID,113,gaussian,intact,2,4,1,supported
+Dataset PID,113,gaussian,intact,3,5,1,supported
+Dataset PID,113,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,113,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,113,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,113,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,113,speckle,intact,0,2,1,supported
+Dataset PID,113,speckle,intact,1,3,1,supported
+Dataset PID,113,speckle,intact,2,4,1,supported
+Dataset PID,113,speckle,intact,3,5,1,supported
+Dataset PID,113,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,113,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,113,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,113,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,113,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,113,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,113,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,113,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,113,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,114,clean,intact,0,2,1,supported
+Dataset PID,114,clean,intact,1,3,1,supported
+Dataset PID,114,clean,intact,2,4,1,supported
+Dataset PID,114,clean,intact,3,5,1,supported
+Dataset PID,114,clean,intact,4,6,1,supported
+Dataset PID,114,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,114,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,114,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,114,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,114,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,114,gaussian,intact,0,2,1,supported
+Dataset PID,114,gaussian,intact,1,3,1,supported
+Dataset PID,114,gaussian,intact,2,4,1,supported
+Dataset PID,114,gaussian,intact,3,5,1,supported
+Dataset PID,114,gaussian,intact,4,6,1,supported
+Dataset PID,114,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,114,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,114,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,114,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,114,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,114,speckle,intact,0,2,1,supported
+Dataset PID,114,speckle,intact,1,3,1,supported
+Dataset PID,114,speckle,intact,2,4,1,supported
+Dataset PID,114,speckle,intact,3,5,1,supported
+Dataset PID,114,speckle,intact,4,6,1,supported
+Dataset PID,114,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,114,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,114,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,114,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,114,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,114,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,114,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,114,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,114,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,114,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,116,clean,intact,0,2,1,supported
+Dataset PID,116,clean,intact,1,3,1,supported
+Dataset PID,116,clean,intact,2,4,1,supported
+Dataset PID,116,clean,intact,3,5,1,supported
+Dataset PID,116,clean,intact,4,6,1,supported
+Dataset PID,116,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,116,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,116,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,116,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,116,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,116,gaussian,intact,0,2,1,supported
+Dataset PID,116,gaussian,intact,1,3,1,supported
+Dataset PID,116,gaussian,intact,2,4,1,supported
+Dataset PID,116,gaussian,intact,3,5,1,supported
+Dataset PID,116,gaussian,intact,4,6,1,supported
+Dataset PID,116,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,116,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,116,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,116,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,116,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,116,speckle,intact,0,2,1,supported
+Dataset PID,116,speckle,intact,1,3,1,supported
+Dataset PID,116,speckle,intact,2,4,1,supported
+Dataset PID,116,speckle,intact,3,5,1,supported
+Dataset PID,116,speckle,intact,4,6,1,supported
+Dataset PID,116,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,116,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,116,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,116,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,116,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,116,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,116,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,116,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,116,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,116,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,118,clean,intact,0,2,1,supported
+Dataset PID,118,clean,intact,1,3,1,supported
+Dataset PID,118,clean,intact,2,4,1,supported
+Dataset PID,118,clean,intact,3,5,1,supported
+Dataset PID,118,clean,intact,4,6,1,supported
+Dataset PID,118,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,118,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,118,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,118,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,118,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,118,gaussian,intact,0,2,1,supported
+Dataset PID,118,gaussian,intact,1,3,1,supported
+Dataset PID,118,gaussian,intact,2,4,1,supported
+Dataset PID,118,gaussian,intact,3,5,1,supported
+Dataset PID,118,gaussian,intact,4,6,1,supported
+Dataset PID,118,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,118,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,118,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,118,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,118,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,118,speckle,intact,0,2,1,supported
+Dataset PID,118,speckle,intact,1,3,1,supported
+Dataset PID,118,speckle,intact,2,4,1,supported
+Dataset PID,118,speckle,intact,3,5,1,supported
+Dataset PID,118,speckle,intact,4,6,1,supported
+Dataset PID,118,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,118,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,118,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,118,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,118,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,118,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,118,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,118,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,118,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,118,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,12,clean,intact,0,2,1,supported
+Dataset PID,12,clean,intact,1,3,1,supported
+Dataset PID,12,clean,intact,2,4,1,supported
+Dataset PID,12,clean,intact,3,5,1,supported
+Dataset PID,12,clean,intact,4,6,1,supported
+Dataset PID,12,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,12,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,12,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,12,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,12,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,12,gaussian,intact,0,2,1,supported
+Dataset PID,12,gaussian,intact,1,3,1,supported
+Dataset PID,12,gaussian,intact,2,4,1,supported
+Dataset PID,12,gaussian,intact,3,5,1,supported
+Dataset PID,12,gaussian,intact,4,6,1,supported
+Dataset PID,12,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,12,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,12,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,12,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,12,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,12,speckle,intact,0,2,1,supported
+Dataset PID,12,speckle,intact,1,3,1,supported
+Dataset PID,12,speckle,intact,2,4,1,supported
+Dataset PID,12,speckle,intact,3,5,1,supported
+Dataset PID,12,speckle,intact,4,6,1,supported
+Dataset PID,12,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,12,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,12,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,12,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,12,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,12,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,12,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,12,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,12,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,12,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,120,clean,intact,0,2,1,supported
+Dataset PID,120,clean,intact,1,3,1,supported
+Dataset PID,120,clean,intact,2,4,1,supported
+Dataset PID,120,clean,intact,3,5,1,supported
+Dataset PID,120,clean,intact,4,6,1,supported
+Dataset PID,120,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,120,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,120,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,120,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,120,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,120,gaussian,intact,0,2,1,supported
+Dataset PID,120,gaussian,intact,1,3,1,supported
+Dataset PID,120,gaussian,intact,2,4,1,supported
+Dataset PID,120,gaussian,intact,3,5,1,supported
+Dataset PID,120,gaussian,intact,4,6,1,supported
+Dataset PID,120,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,120,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,120,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,120,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,120,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,120,speckle,intact,0,2,1,supported
+Dataset PID,120,speckle,intact,1,3,1,supported
+Dataset PID,120,speckle,intact,2,4,1,supported
+Dataset PID,120,speckle,intact,3,5,1,supported
+Dataset PID,120,speckle,intact,4,6,1,supported
+Dataset PID,120,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,120,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,120,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,120,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,120,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,120,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,120,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,120,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,120,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,120,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,127,clean,intact,0,2,1,supported
+Dataset PID,127,clean,intact,1,3,1,supported
+Dataset PID,127,clean,intact,2,4,1,supported
+Dataset PID,127,clean,intact,3,5,1,supported
+Dataset PID,127,clean,intact,4,6,1,supported
+Dataset PID,127,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,127,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,127,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,127,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,127,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,127,gaussian,intact,0,2,1,supported
+Dataset PID,127,gaussian,intact,1,3,1,supported
+Dataset PID,127,gaussian,intact,2,4,1,supported
+Dataset PID,127,gaussian,intact,3,5,1,supported
+Dataset PID,127,gaussian,intact,4,6,1,supported
+Dataset PID,127,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,127,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,127,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,127,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,127,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,127,speckle,intact,0,2,1,supported
+Dataset PID,127,speckle,intact,1,3,1,supported
+Dataset PID,127,speckle,intact,2,4,1,supported
+Dataset PID,127,speckle,intact,3,5,1,supported
+Dataset PID,127,speckle,intact,4,6,1,supported
+Dataset PID,127,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,127,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,127,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,127,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,127,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,127,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,127,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,127,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,127,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,127,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,140,clean,intact,0,2,1,supported
+Dataset PID,140,clean,intact,1,3,1,supported
+Dataset PID,140,clean,intact,2,4,1,supported
+Dataset PID,140,clean,intact,3,5,1,supported
+Dataset PID,140,clean,intact,4,6,1,supported
+Dataset PID,140,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,140,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,140,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,140,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,140,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,140,gaussian,intact,0,2,1,supported
+Dataset PID,140,gaussian,intact,1,3,1,supported
+Dataset PID,140,gaussian,intact,2,4,1,supported
+Dataset PID,140,gaussian,intact,3,5,1,supported
+Dataset PID,140,gaussian,intact,4,6,1,supported
+Dataset PID,140,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,140,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,140,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,140,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,140,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,140,speckle,intact,0,2,1,supported
+Dataset PID,140,speckle,intact,1,3,1,supported
+Dataset PID,140,speckle,intact,2,4,1,supported
+Dataset PID,140,speckle,intact,3,5,1,supported
+Dataset PID,140,speckle,intact,4,6,1,supported
+Dataset PID,140,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,140,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,140,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,140,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,140,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,140,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,140,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,140,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,140,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,140,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,156,clean,intact,0,2,1,supported
+Dataset PID,156,clean,intact,1,3,1,supported
+Dataset PID,156,clean,intact,2,4,1,supported
+Dataset PID,156,clean,intact,3,5,1,supported
+Dataset PID,156,clean,intact,4,6,1,supported
+Dataset PID,156,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,156,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,156,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,156,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,156,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,156,gaussian,intact,0,2,1,supported
+Dataset PID,156,gaussian,intact,1,3,1,supported
+Dataset PID,156,gaussian,intact,2,4,1,supported
+Dataset PID,156,gaussian,intact,3,5,1,supported
+Dataset PID,156,gaussian,intact,4,6,1,supported
+Dataset PID,156,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,156,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,156,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,156,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,156,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,156,speckle,intact,0,2,1,supported
+Dataset PID,156,speckle,intact,1,3,1,supported
+Dataset PID,156,speckle,intact,2,4,1,supported
+Dataset PID,156,speckle,intact,3,5,1,supported
+Dataset PID,156,speckle,intact,4,6,1,supported
+Dataset PID,156,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,156,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,156,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,156,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,156,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,156,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,156,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,156,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,156,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,156,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,157,clean,intact,0,2,1,supported
+Dataset PID,157,clean,intact,1,3,1,supported
+Dataset PID,157,clean,intact,2,4,1,supported
+Dataset PID,157,clean,intact,3,5,1,supported
+Dataset PID,157,clean,intact,4,6,1,supported
+Dataset PID,157,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,157,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,157,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,157,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,157,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,157,gaussian,intact,0,2,1,supported
+Dataset PID,157,gaussian,intact,1,3,1,supported
+Dataset PID,157,gaussian,intact,2,4,1,supported
+Dataset PID,157,gaussian,intact,3,5,1,supported
+Dataset PID,157,gaussian,intact,4,6,1,supported
+Dataset PID,157,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,157,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,157,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,157,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,157,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,157,speckle,intact,0,2,1,supported
+Dataset PID,157,speckle,intact,1,3,1,supported
+Dataset PID,157,speckle,intact,2,4,1,supported
+Dataset PID,157,speckle,intact,3,5,1,supported
+Dataset PID,157,speckle,intact,4,6,1,supported
+Dataset PID,157,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,157,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,157,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,157,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,157,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,157,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,157,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,157,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,157,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,157,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,167,clean,intact,0,2,1,supported
+Dataset PID,167,clean,intact,1,3,1,supported
+Dataset PID,167,clean,intact,2,4,1,supported
+Dataset PID,167,clean,intact,3,5,1,supported
+Dataset PID,167,clean,intact,4,6,1,supported
+Dataset PID,167,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,167,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,167,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,167,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,167,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,167,gaussian,intact,0,2,1,supported
+Dataset PID,167,gaussian,intact,1,3,1,supported
+Dataset PID,167,gaussian,intact,2,4,1,supported
+Dataset PID,167,gaussian,intact,3,5,1,supported
+Dataset PID,167,gaussian,intact,4,6,1,supported
+Dataset PID,167,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,167,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,167,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,167,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,167,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,167,speckle,intact,0,2,1,supported
+Dataset PID,167,speckle,intact,1,3,1,supported
+Dataset PID,167,speckle,intact,2,4,1,supported
+Dataset PID,167,speckle,intact,3,5,1,supported
+Dataset PID,167,speckle,intact,4,6,1,supported
+Dataset PID,167,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,167,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,167,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,167,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,167,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,167,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,167,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,167,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,167,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,167,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,174,clean,intact,0,2,1,supported
+Dataset PID,174,clean,intact,1,3,1,supported
+Dataset PID,174,clean,intact,2,4,1,supported
+Dataset PID,174,clean,intact,3,5,1,supported
+Dataset PID,174,clean,intact,4,6,1,supported
+Dataset PID,174,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,174,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,174,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,174,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,174,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,174,gaussian,intact,0,2,1,supported
+Dataset PID,174,gaussian,intact,1,3,1,supported
+Dataset PID,174,gaussian,intact,2,4,1,supported
+Dataset PID,174,gaussian,intact,3,5,1,supported
+Dataset PID,174,gaussian,intact,4,6,1,supported
+Dataset PID,174,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,174,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,174,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,174,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,174,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,174,speckle,intact,0,2,1,supported
+Dataset PID,174,speckle,intact,1,3,1,supported
+Dataset PID,174,speckle,intact,2,4,1,supported
+Dataset PID,174,speckle,intact,3,5,1,supported
+Dataset PID,174,speckle,intact,4,6,1,supported
+Dataset PID,174,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,174,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,174,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,174,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,174,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,174,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,174,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,174,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,174,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,174,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,179,clean,intact,0,2,1,supported
+Dataset PID,179,clean,intact,1,3,1,supported
+Dataset PID,179,clean,intact,2,4,1,supported
+Dataset PID,179,clean,intact,3,5,1,supported
+Dataset PID,179,clean,intact,4,6,1,supported
+Dataset PID,179,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,179,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,179,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,179,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,179,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,179,gaussian,intact,0,2,1,supported
+Dataset PID,179,gaussian,intact,1,3,1,supported
+Dataset PID,179,gaussian,intact,2,4,1,supported
+Dataset PID,179,gaussian,intact,3,5,1,supported
+Dataset PID,179,gaussian,intact,4,6,1,supported
+Dataset PID,179,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,179,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,179,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,179,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,179,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,179,speckle,intact,0,2,1,supported
+Dataset PID,179,speckle,intact,1,3,1,supported
+Dataset PID,179,speckle,intact,2,4,1,supported
+Dataset PID,179,speckle,intact,3,5,1,supported
+Dataset PID,179,speckle,intact,4,6,1,supported
+Dataset PID,179,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,179,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,179,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,179,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,179,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,179,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,179,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,179,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,179,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,179,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,184,clean,intact,0,2,1,supported
+Dataset PID,184,clean,intact,1,3,1,supported
+Dataset PID,184,clean,intact,2,4,1,supported
+Dataset PID,184,clean,intact,3,5,1,supported
+Dataset PID,184,clean,intact,4,6,1,supported
+Dataset PID,184,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,184,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,184,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,184,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,184,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,184,gaussian,intact,0,2,1,supported
+Dataset PID,184,gaussian,intact,1,3,1,supported
+Dataset PID,184,gaussian,intact,2,4,1,supported
+Dataset PID,184,gaussian,intact,3,5,1,supported
+Dataset PID,184,gaussian,intact,4,6,1,supported
+Dataset PID,184,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,184,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,184,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,184,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,184,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,184,speckle,intact,0,2,1,supported
+Dataset PID,184,speckle,intact,1,3,1,supported
+Dataset PID,184,speckle,intact,2,4,1,supported
+Dataset PID,184,speckle,intact,3,5,1,supported
+Dataset PID,184,speckle,intact,4,6,1,supported
+Dataset PID,184,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,184,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,184,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,184,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,184,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,184,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,184,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,184,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,184,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,184,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,19,clean,intact,0,2,1,supported
+Dataset PID,19,clean,intact,1,3,1,supported
+Dataset PID,19,clean,intact,2,4,1,supported
+Dataset PID,19,clean,intact,3,5,1,supported
+Dataset PID,19,clean,intact,4,6,1,supported
+Dataset PID,19,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,19,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,19,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,19,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,19,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,19,gaussian,intact,0,2,1,supported
+Dataset PID,19,gaussian,intact,1,3,1,supported
+Dataset PID,19,gaussian,intact,2,4,1,supported
+Dataset PID,19,gaussian,intact,3,5,1,supported
+Dataset PID,19,gaussian,intact,4,6,1,supported
+Dataset PID,19,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,19,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,19,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,19,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,19,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,19,speckle,intact,0,2,1,supported
+Dataset PID,19,speckle,intact,1,3,1,supported
+Dataset PID,19,speckle,intact,2,4,1,supported
+Dataset PID,19,speckle,intact,3,5,1,supported
+Dataset PID,19,speckle,intact,4,6,1,supported
+Dataset PID,19,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,19,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,19,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,19,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,19,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,19,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,19,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,19,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,19,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,19,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,190,clean,intact,0,2,1,supported
+Dataset PID,190,clean,intact,1,3,1,supported
+Dataset PID,190,clean,intact,2,4,1,supported
+Dataset PID,190,clean,intact,3,5,1,supported
+Dataset PID,190,clean,intact,4,6,1,supported
+Dataset PID,190,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,190,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,190,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,190,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,190,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,190,gaussian,intact,0,2,1,supported
+Dataset PID,190,gaussian,intact,1,3,1,supported
+Dataset PID,190,gaussian,intact,2,4,1,supported
+Dataset PID,190,gaussian,intact,3,5,1,supported
+Dataset PID,190,gaussian,intact,4,6,1,supported
+Dataset PID,190,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,190,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,190,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,190,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,190,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,190,speckle,intact,0,2,1,supported
+Dataset PID,190,speckle,intact,1,3,1,supported
+Dataset PID,190,speckle,intact,2,4,1,supported
+Dataset PID,190,speckle,intact,3,5,1,supported
+Dataset PID,190,speckle,intact,4,6,1,supported
+Dataset PID,190,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,190,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,190,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,190,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,190,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,190,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,190,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,190,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,190,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,190,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,192,clean,intact,0,2,1,supported
+Dataset PID,192,clean,intact,1,3,1,supported
+Dataset PID,192,clean,intact,2,4,1,supported
+Dataset PID,192,clean,intact,3,5,1,supported
+Dataset PID,192,clean,intact,4,6,1,supported
+Dataset PID,192,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,192,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,192,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,192,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,192,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,192,gaussian,intact,0,2,1,supported
+Dataset PID,192,gaussian,intact,1,3,1,supported
+Dataset PID,192,gaussian,intact,2,4,1,supported
+Dataset PID,192,gaussian,intact,3,5,1,supported
+Dataset PID,192,gaussian,intact,4,6,1,supported
+Dataset PID,192,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,192,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,192,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,192,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,192,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,192,speckle,intact,0,2,1,supported
+Dataset PID,192,speckle,intact,1,3,1,supported
+Dataset PID,192,speckle,intact,2,4,1,supported
+Dataset PID,192,speckle,intact,3,5,1,supported
+Dataset PID,192,speckle,intact,4,6,1,supported
+Dataset PID,192,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,192,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,192,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,192,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,192,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,192,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,192,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,192,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,192,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,192,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,202,clean,intact,0,2,1,supported
+Dataset PID,202,clean,intact,1,3,1,supported
+Dataset PID,202,clean,intact,2,4,1,supported
+Dataset PID,202,clean,intact,3,5,1,supported
+Dataset PID,202,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,202,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,202,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,202,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,202,gaussian,intact,0,2,1,supported
+Dataset PID,202,gaussian,intact,1,3,1,supported
+Dataset PID,202,gaussian,intact,2,4,1,supported
+Dataset PID,202,gaussian,intact,3,5,1,supported
+Dataset PID,202,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,202,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,202,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,202,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,202,speckle,intact,0,2,1,supported
+Dataset PID,202,speckle,intact,1,3,1,supported
+Dataset PID,202,speckle,intact,2,4,1,supported
+Dataset PID,202,speckle,intact,3,5,1,supported
+Dataset PID,202,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,202,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,202,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,202,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,202,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,202,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,202,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,202,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,202,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,205,clean,intact,0,2,1,supported
+Dataset PID,205,clean,intact,1,3,1,supported
+Dataset PID,205,clean,intact,2,4,1,supported
+Dataset PID,205,clean,intact,3,5,1,supported
+Dataset PID,205,clean,intact,4,6,1,supported
+Dataset PID,205,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,205,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,205,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,205,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,205,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,205,gaussian,intact,0,2,1,supported
+Dataset PID,205,gaussian,intact,1,3,1,supported
+Dataset PID,205,gaussian,intact,2,4,1,supported
+Dataset PID,205,gaussian,intact,3,5,1,supported
+Dataset PID,205,gaussian,intact,4,6,1,supported
+Dataset PID,205,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,205,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,205,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,205,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,205,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,205,speckle,intact,0,2,1,supported
+Dataset PID,205,speckle,intact,1,3,1,supported
+Dataset PID,205,speckle,intact,2,4,1,supported
+Dataset PID,205,speckle,intact,3,5,1,supported
+Dataset PID,205,speckle,intact,4,6,1,supported
+Dataset PID,205,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,205,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,205,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,205,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,205,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,205,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,205,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,205,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,205,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,205,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,209,clean,intact,0,2,1,supported
+Dataset PID,209,clean,intact,1,3,1,supported
+Dataset PID,209,clean,intact,2,4,1,supported
+Dataset PID,209,clean,intact,3,5,1,supported
+Dataset PID,209,clean,intact,4,6,1,supported
+Dataset PID,209,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,209,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,209,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,209,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,209,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,209,gaussian,intact,0,2,1,supported
+Dataset PID,209,gaussian,intact,1,3,1,supported
+Dataset PID,209,gaussian,intact,2,4,1,supported
+Dataset PID,209,gaussian,intact,3,5,1,supported
+Dataset PID,209,gaussian,intact,4,6,1,supported
+Dataset PID,209,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,209,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,209,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,209,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,209,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,209,speckle,intact,0,2,1,supported
+Dataset PID,209,speckle,intact,1,3,1,supported
+Dataset PID,209,speckle,intact,2,4,1,supported
+Dataset PID,209,speckle,intact,3,5,1,supported
+Dataset PID,209,speckle,intact,4,6,1,supported
+Dataset PID,209,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,209,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,209,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,209,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,209,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,209,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,209,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,209,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,209,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,209,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,213,clean,intact,0,2,1,supported
+Dataset PID,213,clean,intact,1,3,1,supported
+Dataset PID,213,clean,intact,2,4,1,supported
+Dataset PID,213,clean,intact,3,5,1,supported
+Dataset PID,213,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,213,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,213,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,213,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,213,gaussian,intact,0,2,1,supported
+Dataset PID,213,gaussian,intact,1,3,1,supported
+Dataset PID,213,gaussian,intact,2,4,1,supported
+Dataset PID,213,gaussian,intact,3,5,1,supported
+Dataset PID,213,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,213,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,213,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,213,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,213,speckle,intact,0,2,1,supported
+Dataset PID,213,speckle,intact,1,3,1,supported
+Dataset PID,213,speckle,intact,2,4,1,supported
+Dataset PID,213,speckle,intact,3,5,1,supported
+Dataset PID,213,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,213,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,213,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,213,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,213,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,213,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,213,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,213,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,213,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,219,clean,intact,0,2,1,supported
+Dataset PID,219,clean,intact,1,3,1,supported
+Dataset PID,219,clean,intact,2,4,1,supported
+Dataset PID,219,clean,intact,3,5,1,supported
+Dataset PID,219,clean,intact,4,6,1,supported
+Dataset PID,219,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,219,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,219,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,219,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,219,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,219,gaussian,intact,0,2,1,supported
+Dataset PID,219,gaussian,intact,1,3,1,supported
+Dataset PID,219,gaussian,intact,2,4,1,supported
+Dataset PID,219,gaussian,intact,3,5,1,supported
+Dataset PID,219,gaussian,intact,4,6,1,supported
+Dataset PID,219,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,219,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,219,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,219,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,219,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,219,speckle,intact,0,2,1,supported
+Dataset PID,219,speckle,intact,1,3,1,supported
+Dataset PID,219,speckle,intact,2,4,1,supported
+Dataset PID,219,speckle,intact,3,5,1,supported
+Dataset PID,219,speckle,intact,4,6,1,supported
+Dataset PID,219,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,219,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,219,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,219,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,219,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,219,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,219,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,219,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,219,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,219,dropout,remove_true,4,0,0,no corroborating structural conflict
+Dataset PID,229,clean,intact,0,2,1,supported
+Dataset PID,229,clean,intact,1,3,1,supported
+Dataset PID,229,clean,intact,2,4,1,supported
+Dataset PID,229,clean,intact,3,5,1,supported
+Dataset PID,229,clean,intact,4,6,1,supported
+Dataset PID,229,clean,interrupted,0,2,0,incomplete visual support
+Dataset PID,229,clean,interrupted,1,3,0,incomplete visual support
+Dataset PID,229,clean,interrupted,2,4,0,incomplete visual support
+Dataset PID,229,clean,interrupted,3,5,0,incomplete visual support
+Dataset PID,229,clean,interrupted,4,6,0,incomplete visual support
+Dataset PID,229,gaussian,intact,0,2,1,supported
+Dataset PID,229,gaussian,intact,1,3,1,supported
+Dataset PID,229,gaussian,intact,2,4,1,supported
+Dataset PID,229,gaussian,intact,3,5,1,supported
+Dataset PID,229,gaussian,intact,4,6,1,supported
+Dataset PID,229,gaussian,interrupted,0,2,0,incomplete visual support
+Dataset PID,229,gaussian,interrupted,1,3,0,incomplete visual support
+Dataset PID,229,gaussian,interrupted,2,4,0,incomplete visual support
+Dataset PID,229,gaussian,interrupted,3,5,0,incomplete visual support
+Dataset PID,229,gaussian,interrupted,4,6,0,incomplete visual support
+Dataset PID,229,speckle,intact,0,2,1,supported
+Dataset PID,229,speckle,intact,1,3,1,supported
+Dataset PID,229,speckle,intact,2,4,1,supported
+Dataset PID,229,speckle,intact,3,5,1,supported
+Dataset PID,229,speckle,intact,4,6,1,supported
+Dataset PID,229,speckle,interrupted,0,2,0,incomplete visual support
+Dataset PID,229,speckle,interrupted,1,3,0,incomplete visual support
+Dataset PID,229,speckle,interrupted,2,4,0,incomplete visual support
+Dataset PID,229,speckle,interrupted,3,5,0,incomplete visual support
+Dataset PID,229,speckle,interrupted,4,6,0,incomplete visual support
+Dataset PID,229,dropout,remove_true,0,0,0,no corroborating structural conflict
+Dataset PID,229,dropout,remove_true,1,0,0,no corroborating structural conflict
+Dataset PID,229,dropout,remove_true,2,0,0,no corroborating structural conflict
+Dataset PID,229,dropout,remove_true,3,0,0,no corroborating structural conflict
+Dataset PID,229,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,102,clean,intact,0,2,1,supported
+PID2Graph Synthetic,102,clean,intact,1,3,1,supported
+PID2Graph Synthetic,102,clean,intact,2,4,1,supported
+PID2Graph Synthetic,102,clean,intact,3,5,1,supported
+PID2Graph Synthetic,102,clean,intact,4,6,1,supported
+PID2Graph Synthetic,102,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,102,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,102,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,102,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,102,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,102,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,102,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,102,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,102,gaussian,intact,3,5,1,supported
+PID2Graph Synthetic,102,gaussian,intact,4,6,1,supported
+PID2Graph Synthetic,102,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,102,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,102,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,102,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,102,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,102,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,102,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,102,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,102,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,102,speckle,intact,4,6,1,supported
+PID2Graph Synthetic,102,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,102,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,102,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,102,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,102,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,102,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,102,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,102,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,102,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,102,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,109,clean,intact,0,2,1,supported
+PID2Graph Synthetic,109,clean,intact,1,3,1,supported
+PID2Graph Synthetic,109,clean,intact,2,4,1,supported
+PID2Graph Synthetic,109,clean,intact,3,5,1,supported
+PID2Graph Synthetic,109,clean,intact,4,6,1,supported
+PID2Graph Synthetic,109,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,109,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,109,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,109,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,109,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,109,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,109,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,109,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,109,gaussian,intact,3,5,1,supported
+PID2Graph Synthetic,109,gaussian,intact,4,6,1,supported
+PID2Graph Synthetic,109,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,109,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,109,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,109,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,109,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,109,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,109,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,109,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,109,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,109,speckle,intact,4,6,1,supported
+PID2Graph Synthetic,109,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,109,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,109,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,109,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,109,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,109,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,109,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,109,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,109,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,109,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,112,clean,intact,0,2,1,supported
+PID2Graph Synthetic,112,clean,intact,1,3,0,incomplete visual support
+PID2Graph Synthetic,112,clean,intact,2,4,1,supported
+PID2Graph Synthetic,112,clean,intact,3,5,1,supported
+PID2Graph Synthetic,112,clean,intact,4,6,0,incomplete visual support
+PID2Graph Synthetic,112,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,112,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,112,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,112,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,112,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,112,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,112,gaussian,intact,1,3,0,incomplete visual support
+PID2Graph Synthetic,112,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,112,gaussian,intact,3,5,1,supported
+PID2Graph Synthetic,112,gaussian,intact,4,6,0,incomplete visual support
+PID2Graph Synthetic,112,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,112,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,112,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,112,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,112,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,112,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,112,speckle,intact,1,3,0,incomplete visual support
+PID2Graph Synthetic,112,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,112,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,112,speckle,intact,4,6,0,incomplete visual support
+PID2Graph Synthetic,112,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,112,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,112,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,112,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,112,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,112,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,112,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,112,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,112,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,112,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,128,clean,intact,0,2,1,supported
+PID2Graph Synthetic,128,clean,intact,1,3,1,supported
+PID2Graph Synthetic,128,clean,intact,2,4,0,incomplete visual support
+PID2Graph Synthetic,128,clean,intact,3,5,1,supported
+PID2Graph Synthetic,128,clean,intact,4,6,1,supported
+PID2Graph Synthetic,128,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,128,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,128,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,128,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,128,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,128,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,128,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,128,gaussian,intact,2,4,0,incomplete visual support
+PID2Graph Synthetic,128,gaussian,intact,3,5,1,supported
+PID2Graph Synthetic,128,gaussian,intact,4,6,1,supported
+PID2Graph Synthetic,128,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,128,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,128,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,128,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,128,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,128,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,128,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,128,speckle,intact,2,4,0,incomplete visual support
+PID2Graph Synthetic,128,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,128,speckle,intact,4,6,1,supported
+PID2Graph Synthetic,128,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,128,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,128,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,128,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,128,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,128,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,128,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,128,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,128,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,128,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,134,clean,intact,0,2,1,supported
+PID2Graph Synthetic,134,clean,intact,1,3,1,supported
+PID2Graph Synthetic,134,clean,intact,2,4,1,supported
+PID2Graph Synthetic,134,clean,intact,3,5,1,supported
+PID2Graph Synthetic,134,clean,intact,4,6,1,supported
+PID2Graph Synthetic,134,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,134,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,134,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,134,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,134,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,134,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,134,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,134,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,134,gaussian,intact,3,5,1,supported
+PID2Graph Synthetic,134,gaussian,intact,4,6,1,supported
+PID2Graph Synthetic,134,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,134,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,134,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,134,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,134,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,134,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,134,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,134,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,134,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,134,speckle,intact,4,6,1,supported
+PID2Graph Synthetic,134,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,134,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,134,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,134,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,134,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,134,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,134,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,134,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,134,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,134,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,137,clean,intact,0,2,1,supported
+PID2Graph Synthetic,137,clean,intact,1,3,1,supported
+PID2Graph Synthetic,137,clean,intact,2,4,1,supported
+PID2Graph Synthetic,137,clean,intact,3,5,1,supported
+PID2Graph Synthetic,137,clean,intact,4,6,1,supported
+PID2Graph Synthetic,137,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,137,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,137,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,137,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,137,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,137,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,137,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,137,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,137,gaussian,intact,3,5,1,supported
+PID2Graph Synthetic,137,gaussian,intact,4,6,1,supported
+PID2Graph Synthetic,137,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,137,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,137,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,137,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,137,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,137,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,137,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,137,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,137,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,137,speckle,intact,4,6,1,supported
+PID2Graph Synthetic,137,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,137,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,137,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,137,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,137,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,137,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,137,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,137,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,137,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,137,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,139,clean,intact,0,2,1,supported
+PID2Graph Synthetic,139,clean,intact,1,3,1,supported
+PID2Graph Synthetic,139,clean,intact,2,4,1,supported
+PID2Graph Synthetic,139,clean,intact,3,5,1,supported
+PID2Graph Synthetic,139,clean,intact,4,6,1,supported
+PID2Graph Synthetic,139,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,139,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,139,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,139,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,139,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,139,gaussian,intact,0,2,0,incomplete visual support
+PID2Graph Synthetic,139,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,139,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,139,gaussian,intact,3,5,0,incomplete visual support
+PID2Graph Synthetic,139,gaussian,intact,4,6,1,supported
+PID2Graph Synthetic,139,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,139,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,139,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,139,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,139,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,139,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,139,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,139,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,139,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,139,speckle,intact,4,6,1,supported
+PID2Graph Synthetic,139,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,139,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,139,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,139,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,139,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,139,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,139,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,139,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,139,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,139,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,140,clean,intact,0,2,1,supported
+PID2Graph Synthetic,140,clean,intact,1,3,1,supported
+PID2Graph Synthetic,140,clean,intact,2,4,1,supported
+PID2Graph Synthetic,140,clean,intact,3,5,0,incomplete visual support
+PID2Graph Synthetic,140,clean,intact,4,6,0,incomplete visual support
+PID2Graph Synthetic,140,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,140,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,140,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,140,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,140,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,140,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,140,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,140,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,140,gaussian,intact,3,5,0,incomplete visual support
+PID2Graph Synthetic,140,gaussian,intact,4,6,0,incomplete visual support
+PID2Graph Synthetic,140,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,140,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,140,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,140,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,140,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,140,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,140,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,140,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,140,speckle,intact,3,5,0,incomplete visual support
+PID2Graph Synthetic,140,speckle,intact,4,6,0,incomplete visual support
+PID2Graph Synthetic,140,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,140,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,140,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,140,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,140,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,140,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,140,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,140,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,140,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,140,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,141,clean,intact,0,2,1,supported
+PID2Graph Synthetic,141,clean,intact,1,3,1,supported
+PID2Graph Synthetic,141,clean,intact,2,4,1,supported
+PID2Graph Synthetic,141,clean,intact,3,5,1,supported
+PID2Graph Synthetic,141,clean,intact,4,6,1,supported
+PID2Graph Synthetic,141,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,141,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,141,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,141,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,141,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,141,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,141,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,141,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,141,gaussian,intact,3,5,1,supported
+PID2Graph Synthetic,141,gaussian,intact,4,6,1,supported
+PID2Graph Synthetic,141,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,141,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,141,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,141,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,141,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,141,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,141,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,141,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,141,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,141,speckle,intact,4,6,1,supported
+PID2Graph Synthetic,141,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,141,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,141,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,141,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,141,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,141,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,141,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,141,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,141,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,141,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,158,clean,intact,0,2,1,supported
+PID2Graph Synthetic,158,clean,intact,1,3,1,supported
+PID2Graph Synthetic,158,clean,intact,2,4,1,supported
+PID2Graph Synthetic,158,clean,intact,3,5,1,supported
+PID2Graph Synthetic,158,clean,intact,4,6,1,supported
+PID2Graph Synthetic,158,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,158,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,158,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,158,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,158,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,158,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,158,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,158,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,158,gaussian,intact,3,5,1,supported
+PID2Graph Synthetic,158,gaussian,intact,4,6,1,supported
+PID2Graph Synthetic,158,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,158,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,158,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,158,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,158,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,158,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,158,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,158,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,158,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,158,speckle,intact,4,6,1,supported
+PID2Graph Synthetic,158,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,158,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,158,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,158,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,158,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,158,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,158,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,158,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,158,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,158,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,178,clean,intact,0,2,1,supported
+PID2Graph Synthetic,178,clean,intact,1,3,1,supported
+PID2Graph Synthetic,178,clean,intact,2,4,0,incomplete visual support
+PID2Graph Synthetic,178,clean,intact,3,5,0,incomplete visual support
+PID2Graph Synthetic,178,clean,intact,4,6,1,supported
+PID2Graph Synthetic,178,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,178,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,178,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,178,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,178,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,178,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,178,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,178,gaussian,intact,2,4,0,incomplete visual support
+PID2Graph Synthetic,178,gaussian,intact,3,5,0,incomplete visual support
+PID2Graph Synthetic,178,gaussian,intact,4,6,1,supported
+PID2Graph Synthetic,178,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,178,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,178,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,178,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,178,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,178,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,178,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,178,speckle,intact,2,4,0,incomplete visual support
+PID2Graph Synthetic,178,speckle,intact,3,5,0,incomplete visual support
+PID2Graph Synthetic,178,speckle,intact,4,6,1,supported
+PID2Graph Synthetic,178,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,178,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,178,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,178,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,178,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,178,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,178,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,178,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,178,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,178,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,183,clean,intact,0,2,1,supported
+PID2Graph Synthetic,183,clean,intact,1,3,0,incomplete visual support
+PID2Graph Synthetic,183,clean,intact,2,4,1,supported
+PID2Graph Synthetic,183,clean,intact,3,5,1,supported
+PID2Graph Synthetic,183,clean,intact,4,6,1,supported
+PID2Graph Synthetic,183,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,183,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,183,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,183,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,183,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,183,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,183,gaussian,intact,1,3,0,incomplete visual support
+PID2Graph Synthetic,183,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,183,gaussian,intact,3,5,1,supported
+PID2Graph Synthetic,183,gaussian,intact,4,6,1,supported
+PID2Graph Synthetic,183,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,183,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,183,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,183,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,183,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,183,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,183,speckle,intact,1,3,0,incomplete visual support
+PID2Graph Synthetic,183,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,183,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,183,speckle,intact,4,6,1,supported
+PID2Graph Synthetic,183,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,183,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,183,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,183,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,183,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,183,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,183,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,183,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,183,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,183,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,198,clean,intact,0,2,1,supported
+PID2Graph Synthetic,198,clean,intact,1,3,1,supported
+PID2Graph Synthetic,198,clean,intact,2,4,1,supported
+PID2Graph Synthetic,198,clean,intact,3,5,1,supported
+PID2Graph Synthetic,198,clean,intact,4,6,0,incomplete visual support
+PID2Graph Synthetic,198,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,198,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,198,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,198,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,198,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,198,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,198,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,198,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,198,gaussian,intact,3,5,1,supported
+PID2Graph Synthetic,198,gaussian,intact,4,6,0,incomplete visual support
+PID2Graph Synthetic,198,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,198,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,198,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,198,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,198,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,198,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,198,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,198,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,198,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,198,speckle,intact,4,6,0,incomplete visual support
+PID2Graph Synthetic,198,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,198,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,198,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,198,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,198,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,198,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,198,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,198,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,198,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,198,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,215,clean,intact,0,2,1,supported
+PID2Graph Synthetic,215,clean,intact,1,3,1,supported
+PID2Graph Synthetic,215,clean,intact,2,4,1,supported
+PID2Graph Synthetic,215,clean,intact,3,5,1,supported
+PID2Graph Synthetic,215,clean,intact,4,6,1,supported
+PID2Graph Synthetic,215,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,215,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,215,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,215,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,215,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,215,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,215,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,215,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,215,gaussian,intact,3,5,1,supported
+PID2Graph Synthetic,215,gaussian,intact,4,6,1,supported
+PID2Graph Synthetic,215,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,215,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,215,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,215,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,215,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,215,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,215,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,215,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,215,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,215,speckle,intact,4,6,1,supported
+PID2Graph Synthetic,215,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,215,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,215,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,215,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,215,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,215,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,215,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,215,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,215,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,215,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,217,clean,intact,0,2,0,incomplete visual support
+PID2Graph Synthetic,217,clean,intact,1,3,1,supported
+PID2Graph Synthetic,217,clean,intact,2,4,1,supported
+PID2Graph Synthetic,217,clean,intact,3,5,1,supported
+PID2Graph Synthetic,217,clean,intact,4,6,1,supported
+PID2Graph Synthetic,217,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,217,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,217,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,217,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,217,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,217,gaussian,intact,0,2,0,incomplete visual support
+PID2Graph Synthetic,217,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,217,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,217,gaussian,intact,3,5,1,supported
+PID2Graph Synthetic,217,gaussian,intact,4,6,1,supported
+PID2Graph Synthetic,217,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,217,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,217,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,217,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,217,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,217,speckle,intact,0,2,0,incomplete visual support
+PID2Graph Synthetic,217,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,217,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,217,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,217,speckle,intact,4,6,1,supported
+PID2Graph Synthetic,217,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,217,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,217,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,217,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,217,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,217,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,217,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,217,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,217,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,217,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,219,clean,intact,0,2,1,supported
+PID2Graph Synthetic,219,clean,intact,1,3,1,supported
+PID2Graph Synthetic,219,clean,intact,2,4,1,supported
+PID2Graph Synthetic,219,clean,intact,3,5,0,incomplete visual support
+PID2Graph Synthetic,219,clean,intact,4,6,0,incomplete visual support
+PID2Graph Synthetic,219,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,219,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,219,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,219,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,219,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,219,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,219,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,219,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,219,gaussian,intact,3,5,0,incomplete visual support
+PID2Graph Synthetic,219,gaussian,intact,4,6,0,incomplete visual support
+PID2Graph Synthetic,219,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,219,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,219,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,219,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,219,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,219,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,219,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,219,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,219,speckle,intact,3,5,0,incomplete visual support
+PID2Graph Synthetic,219,speckle,intact,4,6,0,incomplete visual support
+PID2Graph Synthetic,219,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,219,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,219,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,219,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,219,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,219,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,219,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,219,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,219,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,219,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,227,clean,intact,0,2,1,supported
+PID2Graph Synthetic,227,clean,intact,1,3,1,supported
+PID2Graph Synthetic,227,clean,intact,2,4,1,supported
+PID2Graph Synthetic,227,clean,intact,3,5,1,supported
+PID2Graph Synthetic,227,clean,intact,4,6,0,incomplete visual support
+PID2Graph Synthetic,227,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,227,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,227,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,227,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,227,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,227,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,227,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,227,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,227,gaussian,intact,3,5,1,supported
+PID2Graph Synthetic,227,gaussian,intact,4,6,0,incomplete visual support
+PID2Graph Synthetic,227,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,227,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,227,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,227,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,227,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,227,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,227,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,227,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,227,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,227,speckle,intact,4,6,0,incomplete visual support
+PID2Graph Synthetic,227,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,227,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,227,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,227,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,227,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,227,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,227,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,227,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,227,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,227,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,232,clean,intact,0,2,1,supported
+PID2Graph Synthetic,232,clean,intact,1,3,1,supported
+PID2Graph Synthetic,232,clean,intact,2,4,1,supported
+PID2Graph Synthetic,232,clean,intact,3,5,1,supported
+PID2Graph Synthetic,232,clean,intact,4,6,1,supported
+PID2Graph Synthetic,232,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,232,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,232,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,232,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,232,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,232,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,232,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,232,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,232,gaussian,intact,3,5,1,supported
+PID2Graph Synthetic,232,gaussian,intact,4,6,1,supported
+PID2Graph Synthetic,232,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,232,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,232,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,232,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,232,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,232,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,232,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,232,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,232,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,232,speckle,intact,4,6,1,supported
+PID2Graph Synthetic,232,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,232,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,232,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,232,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,232,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,232,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,232,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,232,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,232,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,232,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,240,clean,intact,0,2,1,supported
+PID2Graph Synthetic,240,clean,intact,1,3,1,supported
+PID2Graph Synthetic,240,clean,intact,2,4,1,supported
+PID2Graph Synthetic,240,clean,intact,3,5,1,supported
+PID2Graph Synthetic,240,clean,intact,4,6,1,supported
+PID2Graph Synthetic,240,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,240,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,240,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,240,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,240,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,240,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,240,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,240,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,240,gaussian,intact,3,5,1,supported
+PID2Graph Synthetic,240,gaussian,intact,4,6,1,supported
+PID2Graph Synthetic,240,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,240,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,240,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,240,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,240,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,240,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,240,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,240,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,240,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,240,speckle,intact,4,6,1,supported
+PID2Graph Synthetic,240,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,240,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,240,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,240,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,240,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,240,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,240,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,240,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,240,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,240,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,242,clean,intact,0,2,1,supported
+PID2Graph Synthetic,242,clean,intact,1,3,1,supported
+PID2Graph Synthetic,242,clean,intact,2,4,1,supported
+PID2Graph Synthetic,242,clean,intact,3,5,1,supported
+PID2Graph Synthetic,242,clean,intact,4,6,0,incomplete visual support
+PID2Graph Synthetic,242,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,242,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,242,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,242,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,242,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,242,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,242,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,242,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,242,gaussian,intact,3,5,1,supported
+PID2Graph Synthetic,242,gaussian,intact,4,6,0,incomplete visual support
+PID2Graph Synthetic,242,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,242,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,242,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,242,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,242,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,242,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,242,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,242,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,242,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,242,speckle,intact,4,6,0,incomplete visual support
+PID2Graph Synthetic,242,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,242,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,242,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,242,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,242,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,242,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,242,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,242,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,242,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,242,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,46,clean,intact,0,2,1,supported
+PID2Graph Synthetic,46,clean,intact,1,3,1,supported
+PID2Graph Synthetic,46,clean,intact,2,4,1,supported
+PID2Graph Synthetic,46,clean,intact,3,5,1,supported
+PID2Graph Synthetic,46,clean,intact,4,6,1,supported
+PID2Graph Synthetic,46,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,46,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,46,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,46,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,46,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,46,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,46,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,46,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,46,gaussian,intact,3,5,1,supported
+PID2Graph Synthetic,46,gaussian,intact,4,6,1,supported
+PID2Graph Synthetic,46,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,46,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,46,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,46,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,46,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,46,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,46,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,46,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,46,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,46,speckle,intact,4,6,1,supported
+PID2Graph Synthetic,46,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,46,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,46,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,46,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,46,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,46,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,46,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,46,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,46,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,46,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,52,clean,intact,0,2,1,supported
+PID2Graph Synthetic,52,clean,intact,1,3,1,supported
+PID2Graph Synthetic,52,clean,intact,2,4,1,supported
+PID2Graph Synthetic,52,clean,intact,3,5,1,supported
+PID2Graph Synthetic,52,clean,intact,4,6,1,supported
+PID2Graph Synthetic,52,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,52,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,52,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,52,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,52,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,52,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,52,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,52,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,52,gaussian,intact,3,5,1,supported
+PID2Graph Synthetic,52,gaussian,intact,4,6,1,supported
+PID2Graph Synthetic,52,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,52,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,52,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,52,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,52,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,52,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,52,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,52,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,52,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,52,speckle,intact,4,6,1,supported
+PID2Graph Synthetic,52,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,52,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,52,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,52,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,52,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,52,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,52,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,52,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,52,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,52,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,53,clean,intact,0,2,1,supported
+PID2Graph Synthetic,53,clean,intact,1,3,1,supported
+PID2Graph Synthetic,53,clean,intact,2,4,1,supported
+PID2Graph Synthetic,53,clean,intact,3,5,1,supported
+PID2Graph Synthetic,53,clean,intact,4,6,1,supported
+PID2Graph Synthetic,53,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,53,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,53,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,53,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,53,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,53,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,53,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,53,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,53,gaussian,intact,3,5,1,supported
+PID2Graph Synthetic,53,gaussian,intact,4,6,1,supported
+PID2Graph Synthetic,53,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,53,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,53,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,53,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,53,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,53,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,53,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,53,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,53,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,53,speckle,intact,4,6,1,supported
+PID2Graph Synthetic,53,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,53,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,53,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,53,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,53,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,53,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,53,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,53,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,53,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,53,dropout,remove_true,4,0,0,no corroborating structural conflict
+PID2Graph Synthetic,6,clean,intact,0,2,1,supported
+PID2Graph Synthetic,6,clean,intact,1,3,1,supported
+PID2Graph Synthetic,6,clean,intact,2,4,1,supported
+PID2Graph Synthetic,6,clean,intact,3,5,1,supported
+PID2Graph Synthetic,6,clean,intact,4,6,1,supported
+PID2Graph Synthetic,6,clean,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,6,clean,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,6,clean,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,6,clean,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,6,clean,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,6,gaussian,intact,0,2,1,supported
+PID2Graph Synthetic,6,gaussian,intact,1,3,1,supported
+PID2Graph Synthetic,6,gaussian,intact,2,4,1,supported
+PID2Graph Synthetic,6,gaussian,intact,3,5,1,supported
+PID2Graph Synthetic,6,gaussian,intact,4,6,1,supported
+PID2Graph Synthetic,6,gaussian,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,6,gaussian,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,6,gaussian,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,6,gaussian,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,6,gaussian,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,6,speckle,intact,0,2,1,supported
+PID2Graph Synthetic,6,speckle,intact,1,3,1,supported
+PID2Graph Synthetic,6,speckle,intact,2,4,1,supported
+PID2Graph Synthetic,6,speckle,intact,3,5,1,supported
+PID2Graph Synthetic,6,speckle,intact,4,6,1,supported
+PID2Graph Synthetic,6,speckle,interrupted,0,2,0,incomplete visual support
+PID2Graph Synthetic,6,speckle,interrupted,1,3,0,incomplete visual support
+PID2Graph Synthetic,6,speckle,interrupted,2,4,0,incomplete visual support
+PID2Graph Synthetic,6,speckle,interrupted,3,5,0,incomplete visual support
+PID2Graph Synthetic,6,speckle,interrupted,4,6,0,incomplete visual support
+PID2Graph Synthetic,6,dropout,remove_true,0,0,0,no corroborating structural conflict
+PID2Graph Synthetic,6,dropout,remove_true,1,0,0,no corroborating structural conflict
+PID2Graph Synthetic,6,dropout,remove_true,2,0,0,no corroborating structural conflict
+PID2Graph Synthetic,6,dropout,remove_true,3,0,0,no corroborating structural conflict
+PID2Graph Synthetic,6,dropout,remove_true,4,0,0,no corroborating structural conflict

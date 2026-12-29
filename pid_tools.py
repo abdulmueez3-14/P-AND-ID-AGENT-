@@ -59,6 +59,7 @@ def validate(g, size):
 
 
 class Tools:
+    trace_margin = 8
     registry: ClassVar = {
         "crop_image": obs.Crop,
         "inspect_region": obs.Evidence,
@@ -207,10 +208,10 @@ class Tools:
         ]
         xs, ys = zip(*points, strict=True)
         region = (
-            max(0, min(xs) - 8),
-            max(0, min(ys) - 8),
-            min(self._image.width, max(xs) + 9),
-            min(self._image.height, max(ys) + 9),
+            max(0, min(xs) - self.trace_margin),
+            max(0, min(ys) - self.trace_margin),
+            min(self._image.width, max(xs) + self.trace_margin + 1),
+            min(self._image.height, max(ys) + self.trace_margin + 1),
         )
         blockers = set()
         for n, d in g.nodes(data=True):

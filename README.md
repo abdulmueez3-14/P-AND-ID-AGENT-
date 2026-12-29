@@ -148,3 +148,29 @@ uv pip install -r requirements.txt
 ```
 
 The benchmark specifies the endpoint pair. It checks whether evidence supports an edit, independently of whether a planner could discover that pair. The verifier supported 232/240 missing links and 203/240 false-link removals. It declined all 480 harmful controls. These are simulated, aligned crossing cases. The current implementation measures pixels and graph structure. It does not read text, infer drawing conventions, or verify general curved routes. A user-supplied right-angle bend can be measured but remains subject to review.
+
+## Phase 2 verification improvement
+
+[Direct-edge results](results/verification.csv) · [Bends and scan damage](results/bends.csv) · [Method and limitations](LOG.md#verification-improvement)
+
+Use `from verification import Verifier` and initialize it like `Tools`. This opt-in verifier adds a removal check for visible turns at both endpoints with an alternative graph path. The original Phase 2 verifier remains available. For a proposed multi-turn route, call `session.call("inspect_route", nodes=ordered_ids)` with 4–10 distinct wire nodes in graph order. It checks each solid segment and returns an evidence crop, the bend count, segment measurements and a support decision. This does not authorize a direct shortcut between the endpoints.
+
+| Condition | False links eligible for removal | Missing links supported | Intact routes supported |
+|---|---:|---:|---:|
+| Original | 223/240 | 232/240 | 223/237 |
+| Blur and Gaussian noise | 221/240 | 231/240 | 221/237 |
+| Salt-and-pepper noise | 223/240 | 225/240 | 223/237 |
+
+No false additions or genuine-link removals were approved among 1,440 primary negative controls. All 711 interrupted route checks and 240 additional removal requests on damaged genuine links were declined. These are repeated measurements of flagged regions on 48 validation drawings. The observed rates exceed 90% for false-link removal, but the confidence intervals extend below that threshold.
+
+After the Phase 2 environment and cohort setup, run
+
+```powershell
+.venv\Scripts\python -m unittest
+.venv\Scripts\python verify_bench.py
+.venv\Scripts\python bend_bench.py
+.venv\Scripts\python verify_summary.py
+.venv\Scripts\python -c "from verify_summary import summarize, Path; summarize(Path('runs/verification'))"
+```
+
+The first summary reads the committed results. The second reads the local rerun. Raw crops, snapshots and tool events stay under runs/verification.
