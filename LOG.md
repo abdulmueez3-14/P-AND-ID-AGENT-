@@ -209,3 +209,39 @@ negative45.py screened every proposed missing wire on intact inputs. None of 388
 MedianGraph restored 95.31% of missing edges on original drawings and 96.88% under synthetic noise. Both conditions recovered 124/128 total errors. All intact controls remained unchanged. Versus E4, paired missing-edge gains were 3.13 percentage points (95% bootstrap interval 0.00–7.81) and 6.25 (1.56–12.50) respectively. summary45.py resamples 32 drawings 10,000 times with seed 4501. These exploratory intervals measure change on this cohort. They do not establish a population recovery rate above 95%. MedianGraph screened 1,258 pairs on original mixed cases and 1,273 on hard mixed cases. It used 352 calls in each condition, as did E4.
 
 audit45.py replayed all 853 edits across 384 new runs, checked 2,548 crop hashes, 28,883 reference hits and both filtered traces. Zero harmful edits appeared at any revision. FocusVisual and FocusGraph produced identical graphs in all 64 paired mixed cases. The evidence supports better screening and two additional damaged-line recoveries from filtering. It does not show a graph-repair advantage for contextual reranking. All 90 unit tests and Ruff passed. Pause before Phase 5.
+
+## Phase 5 · 2026-12-30
+
+Committed and pushed 5124f66 before fetching held-out contents. PHASE5.md fixes policy versions, budget, engine, threshold choices, cohort selection and analysis. Kept the original E4/E5 reranker separate from M45. Used the current fixed_contact and adaptive controls as E2 and E3. Before opening test data, ran the two extractors on training drawing 0 in both sources and a junction smoke test on validation drawing 109. No pre-existing extractor predictions were available. Built a node-conditioned line extractor and a pixel-only crossing detector using OpenCV. The second intentionally addresses just the junction subgraph. Neither receives reference edges. No YOLO training or OCR. Publish all performance failures.
+
+Used protocol5.py with existing ZIP byte-range extraction. Zenodo returned transient HTTP 504s. Retries of the selected ranges succeeded and all 16 complete pairs passed ZIP CRC verification. A secondary download of two ranges was unnecessary. Excluded Dataset PID/312 before scoring because its thumbnail cosine was 0.980997 against Dataset PID/202. No replacements or tuning. The other 15 complete drawings remained eligible. Extensions of this experiment must not treat these 16 parents as unseen.
+
+Ran benchmark5.py sequentially with local Ollama, then audit5.py, summary5.py and profile5.py. Use results/phase5/screen.csv for hashes and nearest neighbors and environment.json for the exact model and index. The initial graph, per-policy final GraphML, local decision trace and source evidence are retained under runs/phase5. The screen is sensitive to the available development corpus. The public repository omits source drawings, derived crops and weights.
+
+### Held-out outcomes and uncertainty
+
+All 420 policy runs completed without tool or planner failures. Each task had 15 paired drawings. Reported F1 is the unweighted drawing mean. Recovery and harm are counts summed within task.
+
+| Arm | Mixed restored /30 | Mixed removed /30 | Mixed edge F1 | Exact mixed /15 | Lines edge F1 | Junction edge F1 | Junction harm | Calls | Tokens |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| E0 | 0 | 0 | .989958 | 0 | .985691 | .348261 | 0 | 0 | 0 |
+| E1 | 0 | 0 | .989958 | 0 | .985691 | .348261 | 0 | 5 | 0 |
+| E2 | 28 | 25 | .998410 | 10 | .986750 | .346732 | 10 | 646 | 0 |
+| E3 | 28 | 25 | .998410 | 10 | .986750 | .346732 | 10 | 646 | 17605 |
+| E4 | 28 | 28 | .999207 | 12 | .986750 | .346732 | 10 | 650 | 18255 |
+| E5 | 28 | 28 | .999207 | 12 | .986750 | .346732 | 10 | 650 | 18250 |
+| M45 | 29 | 29 | .999509 | 13 | .986750 | .346705 | 11 | 650 | 18244 |
+
+All 15 intact controls were preserved by every arm. No harmful edits in intact, mixed or known-node extraction. E3 minus E2 and E5 minus E4 mean typed edge F1 differences were zero on every task. E4 minus E3 on mixed was +0.07968 percentage points (95% paired interval 0.00000 to 0.16631). M45 minus E2 was +0.10985 (0.03017 to 0.20249) on mixed and −0.00270 (−0.00809 to 0.00000) on junctions. Other frozen contrasts were zero. These intervals use 10,000 paired drawing resamples, seed 5001. The cohort is small, similar templates remain possible, and comparisons are unadjusted.
+
+Known-node extraction yielded 68 missing and nine extra typed edges. E2 through M45 each restored 14 and removed none. Exact graphs increased from two to five. Dataset PID accounted for all 14 restorations among its 26 errors. None of the 51 Synthetic errors was repaired. Post hoc inspection of the M45 residuals found 36 non-solid links among the 44 remaining missing Synthetic edges. The other ten missing edges were solid connector-to-crossing links on Dataset PID. Investigate dashed line extraction and endpoint localization on development data.
+
+The image-only extractor produced 208 missing and 3,557 extra typed edges against the crossing subgraph. Mean node F1 was 0.44291. No arm corrected a junction error. The high number of detected intersections limits the applicability of the existing degree and pixel checks. Treat automatic edits on these outputs as unsafe for unattended use.
+
+### Audit and GPU profile
+
+Rebuilt all candidates and checked 420 outputs, 397 committed edits, 2,409 evidence hashes and 10,252 retrieval hits. Every bad addition involved an endpoint unmatched under the eight-pixel one-to-one rule. E2 through E5 each added ten incorrect links on seven drawings. M45 added eleven on eight. No correct edge was deleted. E3 and E2 had identical final graphs on all 60 inputs, as did E5 and E4. E4 differed from E3 on three inputs and M45 differed from E2 on six. All 98 tests and Ruff passed.
+
+NVIDIA RTX 5060 Laptop, 8,151 MiB, driver 592.27, Ollama 0.40.26. Ollama reported 5,274,117,078 bytes fully GPU resident with 2,048 context after every drawing. NVIDIA telemetry before the timed runs averaged 5,430 MiB with the model already loaded (81 samples including setup). During the benchmark 697 samples averaged 5,413 MiB, 11.91% utilization, 17.15 W and 50.18 °C. Sampled peaks were 5,679 MiB, 69%, 25.34 W and 56 °C. Whole-device measurements include desktop activity. Sampling can miss brief peaks. Per-run controller seconds averaged 0.460 for E2, 0.763 for E3, 1.057 for E4, 0.994 for E5 and 1.061 for M45. E5 shares E4 embedding cache. No training or throughput sweep was performed.
+
+Stop for review before Phase 6. Keep the frozen cohort for reporting. Investigate unmatched junctions and non-solid line extraction on development data before considering a fresh independent evaluation.

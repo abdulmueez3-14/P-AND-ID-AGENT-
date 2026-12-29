@@ -1,0 +1,9 @@
+{
+  "model": "qwen3:8b",
+  "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "ollama": {
+    "version": "0.40.26"
+  },
+  "index": "69485ed00a476bc264749f7464e7f87f87060d74d0b2383fc3e713ffa053aa20",
+  "gpu": "name, driver_version, memory.total [MiB]\nNVIDIA GeForce RTX 5060 Laptop GPU, 592.27, 8151 MiB"
+}

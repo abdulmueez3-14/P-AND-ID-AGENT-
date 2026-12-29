@@ -34,7 +34,7 @@ foreach ($id in 0,1,10,100) {
 }
 ```
 
-Drawings 0, 1 and 10 are development inputs. Drawing 100 is validation. Keep test drawings sealed. Each run writes initial and final GraphML, an overlay and report.json under runs/. Blue marks nodes. Green and red mark accepted and rejected inspections. A source crop is saved when a line is inspected. Repeating the same configuration replaces that run.
+Drawings 0, 1 and 10 are development inputs. Drawing 100 is validation. Preserve unevaluated test drawings. See Phase 5 for the screened cohort. Each run writes initial and final GraphML, an overlay and report.json under runs/. Blue marks nodes. Green and red mark accepted and rejected inspections. A source crop is saved when a line is inspected. Repeating the same configuration replaces that run.
 
 - **clean** leaves the input intact. **missing** samples a connector-to-connector edge. **missing-any** samples any edge. **false** inserts a solid edge between unconnected connectors. Use --count to set severity.
 - **E0** scores the candidate directly. **E1** investigates at most one pair when exactly two connectors have abnormal degree and each remains attached to a different component. It requires near alignment, uninterrupted dark pixels and no intervening annotated object. It can only add a solid edge. Use --budget 0 to disable investigation. Larger budgets currently allow one inspection.
@@ -330,3 +330,54 @@ Each mixed case has two deleted and two added edges. The 12-call experiment reus
 ### Phase 4.5 outcome
 
 At twelve calls MedianGraph restored 61/64 missing edges on original drawings and 62/64 on damaged copies. E4 restored 59 and 58 respectively. MedianGraph removed 63/64 false edges on originals and 62/64 on damaged copies. It fully repaired 28/32 mixed graphs in each condition with zero observed harmful edits. Screening improved repair. The separate graph-context comparison showed no extra repairs. Median filtering was added after inspecting noisy failures on these same validation drawings. The results need independent confirmation.
+
+## Phase 5 · Frozen held-out comparison
+
+[Protocol at freeze](https://github.com/abdulmueez3-14/P-AND-ID-AGENT-/tree/5124f66) · [Measurements](results/phase5) · [Interpretation](LOG.md)
+
+The protocol was committed before test download. It chose eight complete test parents per source by hash. Dataset PID/312 exceeded the preset similarity cutoff (0.981 against validation drawing 202). This left seven Dataset PID and eight PID2Graph Synthetic drawings. The screen is a thumbnail heuristic. Similar drawing families may still cross splits. Treat these parents as evaluated, including the excluded case. Preserve the remaining 87 test parents for future work.
+
+| Policy | Implementation |
+|---|---|
+| E0 | Unchanged candidate |
+| E1 | Original single-gap connector rule |
+| E2 | Fixed order with attachment verification |
+| E3 | Phase 3.5 adaptive strategy using Qwen3 8B |
+| E4 | E3 with CLIP visual retrieval |
+| E5 | E4 with the original shape and graph reranking |
+| M45 | Phase 4.5 directional screening, light context and median retry |
+
+Each policy sees the same input for a given case. Twelve calls is a ceiling. E0 uses none and E1 can inspect one pair. A retrieval batch counts once. Read the four tasks separately.
+
+- **intact** checks preservation of reference graphs.
+- **mixed4** deletes two typed edges and inserts two aligned false links.
+- **lines** infers connections from scratch using pixels and supplied node boxes and classes. Its node F1 is 1 by construction. The extractor uses boundary contacts and axis-aligned ink measurements.
+- **junctions** detects intersections of long horizontal and vertical strokes in the image alone. Predictions include equipment outlines and other incidental intersections. Scores use only reference crossing nodes and edges between them. Matching happens after inference. This tests a limited junction extractor without equipment recognition, OCR or node repair.
+
+### Inspect or reproduce
+
+The first command reads published measurements without downloading drawings. For a local replay use the Phase 4 environment, prior development drawings and training index, pinned Qwen model and NVIDIA telemetry. The duplicate screen uses the local development corpus. Compare its file hashes, nearest neighbors and eligibility with the published screen. Use a fresh runs/phase5 directory for a new benchmark. benchmark5.py skips completed rows on resumption. Keep the original published results intact.
+
+```powershell
+.venv\Scripts\python summary5.py
+.venv\Scripts\python protocol5.py
+.venv\Scripts\python benchmark5.py
+.venv\Scripts\python audit5.py
+.venv\Scripts\python -c "from protocol5 import OUT; from summary5 import summarize; from profile5 import profile; summarize(OUT); profile(OUT)"
+```
+
+The results table records typed multiset edge F1, class-aware node F1, recovered errors and adverse edits. exact counts edge equality and exact_graph requires node equality too. lost counts initially correct edges removed. added_wrong counts new extras. review counts unresolved hypotheses and can include many pairs for the same issue. E1 counts abnormal ports. The GPU trace samples the entire device. Very short runs may have no samples. Timings include controller startup and in-memory replay with warm caches, excluding candidate extraction and final scoring.
+
+### Held-out outcomes
+
+| Policy | Mixed repaired /60 | Exact mixed graphs /15 | Extracted line errors fixed /77 | Image-only junction harm | Mean seconds/run |
+|---|---:|---:|---:|---:|---:|
+| E0 | 0 | 0 | 0 | 0 | 0.006 |
+| E1 | 0 | 0 | 0 | 0 | 0.008 |
+| E2 | 53 | 10 | 14 | 10 | 0.460 |
+| E3 | 53 | 10 | 14 | 10 | 0.763 |
+| E4 | 56 | 12 | 14 | 10 | 1.057 |
+| E5 | 56 | 12 | 14 | 10 | 0.994 |
+| M45 | 58 | 13 | 14 | 11 | 1.061 |
+
+Every policy preserved all 15 intact graphs. M45 recovered 29/30 missing and removed 29/30 false edges in mixed cases. On known-node extraction it restored 14/68 missing and removed 0/9 false edges. All 14 recoveries were on Dataset PID. No policy repaired a pixel-only junction error. Mean junction node F1 was 44.29%. Mean typed edge F1 fell from 34.83% to 34.67% under M45. Keep image-only results under human review. No adaptive planning or graph reranking benefit was demonstrated over the respective controls.
