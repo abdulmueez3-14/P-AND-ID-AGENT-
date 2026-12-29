@@ -93,3 +93,58 @@ Generated CSVs and per-case traces go under runs/robust. The summary reads the c
 | Four missing and four extra | 1,654/1,920 | 92/240 | 157/240 |
 
 The 48 clean controls were unchanged. On the earlier 96 crossing deletions, exact recovery rose from 72 to 90 with eight checks and to 94 with 24. Those replay cases are reported separately. These validation results cover simulated corruptions of graphs with intact nodes.
+
+## Phase 2 · Read-only tools
+
+[Validation results](results/phase2.csv) · [Research notes](LOG.md#phase-2-tools)
+
+Use the pinned requirements, including Pydantic. Each Tools instance snapshots one undirected NetworkX MultiGraph with string node IDs and a grayscale drawing. Coordinates use the original image, with right and bottom crop edges excluded. A new graph version requires a new session. No tool mutates the source or commits edits.
+
+| Tool | Inputs | Returned evidence |
+|---|---|---|
+| crop_image | region [left, top, right, bottom], optional padding | PNG, bounds clipped for padding, scale, SHA-256 |
+| inspect_region | evidence_id of a crop or trace | Ink fraction, intensity range, connected components and quality flag |
+| query_graph | node, depth 0–4, optional target | Induced neighborhood with keyed edges, full degrees and shortest path within depth |
+| validate_graph | No arguments | Errors for broken labels, coordinates and edges, warnings for unusual degrees and parallel edges |
+| trace_connection | u, v, optional bend [x,y] | Pixel coverage, gaps, intervening nodes, line type and source crop |
+| verify_patch | u, v, operation, edge_label, base_version, evidence_id | Support decision and reason for one proposed add or remove |
+
+### Example
+
+After prepare.py, run this Python snippet in the project root. It checks whether a real solid edge should be removed. The expected decision is false.
+
+```python
+from PIL import Image
+from experiment import load
+from prepare import ROOT
+from pid_tools import Tools
+
+path = ROOT / "PID2Graph/Complete/Dataset PID/0.png"
+image = Image.open(path)
+graph = load(path.with_suffix(".graphml"), image.size)
+s = Tools(image, graph, "runs/demo", budget=8)
+pair = {"u": "crossing1", "v": "crossing2"}
+trace = s.call("trace_connection", **pair)
+if trace["status"] == "ok":
+    decision = s.call("verify_patch", **pair, operation="remove",
+                      edge_label="solid", base_version=0,
+                      evidence_id=trace["evidence_id"])
+    print(decision)
+else:
+    print(trace["error"])
+```
+
+Tool calls accept JSON-compatible parameters. A successful call can return supported=false. Missing or altered files, invalid parameters and exhausted budgets return status=error. Failed attempts count against the budget. Each local session directory contains snapshot.json, events.jsonl and image evidence. Both event and evidence IDs belong to that session. The on-disk log is an audit trail, not a resumable session.
+
+### Reproduce the flagged-region evaluation
+
+```powershell
+uv pip install -r requirements.txt
+.venv\Scripts\python prepare.py
+.venv\Scripts\python cohort.py --limit 24
+.venv\Scripts\python -m unittest -v
+.venv\Scripts\python tool_benchmark.py
+.venv\Scripts\python tool_summary.py runs/tools/probes.csv
+```
+
+The benchmark specifies the endpoint pair. It checks whether evidence supports an edit, independently of whether a planner could discover that pair. The verifier supported 232/240 missing links and 203/240 false-link removals. It declined all 480 harmful controls. These are simulated, aligned crossing cases. The current implementation measures pixels and graph structure. It does not read text, infer drawing conventions, or verify general curved routes. A user-supplied right-angle bend can be measured but remains subject to review.

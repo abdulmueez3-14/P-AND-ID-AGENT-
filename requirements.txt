@@ -2,3 +2,4 @@ networkx==3.7
 numpy==2.6.0
 pillow==13.0.0
 opencv-python-headless==5.1.0.95
+pydantic==2.14.4

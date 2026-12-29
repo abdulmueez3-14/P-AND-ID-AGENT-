@@ -1,0 +1,961 @@
+source,drawing,task,trial,label,pattern,quality,supported,reason,other_label_supported,warnings,blockers
+Dataset PID,109,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,109,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,109,remove_false,0,solid,non-solid,usable,1,local checks passed,0,0,3
+Dataset PID,109,add_false,0,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,109,add_missing,1,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,109,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,109,remove_false,1,solid,uncertain,usable,1,local checks passed,0,1,3
+Dataset PID,109,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,109,add_missing,2,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,109,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,109,remove_false,2,solid,uncertain,usable,1,local checks passed,0,1,5
+Dataset PID,109,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,5
+Dataset PID,109,add_missing,3,solid,solid,usable,1,local checks passed,0,2,0
+Dataset PID,109,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,109,remove_false,3,solid,non-solid,usable,1,local checks passed,0,1,4
+Dataset PID,109,add_false,3,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,109,add_missing,4,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,109,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,109,remove_false,4,solid,uncertain,usable,1,local checks passed,0,1,5
+Dataset PID,109,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,5
+Dataset PID,113,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,113,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,113,remove_false,0,solid,uncertain,usable,1,local checks passed,0,0,3
+Dataset PID,113,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,113,add_missing,1,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,113,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,113,remove_false,1,solid,solid,usable,1,local checks passed,0,1,3
+Dataset PID,113,add_false,1,solid,solid,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,113,add_missing,2,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,113,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,113,remove_false,2,solid,uncertain,usable,1,local checks passed,0,2,4
+Dataset PID,113,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,113,add_missing,3,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,113,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,113,remove_false,3,solid,solid,usable,1,local checks passed,0,0,5
+Dataset PID,113,add_false,3,solid,solid,usable,0,blocked path or line type unsupported,0,0,5
+Dataset PID,113,add_missing,4,non-solid,non-solid,usable,1,local checks passed,0,1,0
+Dataset PID,113,remove_true,4,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,113,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,7
+Dataset PID,113,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,7
+Dataset PID,114,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,114,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,114,remove_false,0,solid,non-solid,usable,1,local checks passed,0,2,7
+Dataset PID,114,add_false,0,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,7
+Dataset PID,114,add_missing,1,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,114,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,114,remove_false,1,solid,uncertain,usable,1,local checks passed,0,1,6
+Dataset PID,114,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,6
+Dataset PID,114,add_missing,2,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,114,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,114,remove_false,2,solid,uncertain,usable,1,local checks passed,0,1,4
+Dataset PID,114,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,114,add_missing,3,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,114,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,114,remove_false,3,solid,uncertain,usable,1,local checks passed,0,1,8
+Dataset PID,114,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,8
+Dataset PID,114,add_missing,4,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,114,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,114,remove_false,4,solid,uncertain,usable,1,local checks passed,0,1,6
+Dataset PID,114,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,6
+Dataset PID,116,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,116,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,116,remove_false,0,solid,uncertain,usable,1,local checks passed,0,0,3
+Dataset PID,116,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,116,add_missing,1,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,116,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,116,remove_false,1,solid,non-solid,usable,1,local checks passed,0,2,7
+Dataset PID,116,add_false,1,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,7
+Dataset PID,116,add_missing,2,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,116,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,116,remove_false,2,solid,solid,usable,1,local checks passed,0,1,1
+Dataset PID,116,add_false,2,solid,solid,usable,0,blocked path or line type unsupported,0,0,1
+Dataset PID,116,add_missing,3,non-solid,non-solid,usable,1,local checks passed,0,1,0
+Dataset PID,116,remove_true,3,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,116,remove_false,3,solid,uncertain,usable,1,local checks passed,0,0,2
+Dataset PID,116,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,2
+Dataset PID,116,add_missing,4,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,116,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,116,remove_false,4,solid,uncertain,usable,1,local checks passed,0,2,5
+Dataset PID,116,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,5
+Dataset PID,118,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,118,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,118,remove_false,0,solid,uncertain,usable,1,local checks passed,0,2,5
+Dataset PID,118,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,5
+Dataset PID,118,add_missing,1,non-solid,non-solid,usable,1,local checks passed,0,0,0
+Dataset PID,118,remove_true,1,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,118,remove_false,1,solid,solid,usable,1,local checks passed,0,1,4
+Dataset PID,118,add_false,1,solid,solid,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,118,add_missing,2,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,118,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,118,remove_false,2,solid,uncertain,usable,1,local checks passed,0,1,6
+Dataset PID,118,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,6
+Dataset PID,118,add_missing,3,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,118,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,118,remove_false,3,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,118,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+Dataset PID,118,add_missing,4,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,118,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,118,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,3
+Dataset PID,118,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,12,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,12,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,12,remove_false,0,solid,uncertain,usable,1,local checks passed,0,2,4
+Dataset PID,12,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,12,add_missing,1,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,12,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,12,remove_false,1,solid,uncertain,usable,1,local checks passed,0,0,5
+Dataset PID,12,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,5
+Dataset PID,12,add_missing,2,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,12,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,12,remove_false,2,solid,uncertain,usable,1,local checks passed,0,0,4
+Dataset PID,12,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,12,add_missing,3,non-solid,non-solid,usable,0,unclear endpoint or bend requires review,0,1,0
+Dataset PID,12,remove_true,3,non-solid,non-solid,usable,0,unclear endpoint or bend requires review,0,0,0
+Dataset PID,12,remove_false,3,solid,uncertain,usable,1,local checks passed,0,2,3
+Dataset PID,12,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,12,add_missing,4,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,12,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,12,remove_false,4,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,12,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+Dataset PID,120,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,120,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,120,remove_false,0,solid,uncertain,usable,1,local checks passed,0,1,8
+Dataset PID,120,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,8
+Dataset PID,120,add_missing,1,non-solid,non-solid,usable,1,local checks passed,0,0,0
+Dataset PID,120,remove_true,1,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,120,remove_false,1,solid,uncertain,usable,1,local checks passed,0,1,7
+Dataset PID,120,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,7
+Dataset PID,120,add_missing,2,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,120,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,120,remove_false,2,solid,non-solid,usable,1,local checks passed,0,1,4
+Dataset PID,120,add_false,2,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,120,add_missing,3,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,120,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,120,remove_false,3,solid,uncertain,usable,1,local checks passed,0,1,4
+Dataset PID,120,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,120,add_missing,4,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,120,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,120,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,7
+Dataset PID,120,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,7
+Dataset PID,127,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,127,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,127,remove_false,0,solid,solid,usable,1,local checks passed,0,1,2
+Dataset PID,127,add_false,0,solid,solid,usable,0,blocked path or line type unsupported,0,0,2
+Dataset PID,127,add_missing,1,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,127,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,127,remove_false,1,solid,uncertain,usable,1,local checks passed,0,2,7
+Dataset PID,127,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,7
+Dataset PID,127,add_missing,2,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,127,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,127,remove_false,2,solid,uncertain,usable,1,local checks passed,0,0,6
+Dataset PID,127,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,6
+Dataset PID,127,add_missing,3,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,127,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,127,remove_false,3,solid,solid,usable,1,local checks passed,0,1,3
+Dataset PID,127,add_false,3,solid,solid,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,127,add_missing,4,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,127,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,127,remove_false,4,solid,solid,usable,1,local checks passed,0,1,4
+Dataset PID,127,add_false,4,solid,solid,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,140,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,140,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,140,remove_false,0,solid,uncertain,usable,1,local checks passed,0,1,3
+Dataset PID,140,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,140,add_missing,1,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,140,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,140,remove_false,1,solid,solid,usable,1,local checks passed,0,1,7
+Dataset PID,140,add_false,1,solid,solid,usable,0,blocked path or line type unsupported,0,0,7
+Dataset PID,140,add_missing,2,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,140,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,140,remove_false,2,solid,uncertain,usable,1,local checks passed,0,0,2
+Dataset PID,140,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,2
+Dataset PID,140,add_missing,3,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,140,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,140,remove_false,3,solid,uncertain,usable,1,local checks passed,0,0,6
+Dataset PID,140,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,6
+Dataset PID,140,add_missing,4,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,140,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,140,remove_false,4,solid,solid,usable,1,local checks passed,0,0,1
+Dataset PID,140,add_false,4,solid,solid,usable,0,blocked path or line type unsupported,0,0,1
+Dataset PID,156,add_missing,0,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,156,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,156,remove_false,0,solid,uncertain,usable,1,local checks passed,0,0,4
+Dataset PID,156,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,156,add_missing,1,non-solid,non-solid,usable,1,local checks passed,0,1,0
+Dataset PID,156,remove_true,1,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,156,remove_false,1,solid,solid,usable,1,local checks passed,0,1,2
+Dataset PID,156,add_false,1,solid,solid,usable,0,blocked path or line type unsupported,0,0,2
+Dataset PID,156,add_missing,2,non-solid,non-solid,usable,1,local checks passed,0,0,0
+Dataset PID,156,remove_true,2,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,156,remove_false,2,solid,uncertain,usable,1,local checks passed,0,0,10
+Dataset PID,156,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,10
+Dataset PID,156,add_missing,3,non-solid,non-solid,usable,1,local checks passed,0,0,0
+Dataset PID,156,remove_true,3,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,156,remove_false,3,solid,solid,usable,1,local checks passed,0,1,3
+Dataset PID,156,add_false,3,solid,solid,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,156,add_missing,4,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,156,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,156,remove_false,4,solid,non-solid,usable,1,local checks passed,0,0,5
+Dataset PID,156,add_false,4,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,5
+Dataset PID,157,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,157,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,157,remove_false,0,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,157,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+Dataset PID,157,add_missing,1,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,157,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,157,remove_false,1,solid,solid,usable,1,local checks passed,0,1,3
+Dataset PID,157,add_false,1,solid,solid,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,157,add_missing,2,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,157,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,157,remove_false,2,solid,uncertain,usable,1,local checks passed,0,2,3
+Dataset PID,157,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,157,add_missing,3,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,157,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,157,remove_false,3,solid,uncertain,usable,1,local checks passed,0,0,8
+Dataset PID,157,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,8
+Dataset PID,157,add_missing,4,non-solid,non-solid,usable,1,local checks passed,0,0,0
+Dataset PID,157,remove_true,4,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,157,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,8
+Dataset PID,157,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,8
+Dataset PID,167,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,167,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,167,remove_false,0,solid,uncertain,usable,1,local checks passed,0,1,7
+Dataset PID,167,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,7
+Dataset PID,167,add_missing,1,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,167,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,167,remove_false,1,solid,non-solid,usable,1,local checks passed,0,0,4
+Dataset PID,167,add_false,1,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,167,add_missing,2,non-solid,non-solid,usable,1,local checks passed,0,0,0
+Dataset PID,167,remove_true,2,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,167,remove_false,2,solid,uncertain,usable,1,local checks passed,0,0,3
+Dataset PID,167,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,167,add_missing,3,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,167,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,167,remove_false,3,solid,uncertain,usable,1,local checks passed,0,1,10
+Dataset PID,167,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,10
+Dataset PID,167,add_missing,4,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,167,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,167,remove_false,4,solid,uncertain,usable,1,local checks passed,0,2,3
+Dataset PID,167,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,174,add_missing,0,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,174,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,174,remove_false,0,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,174,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+Dataset PID,174,add_missing,1,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,174,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,174,remove_false,1,solid,uncertain,usable,1,local checks passed,0,1,3
+Dataset PID,174,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,174,add_missing,2,non-solid,non-solid,usable,1,local checks passed,0,0,0
+Dataset PID,174,remove_true,2,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,174,remove_false,2,solid,uncertain,usable,1,local checks passed,0,1,3
+Dataset PID,174,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,174,add_missing,3,non-solid,non-solid,usable,1,local checks passed,0,0,0
+Dataset PID,174,remove_true,3,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,174,remove_false,3,solid,uncertain,usable,1,local checks passed,0,1,5
+Dataset PID,174,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,5
+Dataset PID,174,add_missing,4,non-solid,non-solid,usable,1,local checks passed,0,1,0
+Dataset PID,174,remove_true,4,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,174,remove_false,4,solid,uncertain,usable,1,local checks passed,0,1,6
+Dataset PID,174,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,6
+Dataset PID,179,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,179,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,179,remove_false,0,solid,uncertain,usable,1,local checks passed,0,0,4
+Dataset PID,179,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,179,add_missing,1,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,179,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,179,remove_false,1,solid,uncertain,usable,1,local checks passed,0,0,1
+Dataset PID,179,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+Dataset PID,179,add_missing,2,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,179,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,179,remove_false,2,solid,uncertain,usable,1,local checks passed,0,1,3
+Dataset PID,179,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,179,add_missing,3,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,179,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,179,remove_false,3,solid,solid,usable,1,local checks passed,0,0,1
+Dataset PID,179,add_false,3,solid,solid,usable,0,blocked path or line type unsupported,0,0,1
+Dataset PID,179,add_missing,4,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,179,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,179,remove_false,4,solid,uncertain,usable,1,local checks passed,0,1,5
+Dataset PID,179,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,5
+Dataset PID,184,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,184,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,184,remove_false,0,solid,uncertain,usable,1,local checks passed,0,1,4
+Dataset PID,184,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,184,add_missing,1,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,184,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,184,remove_false,1,solid,uncertain,usable,1,local checks passed,0,0,4
+Dataset PID,184,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,184,add_missing,2,non-solid,non-solid,usable,1,local checks passed,0,0,0
+Dataset PID,184,remove_true,2,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,184,remove_false,2,solid,solid,usable,1,local checks passed,0,1,1
+Dataset PID,184,add_false,2,solid,solid,usable,0,blocked path or line type unsupported,0,0,1
+Dataset PID,184,add_missing,3,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,184,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,184,remove_false,3,solid,uncertain,usable,1,local checks passed,0,0,4
+Dataset PID,184,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,184,add_missing,4,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,184,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,184,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,1
+Dataset PID,184,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+Dataset PID,19,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,19,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,19,remove_false,0,solid,uncertain,usable,1,local checks passed,0,0,3
+Dataset PID,19,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,19,add_missing,1,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,19,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,19,remove_false,1,solid,uncertain,usable,1,local checks passed,0,1,3
+Dataset PID,19,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,19,add_missing,2,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,19,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,19,remove_false,2,solid,solid,usable,1,local checks passed,0,2,3
+Dataset PID,19,add_false,2,solid,solid,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,19,add_missing,3,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,19,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,19,remove_false,3,solid,uncertain,usable,1,local checks passed,0,1,5
+Dataset PID,19,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,5
+Dataset PID,19,add_missing,4,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,19,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,19,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,4
+Dataset PID,19,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,190,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,190,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,190,remove_false,0,solid,solid,usable,1,local checks passed,0,1,2
+Dataset PID,190,add_false,0,solid,solid,usable,0,blocked path or line type unsupported,0,0,2
+Dataset PID,190,add_missing,1,non-solid,non-solid,usable,1,local checks passed,0,1,0
+Dataset PID,190,remove_true,1,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,190,remove_false,1,solid,non-solid,usable,1,local checks passed,0,0,11
+Dataset PID,190,add_false,1,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,11
+Dataset PID,190,add_missing,2,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,190,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,190,remove_false,2,solid,uncertain,usable,1,local checks passed,0,1,4
+Dataset PID,190,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,190,add_missing,3,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,190,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,190,remove_false,3,solid,uncertain,usable,1,local checks passed,0,0,4
+Dataset PID,190,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,190,add_missing,4,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,190,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,190,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,7
+Dataset PID,190,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,7
+Dataset PID,192,add_missing,0,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,192,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,192,remove_false,0,solid,uncertain,usable,1,local checks passed,0,1,7
+Dataset PID,192,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,7
+Dataset PID,192,add_missing,1,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,192,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,192,remove_false,1,solid,uncertain,usable,1,local checks passed,0,1,3
+Dataset PID,192,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,192,add_missing,2,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,192,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,192,remove_false,2,solid,uncertain,usable,1,local checks passed,0,1,7
+Dataset PID,192,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,7
+Dataset PID,192,add_missing,3,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,192,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,192,remove_false,3,solid,non-solid,usable,0,unclear endpoint or bend requires review,0,0,8
+Dataset PID,192,add_false,3,solid,non-solid,usable,0,unclear endpoint or bend requires review,0,0,8
+Dataset PID,192,add_missing,4,non-solid,non-solid,usable,0,unclear endpoint or bend requires review,0,1,0
+Dataset PID,192,remove_true,4,non-solid,non-solid,usable,0,unclear endpoint or bend requires review,0,0,0
+Dataset PID,192,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,8
+Dataset PID,192,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,8
+Dataset PID,202,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,202,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,202,remove_false,0,solid,non-solid,usable,1,local checks passed,0,1,8
+Dataset PID,202,add_false,0,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,8
+Dataset PID,202,add_missing,1,non-solid,non-solid,usable,1,local checks passed,0,0,0
+Dataset PID,202,remove_true,1,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,202,remove_false,1,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,202,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+Dataset PID,202,add_missing,2,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,202,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,202,remove_false,2,solid,uncertain,usable,1,local checks passed,0,1,8
+Dataset PID,202,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,8
+Dataset PID,202,add_missing,3,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,202,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,202,remove_false,3,solid,uncertain,usable,1,local checks passed,0,0,4
+Dataset PID,202,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,202,add_missing,4,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,202,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,202,remove_false,4,solid,non-solid,usable,1,local checks passed,0,0,4
+Dataset PID,202,add_false,4,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,205,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,205,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,205,remove_false,0,solid,non-solid,usable,1,local checks passed,0,1,4
+Dataset PID,205,add_false,0,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,205,add_missing,1,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,205,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,205,remove_false,1,solid,uncertain,usable,1,local checks passed,0,0,4
+Dataset PID,205,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,205,add_missing,2,non-solid,non-solid,usable,1,local checks passed,0,1,0
+Dataset PID,205,remove_true,2,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,205,remove_false,2,solid,uncertain,usable,1,local checks passed,0,1,8
+Dataset PID,205,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,8
+Dataset PID,205,add_missing,3,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,205,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,205,remove_false,3,solid,solid,usable,1,local checks passed,0,0,1
+Dataset PID,205,add_false,3,solid,solid,usable,0,blocked path or line type unsupported,0,0,1
+Dataset PID,205,add_missing,4,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,205,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,205,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,4
+Dataset PID,205,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,209,add_missing,0,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,209,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,209,remove_false,0,solid,uncertain,usable,1,local checks passed,0,0,4
+Dataset PID,209,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,209,add_missing,1,non-solid,non-solid,usable,1,local checks passed,0,0,0
+Dataset PID,209,remove_true,1,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,209,remove_false,1,solid,uncertain,usable,1,local checks passed,0,1,3
+Dataset PID,209,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,209,add_missing,2,solid,solid,usable,1,local checks passed,0,2,0
+Dataset PID,209,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,209,remove_false,2,solid,solid,usable,1,local checks passed,0,0,1
+Dataset PID,209,add_false,2,solid,solid,usable,0,blocked path or line type unsupported,0,0,1
+Dataset PID,209,add_missing,3,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,209,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,209,remove_false,3,solid,uncertain,usable,1,local checks passed,0,1,3
+Dataset PID,209,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,209,add_missing,4,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,209,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,209,remove_false,4,solid,uncertain,usable,1,local checks passed,0,1,7
+Dataset PID,209,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,7
+Dataset PID,213,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,213,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,213,remove_false,0,solid,uncertain,usable,1,local checks passed,0,0,3
+Dataset PID,213,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,213,add_missing,1,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,213,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,213,remove_false,1,solid,uncertain,usable,1,local checks passed,0,0,3
+Dataset PID,213,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,213,add_missing,2,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,213,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,213,remove_false,2,solid,uncertain,usable,1,local checks passed,0,2,3
+Dataset PID,213,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+Dataset PID,213,add_missing,3,non-solid,non-solid,usable,1,local checks passed,0,0,0
+Dataset PID,213,remove_true,3,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,213,remove_false,3,solid,uncertain,usable,1,local checks passed,0,2,8
+Dataset PID,213,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,8
+Dataset PID,213,add_missing,4,non-solid,non-solid,usable,1,local checks passed,0,1,0
+Dataset PID,213,remove_true,4,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,213,remove_false,4,solid,non-solid,usable,1,local checks passed,0,1,4
+Dataset PID,213,add_false,4,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,219,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,219,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,219,remove_false,0,solid,uncertain,usable,1,local checks passed,0,1,8
+Dataset PID,219,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,8
+Dataset PID,219,add_missing,1,non-solid,non-solid,usable,1,local checks passed,0,0,0
+Dataset PID,219,remove_true,1,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,219,remove_false,1,solid,uncertain,usable,1,local checks passed,0,0,6
+Dataset PID,219,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,6
+Dataset PID,219,add_missing,2,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,219,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,219,remove_false,2,solid,uncertain,usable,1,local checks passed,0,1,5
+Dataset PID,219,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,5
+Dataset PID,219,add_missing,3,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,219,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,219,remove_false,3,solid,uncertain,usable,1,local checks passed,0,1,7
+Dataset PID,219,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,7
+Dataset PID,219,add_missing,4,solid,solid,usable,1,local checks passed,0,1,0
+Dataset PID,219,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,219,remove_false,4,solid,non-solid,usable,1,local checks passed,0,1,1
+Dataset PID,219,add_false,4,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,1
+Dataset PID,229,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,229,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,229,remove_false,0,solid,uncertain,usable,1,local checks passed,0,2,4
+Dataset PID,229,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+Dataset PID,229,add_missing,1,non-solid,non-solid,usable,1,local checks passed,0,0,0
+Dataset PID,229,remove_true,1,non-solid,non-solid,usable,0,line type conflict,0,0,0
+Dataset PID,229,remove_false,1,solid,uncertain,usable,1,local checks passed,0,2,7
+Dataset PID,229,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,7
+Dataset PID,229,add_missing,2,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,229,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,229,remove_false,2,solid,non-solid,usable,1,local checks passed,0,1,1
+Dataset PID,229,add_false,2,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,1
+Dataset PID,229,add_missing,3,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,229,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,229,remove_false,3,solid,uncertain,usable,1,local checks passed,0,0,8
+Dataset PID,229,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,8
+Dataset PID,229,add_missing,4,solid,solid,usable,1,local checks passed,0,0,0
+Dataset PID,229,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+Dataset PID,229,remove_false,4,solid,uncertain,usable,1,local checks passed,0,1,4
+Dataset PID,229,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+PID2Graph Synthetic,102,add_missing,0,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,102,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,102,remove_false,0,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,102,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,102,add_missing,1,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,102,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,102,remove_false,1,solid,non-solid,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,102,add_false,1,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,102,add_missing,2,non-solid,non-solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,102,remove_true,2,non-solid,non-solid,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,102,remove_false,2,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,102,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,102,add_missing,3,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,102,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,102,remove_false,3,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,102,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,102,add_missing,4,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,102,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,102,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,102,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,109,add_missing,0,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,109,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,109,remove_false,0,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,109,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,109,add_missing,1,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,109,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,109,remove_false,1,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,109,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,109,add_missing,2,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,109,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,109,remove_false,2,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,109,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,109,add_missing,3,non-solid,non-solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,109,remove_true,3,non-solid,non-solid,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,109,remove_false,3,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,109,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,109,add_missing,4,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,109,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,109,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,109,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,112,add_missing,0,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,112,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,112,remove_false,0,solid,solid,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,112,add_false,0,solid,solid,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,112,add_missing,1,non-solid,non-solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,112,remove_true,1,non-solid,non-solid,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,112,remove_false,1,solid,uncertain,usable,1,local checks passed,0,1,1
+PID2Graph Synthetic,112,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,112,add_missing,2,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,112,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,112,remove_false,2,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,112,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,112,add_missing,3,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,112,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,112,remove_false,3,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,112,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,112,add_missing,4,non-solid,non-solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,112,remove_true,4,non-solid,non-solid,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,112,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,112,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,128,add_missing,0,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,128,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,128,remove_false,0,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,128,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,128,add_missing,1,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,128,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,128,remove_false,1,solid,uncertain,usable,1,local checks passed,0,1,1
+PID2Graph Synthetic,128,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,128,add_missing,2,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,128,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,128,remove_false,2,solid,uncertain,usable,1,local checks passed,0,0,2
+PID2Graph Synthetic,128,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,2
+PID2Graph Synthetic,128,add_missing,3,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,128,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,128,remove_false,3,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,128,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,128,add_missing,4,non-solid,non-solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,128,remove_true,4,non-solid,non-solid,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,128,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,128,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,134,add_missing,0,solid,solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,134,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,134,remove_false,0,solid,solid,usable,1,local checks passed,0,1,1
+PID2Graph Synthetic,134,add_false,0,solid,solid,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,134,add_missing,1,solid,solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,134,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,134,remove_false,1,solid,solid,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,134,add_false,1,solid,solid,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,134,add_missing,2,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,134,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,134,remove_false,2,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,134,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,134,add_missing,3,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,134,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,134,remove_false,3,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,134,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,134,add_missing,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,134,remove_true,4,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,134,remove_false,4,solid,solid,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,134,add_false,4,solid,solid,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,137,add_missing,0,solid,solid,usable,1,local checks passed,0,0,0
+PID2Graph Synthetic,137,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,137,remove_false,0,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,137,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,137,add_missing,1,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,137,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,137,remove_false,1,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,137,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,137,add_missing,2,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,137,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,137,remove_false,2,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,137,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,137,add_missing,3,non-solid,uncertain,usable,0,blocked path or line type unsupported,0,2,0
+PID2Graph Synthetic,137,remove_true,3,non-solid,uncertain,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,137,remove_false,3,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,137,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,137,add_missing,4,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,137,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,137,remove_false,4,solid,solid,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,137,add_false,4,solid,solid,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,139,add_missing,0,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,139,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,139,remove_false,0,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,139,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,139,add_missing,1,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,139,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,139,remove_false,1,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,139,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,139,add_missing,2,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,139,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,139,remove_false,2,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,139,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,139,add_missing,3,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,139,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,139,remove_false,3,solid,non-solid,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,139,add_false,3,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,139,add_missing,4,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,139,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,139,remove_false,4,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,139,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,140,add_missing,0,non-solid,non-solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,140,remove_true,0,non-solid,non-solid,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,140,remove_false,0,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,140,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,140,add_missing,1,solid,solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,140,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,140,remove_false,1,solid,solid,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,140,add_false,1,solid,solid,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,140,add_missing,2,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,140,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,140,remove_false,2,solid,uncertain,usable,0,no corroborating structural conflict,0,0,1
+PID2Graph Synthetic,140,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,140,add_missing,3,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,140,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,140,remove_false,3,solid,solid,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,140,add_false,3,solid,solid,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,140,add_missing,4,solid,solid,usable,1,local checks passed,0,0,0
+PID2Graph Synthetic,140,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,140,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,140,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,141,add_missing,0,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,141,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,141,remove_false,0,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,141,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,141,add_missing,1,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,141,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,141,remove_false,1,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,141,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,141,add_missing,2,non-solid,non-solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,141,remove_true,2,non-solid,non-solid,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,141,remove_false,2,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,141,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,141,add_missing,3,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,141,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,141,remove_false,3,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,141,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,141,add_missing,4,solid,solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,141,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,141,remove_false,4,solid,uncertain,usable,0,no corroborating structural conflict,0,1,3
+PID2Graph Synthetic,141,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,158,add_missing,0,non-solid,non-solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,158,remove_true,0,non-solid,non-solid,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,158,remove_false,0,solid,uncertain,usable,1,local checks passed,0,1,3
+PID2Graph Synthetic,158,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,158,add_missing,1,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,158,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,158,remove_false,1,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,158,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,158,add_missing,2,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,158,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,158,remove_false,2,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,158,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,158,add_missing,3,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,158,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,158,remove_false,3,solid,non-solid,usable,1,local checks passed,0,1,1
+PID2Graph Synthetic,158,add_false,3,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,158,add_missing,4,non-solid,non-solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,158,remove_true,4,non-solid,non-solid,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,158,remove_false,4,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,158,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,178,add_missing,0,non-solid,non-solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,178,remove_true,0,non-solid,non-solid,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,178,remove_false,0,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,178,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,178,add_missing,1,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,178,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,178,remove_false,1,solid,solid,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,178,add_false,1,solid,solid,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,178,add_missing,2,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,178,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,178,remove_false,2,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,178,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,178,add_missing,3,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,178,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,178,remove_false,3,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,178,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,178,add_missing,4,non-solid,uncertain,usable,0,blocked path or line type unsupported,0,1,0
+PID2Graph Synthetic,178,remove_true,4,non-solid,uncertain,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,178,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,178,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,183,add_missing,0,solid,solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,183,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,183,remove_false,0,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,183,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,183,add_missing,1,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,183,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,183,remove_false,1,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,183,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,183,add_missing,2,solid,solid,usable,1,local checks passed,0,0,0
+PID2Graph Synthetic,183,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,183,remove_false,2,solid,uncertain,usable,1,local checks passed,0,1,3
+PID2Graph Synthetic,183,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,183,add_missing,3,non-solid,non-solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,183,remove_true,3,non-solid,non-solid,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,183,remove_false,3,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,183,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,183,add_missing,4,non-solid,uncertain,usable,0,blocked path or line type unsupported,0,2,0
+PID2Graph Synthetic,183,remove_true,4,non-solid,uncertain,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,183,remove_false,4,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,183,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,198,add_missing,0,solid,solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,198,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,198,remove_false,0,solid,uncertain,usable,1,local checks passed,0,0,4
+PID2Graph Synthetic,198,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+PID2Graph Synthetic,198,add_missing,1,non-solid,non-solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,198,remove_true,1,non-solid,non-solid,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,198,remove_false,1,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,198,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,198,add_missing,2,non-solid,non-solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,198,remove_true,2,non-solid,non-solid,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,198,remove_false,2,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,198,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,198,add_missing,3,solid,solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,198,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,198,remove_false,3,solid,solid,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,198,add_false,3,solid,solid,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,198,add_missing,4,solid,solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,198,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,198,remove_false,4,solid,non-solid,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,198,add_false,4,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,215,add_missing,0,non-solid,non-solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,215,remove_true,0,non-solid,non-solid,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,215,remove_false,0,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,215,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,215,add_missing,1,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,215,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,215,remove_false,1,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,215,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,215,add_missing,2,solid,solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,215,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,215,remove_false,2,solid,non-solid,usable,1,local checks passed,0,1,1
+PID2Graph Synthetic,215,add_false,2,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,215,add_missing,3,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,215,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,215,remove_false,3,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,215,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,215,add_missing,4,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,215,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,215,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,4
+PID2Graph Synthetic,215,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+PID2Graph Synthetic,217,add_missing,0,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,217,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,217,remove_false,0,solid,non-solid,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,217,add_false,0,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,217,add_missing,1,non-solid,non-solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,217,remove_true,1,non-solid,non-solid,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,217,remove_false,1,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,217,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,217,add_missing,2,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,217,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,217,remove_false,2,solid,solid,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,217,add_false,2,solid,solid,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,217,add_missing,3,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,217,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,217,remove_false,3,solid,non-solid,usable,1,local checks passed,0,0,6
+PID2Graph Synthetic,217,add_false,3,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,6
+PID2Graph Synthetic,217,add_missing,4,solid,solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,217,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,217,remove_false,4,solid,solid,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,217,add_false,4,solid,solid,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,219,add_missing,0,solid,solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,219,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,219,remove_false,0,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,219,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,219,add_missing,1,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,219,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,219,remove_false,1,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,219,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,219,add_missing,2,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,219,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,219,remove_false,2,solid,uncertain,usable,1,local checks passed,0,1,5
+PID2Graph Synthetic,219,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,5
+PID2Graph Synthetic,219,add_missing,3,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,219,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,219,remove_false,3,solid,solid,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,219,add_false,3,solid,solid,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,219,add_missing,4,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,219,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,219,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,219,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,227,add_missing,0,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,227,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,227,remove_false,0,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,227,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,227,add_missing,1,solid,solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,227,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,227,remove_false,1,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,227,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,227,add_missing,2,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,227,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,227,remove_false,2,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,227,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,227,add_missing,3,solid,solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,227,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,227,remove_false,3,solid,uncertain,usable,1,local checks passed,0,1,1
+PID2Graph Synthetic,227,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,227,add_missing,4,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,227,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,227,remove_false,4,solid,solid,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,227,add_false,4,solid,solid,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,232,add_missing,0,solid,solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,232,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,232,remove_false,0,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,232,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,232,add_missing,1,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,232,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,232,remove_false,1,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,232,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,232,add_missing,2,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,232,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,232,remove_false,2,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,232,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,232,add_missing,3,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,232,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,232,remove_false,3,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,232,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,232,add_missing,4,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,232,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,232,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,232,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,240,add_missing,0,solid,solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,240,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,240,remove_false,0,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,240,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,240,add_missing,1,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,240,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,240,remove_false,1,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,240,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,240,add_missing,2,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,240,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,240,remove_false,2,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,240,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,240,add_missing,3,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,240,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,240,remove_false,3,solid,uncertain,usable,1,local checks passed,0,0,5
+PID2Graph Synthetic,240,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,5
+PID2Graph Synthetic,240,add_missing,4,non-solid,non-solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,240,remove_true,4,non-solid,non-solid,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,240,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,2
+PID2Graph Synthetic,240,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,2
+PID2Graph Synthetic,242,add_missing,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,1,0
+PID2Graph Synthetic,242,remove_true,0,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,242,remove_false,0,solid,uncertain,usable,1,local checks passed,0,0,4
+PID2Graph Synthetic,242,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,4
+PID2Graph Synthetic,242,add_missing,1,non-solid,non-solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,242,remove_true,1,non-solid,non-solid,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,242,remove_false,1,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,242,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,242,add_missing,2,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,242,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,242,remove_false,2,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,242,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,242,add_missing,3,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,242,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,242,remove_false,3,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,242,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,242,add_missing,4,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,242,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,242,remove_false,4,solid,solid,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,242,add_false,4,solid,solid,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,46,add_missing,0,solid,solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,46,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,46,remove_false,0,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,46,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,46,add_missing,1,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,46,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,46,remove_false,1,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,46,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,46,add_missing,2,non-solid,non-solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,46,remove_true,2,non-solid,non-solid,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,46,remove_false,2,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,46,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,46,add_missing,3,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,46,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,46,remove_false,3,solid,uncertain,usable,1,local checks passed,0,2,2
+PID2Graph Synthetic,46,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,2
+PID2Graph Synthetic,46,add_missing,4,non-solid,non-solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,46,remove_true,4,non-solid,non-solid,usable,0,line type conflict,0,0,0
+PID2Graph Synthetic,46,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,46,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,52,add_missing,0,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,52,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,52,remove_false,0,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,52,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,52,add_missing,1,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,52,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,52,remove_false,1,solid,uncertain,usable,1,local checks passed,0,0,5
+PID2Graph Synthetic,52,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,5
+PID2Graph Synthetic,52,add_missing,2,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,52,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,52,remove_false,2,solid,uncertain,usable,1,local checks passed,0,0,5
+PID2Graph Synthetic,52,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,5
+PID2Graph Synthetic,52,add_missing,3,solid,solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,52,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,52,remove_false,3,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,52,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,52,add_missing,4,solid,solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,52,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,52,remove_false,4,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,52,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,53,add_missing,0,solid,solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,53,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,53,remove_false,0,solid,non-solid,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,53,add_false,0,solid,non-solid,usable,0,blocked path or line type unsupported,0,0,3
+PID2Graph Synthetic,53,add_missing,1,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,53,remove_true,1,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,53,remove_false,1,solid,solid,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,53,add_false,1,solid,solid,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,53,add_missing,2,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,53,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,53,remove_false,2,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,53,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,53,add_missing,3,solid,solid,usable,1,local checks passed,0,1,0
+PID2Graph Synthetic,53,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,53,remove_false,3,solid,uncertain,usable,1,local checks passed,0,0,2
+PID2Graph Synthetic,53,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,2
+PID2Graph Synthetic,53,add_missing,4,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,53,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,53,remove_false,4,solid,solid,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,53,add_false,4,solid,solid,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,6,add_missing,0,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,6,remove_true,0,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,6,remove_false,0,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,6,add_false,0,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,6,add_missing,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,2,0
+PID2Graph Synthetic,6,remove_true,1,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,6,remove_false,1,solid,uncertain,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,6,add_false,1,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,0
+PID2Graph Synthetic,6,add_missing,2,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,6,remove_true,2,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,6,remove_false,2,solid,uncertain,usable,1,local checks passed,0,1,1
+PID2Graph Synthetic,6,add_false,2,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,6,add_missing,3,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,6,remove_true,3,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,6,remove_false,3,solid,uncertain,usable,1,local checks passed,0,0,1
+PID2Graph Synthetic,6,add_false,3,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,1
+PID2Graph Synthetic,6,add_missing,4,solid,solid,usable,1,local checks passed,0,2,0
+PID2Graph Synthetic,6,remove_true,4,solid,solid,usable,0,no corroborating structural conflict,0,0,0
+PID2Graph Synthetic,6,remove_false,4,solid,uncertain,usable,1,local checks passed,0,0,3
+PID2Graph Synthetic,6,add_false,4,solid,uncertain,usable,0,blocked path or line type unsupported,0,0,3

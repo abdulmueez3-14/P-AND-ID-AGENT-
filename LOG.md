@@ -53,3 +53,22 @@
 **Final results.** Across 1,200 corrupted graphs with 4,320 errors, E1+ recovered 180 errors and exactly restored 149 graphs. At eight checks the new rules restored 1,892 missing links and removed 1,850 extras, fixing 86.62% of errors and exactly restoring 818 graphs (68.2%). At 24 checks the counts were 2,020 and 2,013, fixing 93.36% and exactly restoring 1,014 graphs (84.5%). No new erroneous edges or lost correct edges were observed in the final runs. All methods preserved all 48 clean graphs. Drawing bootstrap with 10,000 paired resamples, seed 1506, gave 95% recovery intervals of 84.68–88.50% and 91.85–94.79%. On the 16 additional drawings recovery was 1,242/1,440 and 1,330/1,440 respectively.
 
 **Limitations.** The original 96 crossing deletions improved from 72 to 90 to 94 exact repairs. Separate stress cases have different denominators and may overlap the replay. Eight simultaneous errors still left 148/240 graphs incomplete at eight checks and 83/240 at 24. Clean preservation and reference matching do not independently establish evidence quality. Twenty unit tests and lint passed. Stop here pending review.
+
+## Phase 2 tools
+
+2026-12-29 · Implemented strict Pydantic request and observation models, bounded image crops, OpenCV region inspection, keyed NetworkX neighborhood and path retrieval, graph validation, orthogonal strip tracing and a read-only patch verifier. Added snapshot hashes, source artifacts, event timing, version binding and per-session budgets. Preserved the earlier repair baselines. No planner or automatic patch commit is included.
+
+**Test design.** Ran the README Phase 2 commands on the existing 48 validation drawings. Five crossing deletions and five aligned false insertions per drawing were each paired with the opposite control on the original graph. This gives 960 probe sessions over 480 target pairs. Controllers receive the current graph and flagged endpoints. The harness tests both line labels and a stale version. These trials measure decisions at known locations. They do not test autonomous discovery or provide independent test estimates.
+
+**Development finding.** The initial 720 probes included no false-addition controls. The verifier supported 239/240 true removals of injected links. A deliberately erased portion of a genuine line showed why low coverage alone could mislead deletion. Added a structural requirement for a visible skipped point or an overfull endpoint together with a substantial interruption. Added a scan-damage regression and 240 false-addition controls. Kept the stricter rule despite lower acceptance.
+
+| Final proposed operation | Supported | Declined |
+|---|---:|---:|
+| Restore a true crossing link | 232 | 8 |
+| Remove an injected aligned edge | 203 | 37 |
+| Add a nonexistent link | 0 | 240 |
+| Remove a genuine link | 0 | 240 |
+
+**Checks.** All 7,680 calls returned structured success records, including negative decisions. All 960 source crops matched the expected pixels, all depth-two query node sets, edge counts and bounded paths agreed with NetworkX, and all 960 stale-version requests were declined. No alternate-label proposal was supported. Of 240 actual missing links, trace patterns correctly matched 192/195 solid and 42/45 non-solid labels. Six traces were uncertain and two further proposals lacked clear endpoint evidence. Of 37 deferred false removals, 36 lacked structural corroboration and one lacked clear endpoint evidence. The final 435/480 supported legitimate proposals and 0/480 supported harmful controls describe this selected cohort only.
+
+**Artifacts and limits.** See results/phase2.csv for all primary decisions, runs/tools for local PNGs and logs. All 37 unit tests and Ruff passed. Unit coverage includes blank and low-contrast crops, clipping, reversed dashed traces, bends, interrupted lines, parallel edges, stale versions, corrupted and cross-session artifacts, unknown tools and exhausted budgets. The image quality flag is a coarse contrast check. It cannot establish legibility. Trace measurements use a seven-pixel band and assume orthogonal links of at least ten pixels. Verification handles direct connector and crossing links only. Benchmarks did not exercise real extractor errors or independent engineering review. Stop before Phase 3.
