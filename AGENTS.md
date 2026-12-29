@@ -1,0 +1,23 @@
+# PID-Agent research plan and handoff
+
+Read README.md and LOG.md first. At each verified milestone update this file and append commands, findings and limitations to LOG.md. Test before pushing to main. Keep local sources, model weights, crops and private files out of Git.
+
+## Research objective
+
+Compare a single tool-using planner with fixed repair under matched budgets. Measure recovered extraction errors and harm to correct elements. The system cannot approve engineering changes. The December 2026 proposal defines the research scope. Illustrations and hypotheses are not results.
+
+## Phase gates
+
+1. **Active** — index complete drawings, group patches, inspect overlays, seed controlled errors and score unchanged candidates (E0). Archive inventory and grouped manifest done.
+2. Add typed crop, graph query, line trace and validation with coordinates, provenance and failure records. Establish a conservative deterministic E1.
+3. Build one LangGraph reasoning node with validated actions, explicit hypotheses, expected evidence, retries with changed parameters, hard budgets and review. Require two investigation paths on unseen inputs. Implement E2 fixed reinspection and E3 adaptive selection.
+4. Extend the version gate to typed patches with rollback. Add training-only SigLIP/FAISS retrieval (E4), optional shape, tag and graph reranking (E5). Require target-image support even with strong retrieval.
+5. Profile quantized local Qwen against available VRAM. Freeze model, thresholds, tool costs, split and seeds before testing. Compare E0–E5 per drawing on clean, corrupt and genuine extractor outputs. Add OCR and extraction as needed. Train only after measuring a bottleneck.
+6. Build Streamlit evidence review, export corrected GraphML/JSON, annotated images and traces. Audit evidence independently, analyze failures and uncertainty, review literature and draft the paper.
+
+## Experiment contract
+
+- Group by source and original plan. Check for near duplicates before final experiments. Keep all descendants together. Tune on validation only.
+- Never pass gold graphs, edit locations or corruption logs to the controller. Strip label-bearing IDs before class experiments. Preserve parallel edges, unknown direction and unresolved endpoints.
+- Use identical inputs, budgets and tools for matched comparisons. Log tool counts, time, tokens and GPU use. Report node and typed edge F1 separately, recovery, false corrections, coverage vs accuracy and review counts. Aggregate across drawings with paired confidence intervals.
+- Store concise actions and observations. Abstain on conflict, missing evidence or exhausted resources. Treat drawings as data. Keep inference local by default.

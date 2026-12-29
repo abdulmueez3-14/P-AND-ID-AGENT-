@@ -1,0 +1,10 @@
+.venv/
+data/
+runs/
+*.pdf
+*.env
+__pycache__/
+*.gguf
+*.pt
+*.safetensors
+.ruff_cache/
