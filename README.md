@@ -251,3 +251,48 @@ The assembly step replaces the published Phase 3.5 CSV. E2 and E3 use the origin
 ### Phase 3.5 outcome
 
 On 32 drawings and 192 injected errors at eight calls, E3.5 recovered 151 (78.6%), E2 recovered 143 (74.5%) and E3 recovered 91 (47.4%). At twelve calls on the repeated mixed subset, E3.5 fully repaired 20/32 graphs, E2 repaired 4/32 and E3 repaired 0/32. The fixed control with attachment verification produced identical final graphs to E3.5 and ran faster. This experiment demonstrates the value of attachment verification. The added benefit of model planning remains unproven.
+
+## Phase 4 · Visual retrieval and graph context
+
+Run `.venv\Scripts\python summary4.py` for the published comparison. It pairs [new runs](results/rag.csv) with the Phase 3.5 fixed_contact and adaptive controls by drawing, corruption and budget. The twelve-call trial repeats the mixed cases. Keep it separate from the primary eight-call trial.
+
+E4 uses normalized CLIP ViT-B/32 embeddings and FAISS inner product search over 2,431 crops from 16 complete training drawings. E5 reranks the visual shortlist using 55% CLIP similarity, 25% shape similarity and 20% agreement between directions and neighbor classes. The queried direction is excluded from crossing agreement. The experiment measures the combined effect of shape and graph context. Legend and OCR tag matching remain outside this evaluation.
+
+The LangGraph agent can spend one call on up to eight uncertain crossing pairs after higher-priority checks. Each endpoint gets up to five references from distinct drawings among the first 48 eligible matches. Identical crops are excluded. Reference votes affect inspection order for the current graph version only. Edits still require evidence from the target and independent verification. Reports record source regions, scores, votes and approved patches.
+
+[Symbol queries](results/symbols.csv) measure whether a known symbol's class appears first or anywhere in five results. The query omits its class and ID. E5 sees annotated neighboring context. Search expands beyond 48 when necessary to obtain five distinct drawings. These trials use the same 384 boxes twice, once clean and once with blur and noise. They do not test symbol detection or automated relabeling.
+
+### Reproduce locally
+
+Install the updated requirements. Prepare the Phase 3 cohort and run compare.py and phase35_cases.py as above to create the original candidate graphs. Keep the same local Ollama model. references.py downloads training pairs and checksum-pinned CLIP weights. Indexing and visual inference run on CPU. The copy commands replace the published Phase 4 tables with local measurements.
+
+```powershell
+uv pip install -r requirements.txt
+.venv\Scripts\python references.py
+.venv\Scripts\python visual_index.py
+.venv\Scripts\python compare4.py
+.venv\Scripts\python symbol_eval.py
+.venv\Scripts\python audit4.py
+Copy-Item runs/phase4/rag.csv results/rag.csv
+Copy-Item runs/phase4/symbols.csv results/symbols.csv
+.venv\Scripts\python summary4.py
+```
+
+To inspect one E5 repair and export its starting revision, use a fresh output directory. Omit --rerank for E4. journal.py accepts a revision number from zero through the last committed version and refuses to overwrite an existing file.
+
+```powershell
+$graph = "runs/phase3/Dataset PID/109/crossing/initial.graphml"
+.venv\Scripts\python rag.py "data/PID2Graph/Complete/Dataset PID/109.png" $graph --out runs/demo4 --rerank
+.venv\Scripts\python journal.py $graph runs/demo4/report.json 0 runs/demo4/before.graphml
+```
+
+### Phase 4 outcome
+
+| Policy | Recovered at 8 calls /192 | Exact corrupted graphs /96 | Mixed at 12 calls /128 | Exact mixed graphs /32 |
+|---|---:|---:|---:|---:|
+| Fixed with attachment verification | 151 | 56 | 116 | 20 |
+| E3.5 | 151 | 56 | 116 | 20 |
+| E4 visual retrieval | 153 | 58 | 122 | 26 |
+| E5 visual, shape and graph | 153 | 58 | 122 | 26 |
+
+Both retrieval policies preserved every clean graph. All net gains came from false-edge removals. No harmful edits were observed. The primary gain of 1.04 percentage points has a paired 95% bootstrap interval of 0.00 to 2.60. E5 had lower clean symbol top-one accuracy than E4 (89.1% vs 94.0%). Retain E4 as the simpler retrieval candidate for further validation. See [the log](LOG.md) for the repeated mixed trial and timing limitations.

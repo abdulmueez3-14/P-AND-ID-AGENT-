@@ -152,3 +152,24 @@ Node F1 was 1 throughout because nodes are fixed. E3 selected a non-first menu o
 At eight calls, E3.5 recovered 29/32 crossing deletions, 27/32 false links and 95/128 mixed errors. Equivalent E2 counts were 29, 27 and 87. E3 recovered 19, 24 and 48. The cap permits at most three repairs after validation. E2 and E3.5 fully restored 56/96 corrupted graphs and E3 restored 43/96. On the 16-drawing extension alone the respective E2, E3 and E3.5 recovery counts were 74, 46 and 77 out of 96. Input plus output tokens fell from 228,957 for E3 to 35,357 for E3.5. Tool usage increased from 849 to 901 calls. Drawing-level bootstrap (seed 3501, 10,000 paired resamples) gave 95% intervals for E3.5 gains over E2 of 2.08–6.77 percentage points at eight and 12.50–23.44 at twelve, conditional on this cohort and protocol.
 
 **Interpretation.** The revised prompt changed strategy choices. It did not change any final graph compared with either rules control or the first hybrid prompt. The attachment-enabled fixed policy accounts for the observed gain over E2. There is no evidence here of an additional model planning benefit. Preserve this control for future work. Tests passed (71 total) and lint passed. Pause before Phase 4.
+
+## Phase 4 comparison · 2026-12-29
+
+Resumed from 10252fe. Built the CLIP/FAISS index with references.py and visual_index.py (1,299 crossings and 1,132 symbols). Used compare4.py and symbol_eval.py, copied the two tables to results, then ran summary4.py and audit4.py. See README for commands and scoring weights. The index contains 16 training drawings. The 32 validation drawings reuse Phase 3.5 candidates and published controls. Parent and exact image checks leave possible template overlap. The test split remains sealed.
+
+| Budget and policy | Restored | Removed | Exact including clean | Harm | Calls | Model tokens | Mean seconds |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 8 fixed with attachment | 71/96 | 80/96 | 88/128 | 0 | 901 | 0 | 0.286 |
+| 8 E3.5 | 71/96 | 80/96 | 88/128 | 0 | 901 | 35357 | 0.532 |
+| 8 E4 | 71/96 | 82/96 | 90/128 | 0 | 904 | 36790 | 0.747 |
+| 8 E5 | 71/96 | 82/96 | 90/128 | 0 | 904 | 36780 | 0.615 |
+| 12 fixed with attachment | 59/64 | 57/64 | 20/32 | 0 | 353 | 0 | 0.617 |
+| 12 E3.5 | 59/64 | 57/64 | 20/32 | 0 | 352 | 13260 | 0.961 |
+| 12 E4 | 59/64 | 63/64 | 26/32 | 0 | 352 | 13683 | 1.127 |
+| 12 E5 | 59/64 | 63/64 | 26/32 | 0 | 352 | 13677 | 1.101 |
+
+At eight calls the two additional repairs were isolated false links (29/32 vs 27/32). Crossing recovery stayed at 29/32 and mixed recovery at 95/128. At twelve calls the same mixed inputs yielded six more removals. Paired recovery gains over E3.5 were 1.04 percentage points (95% interval 0.00–2.60) and 4.69 (1.56–8.59), respectively, using 10,000 drawing resamples with seed 4003. Each retrieval arm made 97 searches covering 751 pairs at eight calls and 29 covering 223 pairs at twelve. A batch counts as one call. Compute varies, controls are historical and E5 benefits from cached E4 embeddings. Treat timings as descriptive.
+
+Known-box symbol retrieval used seed 4002. Clean top-one and top-five counts were 361 and 381 for E4, 342 and 380 for E5. With synthetic noise these were 334 and 378 for E4, 335 and 371 for E5. Each denominator is 384. General and valve account for 323 boxes. The first diagnostic stopped when 48 matches lacked five distinct parents. Expanded symbol search and reran all queries. E5 combines shape and graph cues, so these data cannot isolate the effect of graph context.
+
+All 80 tests and Ruff passed. Audited 2,431 reference files, 19,384 returned hits, 1,384 source crops and 550 edits across 320 runs. Replayed revisions and found identical E4 and E5 final graphs in all 160 pairs. CLI rollback on Dataset PID/109 restored the original graph exactly. Retain E4 for further studies. Missing-link recovery remains unchanged. Await review before Phase 5.
