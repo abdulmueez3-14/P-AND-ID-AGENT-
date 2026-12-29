@@ -41,3 +41,29 @@ Drawings 0, 1 and 10 are development inputs. Drawing 100 is validation. Keep tes
 - Exact node IDs are valid for this edge-only experiment. Typed undirected edge counts retain multiplicity. Recovery measures initial errors fixed. False correction measures loss of initially correct elements. New extras are counted separately. Undefined ratios are null. Review lists abnormal connectors only. An empty queue cannot rule out undetected errors.
 
 This is a deterministic baseline. The planner, retrieval and general extraction stages remain open. See the log for smoke tests and their limitations.
+
+## Phase 1.5 · Paired validation
+
+Run after setup. The cohort script downloads additional Zenodo ranges and verifies member CRCs. Allow about 180 MB for ranges and extracted pairs in addition to the original sample.
+
+```powershell
+.venv\Scripts\python cohort.py
+.venv\Scripts\python benchmark.py
+.venv\Scripts\python summarize.py runs/phase15/validation.csv
+.venv\Scripts\python -m unittest -v
+```
+
+[Recorded per-case metrics](results/phase15.csv) · [Method and limitations](LOG.md#phase-15--2026-12-29)
+
+| Single-error task | Original E1 | Enhanced E1+ | E1+ drawing bootstrap 95% interval |
+|---|---:|---:|---:|
+| Missing edge, any type | 11/320 | 293/320 (91.6%) | 87.5–95.3% |
+| Random false connector link | 0/320 | 312/320 (97.5%) | 95.6–99.1% |
+| Nearest eligible false connector link | 0/320 | 317/320 (99.1%) | 97.8–100% |
+| Clean graphs preserved | 32/32 | 32/32 | — |
+
+E1+ checks attachments against symbol boundaries and local ink. It traces aligned segments between adjacent ports or crossings and looks for solid or dashed patterns. It removes a solid link between two overloaded connectors only when the direct segment lacks support off axis or both ports visibly belong to the same intervening symbol. It can commit one edit and abstains if candidates compete or exceed budget. Run traces are under runs/phase15 by source, drawing, mode and seed.
+
+Each CSV row compares identical input graphs. Recovery requires the correct endpoints and edge type. Harm counts lost correct edges plus new extras. Calls count candidate image inspections, excluding graph scans. Time measures repair only and varies by machine. Budget exhaustion refers to E1+. Node F1 remained 1 because these trials change only edges.
+
+These are development results on 32 validation drawings. Some seeds repeat nearby insertions. The benchmark assumes correct nodes and at most one corrupted edge. False insertions are restricted to connectors. Crossings, multiple errors, incorrect nodes and real extractor outputs need further evaluation.
