@@ -1,0 +1,10 @@
+# Phase 5.5 freeze
+
+Before fresh downloads, lock the trained ONNX hash in fresh55.py and preserve the previous 16 screened parents as ineligible. Sample eight per studied source by hash. Apply the Phase 5 similarity screen against previously available images and earlier selected drawings, including excluded parents. No replacement or test-time tuning.
+
+Train on the 16 complete training parents of the reference library. Use 16 validation parents for threshold selection. Keep detections at 0.45 for crossings and 0.20 for symbols. Evaluate highest-score first with one-to-one matches within eight pixels for crossings and same-class IoU ≥ 0.5 for symbol boxes. Report micro precision and recall. Treat scores as ranking signals, not calibrated probabilities.
+
+On every eligible fresh drawing, compare Phase 5 extraction plus M45, the same extraction plus the stricter endpoint gate, and new extraction plus that gate. Evaluate both known-node lines and image-only crossing graphs. Report initial and final mean typed edge F1 under Phase 5 matching, class-specific non-solid edge precision/recall, successful and harmful edits separately. Count loss of an initially correct edge or addition of a new incorrect edge as harm. Target zero harm on the revised pipeline. Use mixed4 trial zero as a separate positive control with the new gate. Preserve all abstentions and report coverage. Use the same 12-call limit, local Qwen3 8B digest, retrieval library and planner as Phase 5. Record uncertainty with paired drawing bootstrap (10,000 resamples, seed 5502). Detector and extraction costs are outside this budget.
+
+Endpoint verification can veto existing approvals. A crossing requires one detection within six pixels scoring at least 0.90. Connector checks use a unique owner and facing direction. Veto direct crossing additions through detected symbol interiors. The revised extractor accepts short dash patterns and small axis offsets, checks port direction and suppresses direct wires through detected symbols. No learned symbol-to-port assignment or OCR. No Phase 6 work.
+
