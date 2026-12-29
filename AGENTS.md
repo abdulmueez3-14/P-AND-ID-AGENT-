@@ -9,7 +9,7 @@ Compare a single tool-using planner with fixed repair under matched budgets. Mea
 ## Phase gates
 
 1. **Sample verified** — index complete drawings, group patches, inspect overlays, seed controlled errors and score unchanged candidates (E0). Archive inventory, grouped manifest and 16 E0/E1 smoke runs done. Expand to node corruption before broad evaluation.
-1.5. **Validation complete, paused for review** — E1+ added alongside unchanged E1. See LOG.md and results/phase15.csv for 992 paired runs. Keep the test split sealed. Prioritize residual crossing errors and multi-error stress tests when authorized.
+1.5. **Validation complete, paused for review** — E1+ added alongside unchanged E1. See LOG.md and results/phase15.csv for 992 paired runs. Keep the test split sealed. Robustness extension complete. See results/robustness.csv (1,248 cases) and results/crossing_replay.csv (96 replays). Remain paused before Phase 2. The main residual weakness is whole-graph recovery under eight simultaneous errors.
 2. **Pending** — E1 straight-line check, crop and review implemented. Add typed crop, graph query, line trace and validation with coordinates, provenance and failure records. Establish a conservative deterministic E1.
 3. Build one LangGraph reasoning node with validated actions, explicit hypotheses, expected evidence, retries with changed parameters, hard budgets and review. Require two investigation paths on unseen inputs. Implement E2 fixed reinspection and E3 adaptive selection.
 4. Extend the version gate to typed patches with rollback. Add training-only SigLIP/FAISS retrieval (E4), optional shape, tag and graph reranking (E5). Require target-image support even with strong retrieval.

@@ -36,3 +36,20 @@
 **Residual errors.** Missing edges recovered by endpoint type were 92/92 symbol attachments, 12/12 connector pairs, 117/120 connector–crossing and 72/96 crossing–crossing. Twenty-four deletion runs exhausted the budget. Eight random and three nearby false edges remained. Local pixel heuristics and degree assumptions are specific to these two sources. Annotation agreement is not independent visual evidence review. Real extraction errors, missing nodes, multi-error cases and cross-drawing duplicate checks remain untested.
 
 **Checkpoint.** Stop after Phase 1.5 for review. No planner, training or Phase 2 work started in this session.
+
+## Robustness checkpoint
+
+2026-12-29 · Phase 1.5 extension. Preserved E1+ at 292eea1. No Phase 2 work or test split evaluation.
+
+**Inputs and protocol.** Ran cohort.py --limit 24, stress.py, replay_crossings.py, stress_summary.py and unittest per README. Selected the first 24 eligible validation drawings per source using the previous ordering. The 32 prior and 16 additional drawings each contribute one clean control and five trials per corruption type. Each drawing starts with RNG seed 1506. Identical cases go to E1+ and the new rules. The controller receives only the candidate, image and cap. Each trace is replayed and checked against its output. Exact recovery includes edge type and multiplicity. Node labels and IDs remain unchanged.
+
+- Single deletions sample five distinct crossing edges. Single false links connect aligned, unconnected crossings from the shortest third of candidate distances (minimum pool of eight).
+- Swaps replace two disjoint solid crossing links with two nonedges, preserving degrees. Sample five of the 25 shortest replacement pairs. Each swap counts as four errors.
+- Mixed cases remove two or four arbitrary edges and insert equally many aligned solid crossing links. Trials can overlap. This is a controlled benchmark with accurate nodes and orthogonal drawing conventions.
+- E1+ has a single-edit ceiling. Its low aggregate recovery reflects that structural limitation as well as its connector-specific removal logic. At the same eight-inspection ceiling E1+ used 4,638 image checks on corrupted cases and the revised rules used 9,565. The 24-check run used 23,568. A check is a candidate inspection, not a fixed amount of compute.
+
+**Development observations.** The pilot misclassified one solid segment as dashed in two swap cases. It also kept checking resolved high-degree crossings. Rechecked current degree before spending those inspections. Requiring all gap intervals to match too closely led to extra abstentions. Final rules require at least three gaps and median absolute deviation no greater than 35% of the median interval. The validation cohort was reused for these changes, including the 16 additional drawings. Intervals are descriptive and do not adjust for this tuning.
+
+**Final results.** Across 1,200 corrupted graphs with 4,320 errors, E1+ recovered 180 errors and exactly restored 149 graphs. At eight checks the new rules restored 1,892 missing links and removed 1,850 extras, fixing 86.62% of errors and exactly restoring 818 graphs (68.2%). At 24 checks the counts were 2,020 and 2,013, fixing 93.36% and exactly restoring 1,014 graphs (84.5%). No new erroneous edges or lost correct edges were observed in the final runs. All methods preserved all 48 clean graphs. Drawing bootstrap with 10,000 paired resamples, seed 1506, gave 95% recovery intervals of 84.68–88.50% and 91.85–94.79%. On the 16 additional drawings recovery was 1,242/1,440 and 1,330/1,440 respectively.
+
+**Limitations.** The original 96 crossing deletions improved from 72 to 90 to 94 exact repairs. Separate stress cases have different denominators and may overlap the replay. Eight simultaneous errors still left 148/240 graphs incomplete at eight checks and 83/240 at 24. Clean preservation and reference matching do not independently establish evidence quality. Twenty unit tests and lint passed. Stop here pending review.

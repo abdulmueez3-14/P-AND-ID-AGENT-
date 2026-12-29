@@ -12,7 +12,7 @@ from prepare import ROOT, Sample, download, split
 SOURCES = ("Dataset PID", "PID2Graph Synthetic")
 
 
-def cohort():
+def cohort(limit=16):
     with zipfile.ZipFile(ROOT / "tail") as archive:
         for source in SOURCES:
             names = sorted(
@@ -23,7 +23,7 @@ def cohort():
                 and split(source + "/" + Path(n).stem) == "validation"
                 and not (source == "Dataset PID" and Path(n).stem == "100")
             )
-            yield from names[:16]
+            yield from names[:limit]
 
 
 def fetch(pair):
@@ -54,13 +54,18 @@ def fetch(pair):
 
 
 if __name__ == "__main__":
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--limit", type=int, choices=(16, 24), default=16)
+    args = parser.parse_args()
     with zipfile.ZipFile(Sample()) as archive:
         pairs = [
             (
                 archive.getinfo(str(Path(n).with_suffix(".graphml").as_posix())),
                 archive.getinfo(n),
             )
-            for n in cohort()
+            for n in cohort(args.limit)
         ]
         with ThreadPoolExecutor(4) as pool:
             list(pool.map(fetch, pairs))

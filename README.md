@@ -67,3 +67,29 @@ E1+ checks attachments against symbol boundaries and local ink. It traces aligne
 Each CSV row compares identical input graphs. Recovery requires the correct endpoints and edge type. Harm counts lost correct edges plus new extras. Calls count candidate image inspections, excluding graph scans. Time measures repair only and varies by machine. Budget exhaustion refers to E1+. Node F1 remained 1 because these trials change only edges.
 
 These are development results on 32 validation drawings. Some seeds repeat nearby insertions. The benchmark assumes correct nodes and at most one corrupted edge. False insertions are restricted to connectors. Crossings, multiple errors, incorrect nodes and real extractor outputs need further evaluation.
+
+## Robustness checkpoint · Phase 1.5
+
+[Stress cases](results/robustness.csv) · [Original crossing replay](results/crossing_replay.csv) · [Protocol and caveats](LOG.md#robustness-checkpoint)
+
+The revised deterministic rules can commit several independent edits. They check crossing links for skipped junctions and unsupported paths, prioritize missing branches, and require repeated gaps to infer a dashed line. Run after initial setup with the original Phase 1.5 CSV present.
+
+```powershell
+.venv\Scripts\python cohort.py --limit 24
+.venv\Scripts\python stress.py
+.venv\Scripts\python replay_crossings.py
+.venv\Scripts\python stress_summary.py
+.venv\Scripts\python -m unittest
+```
+
+Generated CSVs and per-case traces go under runs/robust. The summary reads the committed results/robustness.csv. Compare generated cases.csv with that file to verify reproduction. The three CSV prefixes are plus (original E1+, eight inspections), multi (revised, eight) and extended (revised, 24). The exact column requires the entire typed edge multiset to match. Harm counts lost correct edges and new extras.
+
+| Case | Errors fixed at 8 checks | Graphs fully restored at 8 | Graphs fully restored at 24 |
+|---|---:|---:|---:|
+| Missing crossing link | 221/240 | 221/240 | 232/240 |
+| Aligned false crossing link | 209/240 | 209/240 | 233/240 |
+| Degree-preserving swap | 794/960 | 135/240 | 187/240 |
+| Two missing and two extra | 864/960 | 161/240 | 205/240 |
+| Four missing and four extra | 1,654/1,920 | 92/240 | 157/240 |
+
+The 48 clean controls were unchanged. On the earlier 96 crossing deletions, exact recovery rose from 72 to 90 with eight checks and to 94 with 24. Those replay cases are reported separately. These validation results cover simulated corruptions of graphs with intact nodes.
