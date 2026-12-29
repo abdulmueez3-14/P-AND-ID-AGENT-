@@ -245,3 +245,31 @@ Rebuilt all candidates and checked 420 outputs, 397 committed edits, 2,409 evide
 NVIDIA RTX 5060 Laptop, 8,151 MiB, driver 592.27, Ollama 0.40.26. Ollama reported 5,274,117,078 bytes fully GPU resident with 2,048 context after every drawing. NVIDIA telemetry before the timed runs averaged 5,430 MiB with the model already loaded (81 samples including setup). During the benchmark 697 samples averaged 5,413 MiB, 11.91% utilization, 17.15 W and 50.18 °C. Sampled peaks were 5,679 MiB, 69%, 25.34 W and 56 °C. Whole-device measurements include desktop activity. Sampling can miss brief peaks. Per-run controller seconds averaged 0.460 for E2, 0.763 for E3, 1.057 for E4, 0.994 for E5 and 1.061 for M45. E5 shares E4 embedding cache. No training or throughput sweep was performed.
 
 Stop for review before Phase 6. Keep the frozen cohort for reporting. Investigate unmatched junctions and non-solid line extraction on development data before considering a fresh independent evaluation.
+
+## Phase 5.5 · 2026-12-30
+
+Trained a seven-class convolutional center and box detector from scratch on the local RTX 5060 Laptop GPU using PyTorch 2.11.0+cu128. Verified CUDA capability 12.0. Reused an installed CUDA environment without modifying it. The 16 complete training drawings contained 1,299 crossing and 1,132 symbol labels. Used seed 5501, bfloat16 autocast, focal classification and smooth L1 regression losses, AdamW, 1,800 steps of 16 crops, peak PyTorch allocation 556 MB. The optimization loop took 39.8 seconds excluding loading and export. Training loss fell from 9.875 on the first batch to 0.039 on the last. Local outputs are weights.pt and detector.onnx in data/detector55. See results/phase55/training.json for the trace.
+
+On 16 validation parents, junction center F1 was 88.6% at score 0.45. Same-class symbol box F1 was 81.7% at 0.20. Selected 0.90 for endpoint verification. Inspected missed non-solid links, added short-gap classification, widened the axis tolerance to two pixels and required outward-facing symbol ports. Conditional extraction errors fell from 92 to 12. Image-only junction edge F1 increased from 34.89% to 76.03%, then to 81.42% when detected equipment interiors blocked direct links. The development outcomes informed the design and thresholds.
+
+Pushed eded5d4 before downloading new test content. The protocol locks the code and ONNX hash. All 16 sampled fresh parents passed the 0.98 thumbnail similarity screen against previous local data and earlier selected images. Eight came from each studied source. None appeared on the Phase 5 roster. Keep both rosters out of future unseen evaluations. Use the remaining 71 test parents only under a new protocol. We did not tune after opening the new cohort.
+
+### Fresh results
+
+| Input and policy | Initial errors | Correct edits | Harmful edits | Vetoes | Exact graphs /16 | Mean final edge F1 |
+|---|---:|---:|---:|---:|---:|---:|
+| Known nodes, legacy | 56 | 6 | 0 | 0 | 8 | 98.91% |
+| Known nodes, gate only | 56 | 2 | 0 | 4 | 6 | 98.89% |
+| Known nodes, revised | 10 | 0 | 0 | 0 | 12 | 99.75% |
+| Image junctions, legacy | 4204 | 0 | 11 | 0 | 0 | 33.19% |
+| Image junctions, gate only | 4204 | 0 | 0 | 11 | 0 | 33.33% |
+| Image junctions, revised | 528 | 0 | 0 | 19 | 0 | 75.61% |
+| Injected mixed, revised | 64 | 26 | 0 | 31 | 0 | 99.39% |
+
+The revised extractor improved initial mean edge F1 by 0.880 percentage points with known nodes (paired 95% interval 0.302–1.614) and 42.279 points on junctions (36.478–48.121). Corresponding final differences versus legacy were 0.842 (0.259–1.587) and 42.423 (36.685–48.206). Junction graph node F1 rose from 45.49% to 86.76%. The revised image-only graph still missed 182 links and contained 346 extras. No junction graph was exact.
+
+Non-solid extraction with known nodes found 351/354 true edges with zero extras versus legacy 325/354 with two extras. The revised image-only graph found 151/228 with 36 extras (80.75% precision and 66.23% recall). Same-class detection F1 was 85.72% for raw crossings and 77.79% for all other symbols combined. Raw localization and snapped graph coordinates use different matching rules. Symbol precision was 87.21%, recall 70.21%. Tanks were weakest at 9 correct among 26 predictions and 29 targets. Detector time averaged 0.463 seconds per image excluding initialization.
+
+The stricter checks prevented 11 bad additions on legacy junction inputs, but known-node repairs fell from six to two. The revised pipeline made zero edits across 32 genuine extraction inputs. Its zero observed harm there reflects abstention. On the separate control it edited 14/16 graphs, restored 18/32 missing and removed 8/32 false edges. No mixed graph was fully restored. The control tests activity with trusted node positions. It does not establish safety on genuine inputs. The Phase 5 cohort differs, so avoid an unpaired causal comparison. Review endpoint calibration on development data before considering deployment.
+
+All 108 unit tests passed and Ruff was clean. Replayed 45 edits across 112 runs, rechecked 56 endpoint decisions and 934 evidence hashes. No tool or planner failures. PyTorch and ONNX maximum absolute output difference on one training tile was 0.00001145. The validation CLI exported an annotated detection preview and graph trace. Pause before Phase 6.

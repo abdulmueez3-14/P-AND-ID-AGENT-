@@ -381,3 +381,40 @@ The results table records typed multiset edge F1, class-aware node F1, recovered
 | M45 | 58 | 13 | 14 | 11 | 1.061 |
 
 Every policy preserved all 15 intact graphs. M45 recovered 29/30 missing and removed 29/30 false edges in mixed cases. On known-node extraction it restored 14/68 missing and removed 0/9 false edges. All 14 recoveries were on Dataset PID. No policy repaired a pixel-only junction error. Mean junction node F1 was 44.29%. Mean typed edge F1 fell from 34.83% to 34.67% under M45. Keep image-only results under human review. No adaptive planning or graph reranking benefit was demonstrated over the respective controls.
+
+## Phase 5.5 · Learned localization and endpoint verification
+
+[Frozen protocol](PHASE55.md) · [Measurements](results/phase55)
+
+A compact convolutional detector predicts centers, offsets and box sizes for crossings and six symbol classes. Training uses half-resolution images and 256×256 object-centered crops with intensity augmentation. Inference stitches the interiors of overlapping 512×512 tiles. The detector scores are ranking signals. The pipeline checks junction localization and uses symbol interiors to block direct links. It does not infer symbol ports from the detected boxes. The image-only graph still represents crossings and their wires.
+
+Use the Phase 4 dependencies and local reference index. The trained weights stay under data/detector55. With those weights installed, run on a raster using a new output directory.
+
+```powershell
+.venv\Scripts\python run55.py "data/PID2Graph/Complete/Dataset PID/109.png" --out runs/example55
+.venv\Scripts\python summary55.py
+```
+
+In detections.png blue rectangles indicate symbols. Green circles mark high-scoring crossings and amber circles mark lower-scoring crossings. Approval also requires the existing trace and graph checks. See detections.json for scores, report.json for decisions, and initial.graphml and final.graphml for the extracted and reviewed graphs.
+
+### Training and evaluation
+
+Use the Phase 4 training drawings from references.py. Training requires a CUDA-enabled PyTorch environment separate from the existing evaluation environment. The recorded build used Python 3.14.4, torch 2.11.0+cu128, NumPy 2.4.2 and ONNX 1.24.0. Set TRAIN_PYTHON to that environment's Python executable. Preserve archived weights before retraining. GPU training can vary between runs. The frozen benchmark requires the exact recorded ONNX hash. Use summary55.py to read published measurements without local weights.
+
+```powershell
+.venv\Scripts\python samples55.py
+& $env:TRAIN_PYTHON train55.py
+.venv\Scripts\python detect55.py
+.venv\Scripts\python score55.py
+.venv\Scripts\python dev55.py
+.venv\Scripts\python fresh55.py
+.venv\Scripts\python bench55.py
+.venv\Scripts\python audit55.py
+.venv\Scripts\python -c "from fresh55 import OUT; from summary55 import report; report(OUT)"
+```
+
+The original evaluation used the Phase 5 local development and screened test corpus for duplicate checks. Replays must compare against the published screen. bench55.py reuses completed rows and cached predictions. Use a fresh local output directory for an independent run. The legacy arm uses Phase 5 extraction and M45. The gate arm changes only verification. The revised arm also changes extraction. Genuine extractions and injected mixed errors are separate tasks. A veto counts a rejected proposal that passed the older gate. It does not by itself indicate whether the proposal was wrong.
+
+### Phase 5.5 outcome
+
+On 16 fresh drawings, mean final junction edge F1 improved from 33.19% to 75.61%. With supplied nodes, the revised extractor found 351/354 non-solid links without a false non-solid prediction. The stricter gate prevented all 11 harmful additions on legacy junction inputs. The revised pipeline made no edits on genuine extracted graphs. On separate mixed controls it repaired 26/64 errors without an observed harmful edit. The extraction improvements and limited repair coverage should be reported together. See [the research log](LOG.md) for intervals and failure counts.
