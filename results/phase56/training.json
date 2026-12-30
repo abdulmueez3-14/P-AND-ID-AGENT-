@@ -1,0 +1,322 @@
+{
+  "parents": [
+    "Dataset PID/0",
+    "Dataset PID/1",
+    "Dataset PID/104",
+    "Dataset PID/10",
+    "Dataset PID/106",
+    "Dataset PID/103",
+    "Dataset PID/102",
+    "Dataset PID/107",
+    "Dataset PID/196",
+    "Dataset PID/189",
+    "Dataset PID/295",
+    "Dataset PID/22",
+    "Dataset PID/216",
+    "Dataset PID/217",
+    "Dataset PID/150",
+    "Dataset PID/16",
+    "Dataset PID/191",
+    "Dataset PID/170",
+    "Dataset PID/404",
+    "Dataset PID/74",
+    "Dataset PID/214",
+    "Dataset PID/128",
+    "Dataset PID/420",
+    "Dataset PID/471",
+    "Dataset PID/144",
+    "Dataset PID/185",
+    "Dataset PID/416",
+    "Dataset PID/298",
+    "Dataset PID/492",
+    "Dataset PID/475",
+    "Dataset PID/433",
+    "Dataset PID/345",
+    "Dataset PID/367",
+    "Dataset PID/131",
+    "Dataset PID/380",
+    "Dataset PID/14",
+    "Dataset PID/427",
+    "Dataset PID/53",
+    "Dataset PID/146",
+    "Dataset PID/485",
+    "Dataset PID/431",
+    "Dataset PID/493",
+    "Dataset PID/218",
+    "Dataset PID/277",
+    "Dataset PID/443",
+    "Dataset PID/391",
+    "Dataset PID/30",
+    "Dataset PID/98",
+    "Dataset PID/270",
+    "Dataset PID/163",
+    "Dataset PID/68",
+    "Dataset PID/200",
+    "Dataset PID/40",
+    "Dataset PID/188",
+    "Dataset PID/173",
+    "Dataset PID/6",
+    "PID2Graph Synthetic/103",
+    "PID2Graph Synthetic/1",
+    "PID2Graph Synthetic/104",
+    "PID2Graph Synthetic/0",
+    "PID2Graph Synthetic/105",
+    "PID2Graph Synthetic/101",
+    "PID2Graph Synthetic/100",
+    "PID2Graph Synthetic/106",
+    "PID2Graph Synthetic/98",
+    "PID2Graph Synthetic/83",
+    "PID2Graph Synthetic/70",
+    "PID2Graph Synthetic/207",
+    "PID2Graph Synthetic/235",
+    "PID2Graph Synthetic/185",
+    "PID2Graph Synthetic/224",
+    "PID2Graph Synthetic/159",
+    "PID2Graph Synthetic/237",
+    "PID2Graph Synthetic/2",
+    "PID2Graph Synthetic/231",
+    "PID2Graph Synthetic/142",
+    "PID2Graph Synthetic/78",
+    "PID2Graph Synthetic/117",
+    "PID2Graph Synthetic/69",
+    "PID2Graph Synthetic/156",
+    "PID2Graph Synthetic/205",
+    "PID2Graph Synthetic/171",
+    "PID2Graph Synthetic/81",
+    "PID2Graph Synthetic/57",
+    "PID2Graph Synthetic/229",
+    "PID2Graph Synthetic/177",
+    "PID2Graph Synthetic/199",
+    "PID2Graph Synthetic/5",
+    "PID2Graph Synthetic/166",
+    "PID2Graph Synthetic/244",
+    "PID2Graph Synthetic/221",
+    "PID2Graph Synthetic/61",
+    "PID2Graph Synthetic/129",
+    "PID2Graph Synthetic/184",
+    "PID2Graph Synthetic/214",
+    "PID2Graph Synthetic/165",
+    "PID2Graph Synthetic/68",
+    "PID2Graph Synthetic/56",
+    "PID2Graph Synthetic/44",
+    "PID2Graph Synthetic/33",
+    "PID2Graph Synthetic/201",
+    "PID2Graph Synthetic/211",
+    "PID2Graph Synthetic/19",
+    "PID2Graph Synthetic/66",
+    "PID2Graph Synthetic/212",
+    "PID2Graph Synthetic/176",
+    "PID2Graph Synthetic/12",
+    "PID2Graph Synthetic/125",
+    "PID2Graph Synthetic/63",
+    "PID2Graph Synthetic/228",
+    "PID2Graph Synthetic/239",
+    "PID2Graph Synthetic/64"
+  ],
+  "seed": 5601,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "objects": 17345,
+  "steps": 4800,
+  "batch": 16,
+  "loss": [
+    [
+      1,
+      8.7861909866333
+    ],
+    [
+      100,
+      2.3915598392486572
+    ],
+    [
+      200,
+      1.6618826389312744
+    ],
+    [
+      300,
+      1.1567076444625854
+    ],
+    [
+      400,
+      0.9958534240722656
+    ],
+    [
+      500,
+      0.7734198570251465
+    ],
+    [
+      600,
+      0.6810309290885925
+    ],
+    [
+      700,
+      0.5685051083564758
+    ],
+    [
+      800,
+      0.5583295226097107
+    ],
+    [
+      900,
+      0.570395827293396
+    ],
+    [
+      1000,
+      0.4256630837917328
+    ],
+    [
+      1100,
+      0.5535107851028442
+    ],
+    [
+      1200,
+      0.3391907811164856
+    ],
+    [
+      1300,
+      0.384835809469223
+    ],
+    [
+      1400,
+      0.3554011881351471
+    ],
+    [
+      1500,
+      0.39158639311790466
+    ],
+    [
+      1600,
+      0.29103153944015503
+    ],
+    [
+      1700,
+      0.42916885018348694
+    ],
+    [
+      1800,
+      0.20238611102104187
+    ],
+    [
+      1900,
+      0.22195754945278168
+    ],
+    [
+      2000,
+      0.4237755239009857
+    ],
+    [
+      2100,
+      0.38463714718818665
+    ],
+    [
+      2200,
+      0.20579774677753448
+    ],
+    [
+      2300,
+      0.3265056908130646
+    ],
+    [
+      2400,
+      0.12743479013442993
+    ],
+    [
+      2500,
+      0.3309251368045807
+    ],
+    [
+      2600,
+      0.14923276007175446
+    ],
+    [
+      2700,
+      0.3520379662513733
+    ],
+    [
+      2800,
+      0.25402605533599854
+    ],
+    [
+      2900,
+      0.13397425413131714
+    ],
+    [
+      3000,
+      0.2245262861251831
+    ],
+    [
+      3100,
+      0.1536741852760315
+    ],
+    [
+      3200,
+      0.1334090381860733
+    ],
+    [
+      3300,
+      0.191799134016037
+    ],
+    [
+      3400,
+      0.1176125705242157
+    ],
+    [
+      3500,
+      0.15061207115650177
+    ],
+    [
+      3600,
+      0.10383834689855576
+    ],
+    [
+      3700,
+      0.14180882275104523
+    ],
+    [
+      3800,
+      0.18269024789333344
+    ],
+    [
+      3900,
+      0.20832329988479614
+    ],
+    [
+      4000,
+      0.11494114995002747
+    ],
+    [
+      4100,
+      0.22449424862861633
+    ],
+    [
+      4200,
+      0.11312498897314072
+    ],
+    [
+      4300,
+      0.15210005640983582
+    ],
+    [
+      4400,
+      0.12787505984306335
+    ],
+    [
+      4500,
+      0.16695934534072876
+    ],
+    [
+      4600,
+      0.14896759390830994
+    ],
+    [
+      4700,
+      0.17665693163871765
+    ],
+    [
+      4800,
+      0.1815941333770752
+    ]
+  ],
+  "seconds": 83.33497480000369,
+  "peak_bytes": 3372537856
+}

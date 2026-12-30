@@ -1,5 +1,6 @@
 import unittest
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import networkx as nx
 from PIL import Image, ImageDraw
@@ -7,7 +8,7 @@ from PIL import Image, ImageDraw
 from fresh56 import selected_rows
 from graph56 import directions, rays
 from summary35 import read
-from verify56 import agree, blocked, grid_link, table
+from verify56 import DirectionTools, agree, blocked, grid_link, table
 
 
 class Tests(unittest.TestCase):
@@ -60,3 +61,44 @@ class Tests(unittest.TestCase):
         keys = {r["parent"] for r in selected_rows()}
         self.assertEqual(len(keys), 16)
         self.assertFalse(old & keys)
+
+
+class RepairTests(unittest.TestCase):
+    def trace(self, score, blank=8):
+        im = Image.new("L", (260, 90), 255)
+        pen = ImageDraw.Draw(im)
+        pen.line((20, 40, 230, 40), fill=0, width=3)
+        pen.rectangle((90, 36, 90 + blank - 1, 44), fill=255)
+        g = nx.MultiGraph()
+        for n, x in (("a", 20), ("b", 230)):
+            g.add_node(n, label="crossing", xmin=x - 4, xmax=x + 4, ymin=36, ymax=44)
+        hits = [
+            [score, "crossing", 20, 40, 8, 8, [1, 0, 0, 0, 0, 0, 0, 0]],
+            [score, "crossing", 230, 40, 8, 8, [0, 1, 0, 0, 0, 0, 0, 0]],
+        ]
+        g = directions(g, hits)
+        g.graph["predictions"] = "[]"
+        with TemporaryDirectory() as tmp:
+            tools = DirectionTools(im, g, tmp)
+            tr = tools.call("trace_connection", u="a", v="b")
+            decision = tools.call(
+                "verify_patch",
+                u="a",
+                v="b",
+                evidence_id=tr["evidence_id"],
+                operation="add",
+                base_version=0,
+                edge_label="solid",
+            )
+            return tr["result"], decision["result"]["supported"]
+
+    def test_bridge_retains_raw(self):
+        trace, accepted = self.trace(0.92)
+        self.assertEqual(trace["raw"]["pattern"], "uncertain")
+        self.assertTrue(accepted)
+
+    def test_insufficient_direction_confidence(self):
+        self.assertFalse(self.trace(0.5)[1])
+
+    def test_long_break(self):
+        self.assertFalse(self.trace(0.95, 35)[1])

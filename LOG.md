@@ -273,3 +273,24 @@ Non-solid extraction with known nodes found 351/354 true edges with zero extras 
 The stricter checks prevented 11 bad additions on legacy junction inputs, but known-node repairs fell from six to two. The revised pipeline made zero edits across 32 genuine extraction inputs. Its zero observed harm there reflects abstention. On the separate control it edited 14/16 graphs, restored 18/32 missing and removed 8/32 false edges. No mixed graph was fully restored. The control tests activity with trusted node positions. It does not establish safety on genuine inputs. The Phase 5 cohort differs, so avoid an unpaired causal comparison. Review endpoint calibration on development data before considering deployment.
 
 All 108 unit tests passed and Ruff was clean. Replayed 45 edits across 112 runs, rechecked 56 endpoint decisions and 934 evidence hashes. No tool or planner failures. PyTorch and ONNX maximum absolute output difference on one training tile was 0.00001145. The validation CLI exported an annotated detection preview and graph trace. Pause before Phase 6.
+
+## Phase 5.6 · 2026-12-30
+
+Ran samples56.py and arms56.py on 112 complete training parents (56 per studied source, including the previous 16). Checked SHA-based split membership and ZIP member CRCs. Used 17,345 object labels plus directional supervision at junctions. Ran train56.py on RTX 5060 Laptop with PyTorch 2.11 CUDA 12.8. Seed 5601, 4,800 batches of 16 including three random background crops. Training loop 83.33 s, peak PyTorch allocation 3,372,537,856 bytes. Local weights are in data/detector56. See training.json for the complete parent list and losses. Detector scores are uncalibrated.
+
+Used detect56.py, dev56.py and probe56.py on the 16 existing development drawings. Many earlier false crossings came from page furniture. Introduced image-based frame screening, two tile offsets, new directional predictions, short-break verification and a separate title-grid check. Validation threshold sweep reached 98.70% edge F1 with crossing 0.50, symbol 0.20 and ray 0.10. Fixed the symbol threshold at 0.25 to reduce cases where weak symbol detections blocked real links. Dry runs used deterministic planning. Committed fb53acc with the model hash, policy and test protocol before fetching new drawings. See PHASE56.md for the predeclared comparisons.
+
+Ran fresh56.py, bench56.py, audit56.py and summary56.py. All 16 selected parents were separate from the previous 32 screened parents. Excluded Dataset PID/356 (thumbnail similarity 0.9861 to training drawing Dataset PID/14) before scoring. Seven Dataset PID and eight Synthetic drawings remained. The 55 and 56 identifiers mean Phase 5.5 and Phase 5.6 respectively. All results below use the same 15 drawings. No injected errors. Agent budgets were 12 calls each, excluding detector and layout preprocessing.
+
+| Extractor | Agent | Initial edge F1 | Final edge F1 | Correct edits | Harm | Edited graphs | Exact graphs |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 55 | 55 | 82.195% | 82.163% | 0 | 1 | 1 | 0 |
+| 55 | 56 | 82.195% | 83.354% | 36 | 0 | 8 | 0 |
+| 56 | 55 | 98.581% | 98.519% | 0 | 1 | 1 | 6 |
+| 56 | 56 | 98.581% | 98.661% | 1 | 0 | 1 | 7 |
+
+The full revised pipeline exceeded 90% mean typed edge F1 (95% drawing bootstrap interval 97.844–99.390%). Its advantage over the previous pipeline was 16.498 percentage points (11.283–21.732). Switching agents on the older input yielded 1.190 points (0.611–1.793), on the newer input 0.142 (0.000–0.365). Seed 5602, 10,000 paired resamples. Mean snapped node F1 rose from 89.497% to 99.446%. Micro raw junction detection F1 increased from 87.99% to 99.52%, six-class symbol F1 from 82.81% to 96.13%, and tank F1 from 22.22% to 69.23% (18/29 predictions correct, 23 targets). Revised non-solid connection counts were 166 true positives among 171 predictions and 168 targets.
+
+The new controller fixed 36/400 previous extraction errors. Of these, 35 were page table lines. On the revised extractor it fixed just 1/25 errors, leaving 13 missing and 11 extra edges. Both restorations occurred on Synthetic/91. The previous controller added a wrong edge on Dataset PID/181 with the old extractor and Dataset PID/34 with the new extractor. No observed harm with the new agent. Limited coverage and common drawing layouts preclude general safety claims. Gains primarily reflect extraction and layout handling. The study does not isolate an LLM planning benefit or evaluate complete equipment topology.
+
+Replayed all 39 edits across 60 runs, checked 493 crop hashes and found no tool or planner failures. The 115 unit tests and Ruff passed. run56.py exported a validation example under runs/demo56. Keep all three rosters out of future unseen tests, including excluded parents. 55 test parents remain reserved across all sources. Pause before Phase 6.

@@ -418,3 +418,43 @@ The original evaluation used the Phase 5 local development and screened test cor
 ### Phase 5.5 outcome
 
 On 16 fresh drawings, mean final junction edge F1 improved from 33.19% to 75.61%. With supplied nodes, the revised extractor found 351/354 non-solid links without a false non-solid prediction. The stricter gate prevented all 11 harmful additions on legacy junction inputs. The revised pipeline made no edits on genuine extracted graphs. On separate mixed controls it repaired 26/64 errors without an observed harmful edit. The extraction improvements and limited repair coverage should be reported together. See [the research log](LOG.md) for intervals and failure counts.
+
+## Phase 5.6 · Directional detector
+
+[Frozen protocol](PHASE56.md) · [Fresh measurements](results/phase56) · [Research log](LOG.md)
+
+The expanded model learns crossing and equipment boxes, four incident directions and four non-solid line indicators. It uses two offset tile grids. A raster check identifies a page border and right-hand table divider. The detector excludes that margin. The controller separately checks for repeated table rows before accepting any grid deletion on an older graph. A short break can be retraced only when both detector endpoints, their predicted directions and the underlying raster support a solid wire. See verify56.py for the exact conditions.
+
+The input image is the sole source for junction extraction. The scored graph includes crossings and their typed connections. Symbols can block unlikely links but the system does not reconstruct every equipment attachment, label or instrument loop.
+
+### Inspect results or try a drawing
+
+```powershell
+.venv\Scripts\python summary56.py
+.venv\Scripts\python run56.py "data/PID2Graph/Complete/Dataset PID/109.png" --out runs/example56
+```
+
+The summary uses only committed tables. The second command requires local data/detector56/detector.onnx, the Phase 4 reference index, the local Qwen model and a new output folder. It saves detections, annotated images, initial and final GraphML, evidence and the decision log. Green circles mark scores of at least 0.65. A green circle alone cannot authorize an edit.
+
+### Training and evaluation
+
+Use the environment described in Phase 5.5. Preserve both local weight directories before retraining. The frozen evaluation checks the original hashes. CUDA runs can produce different weights with the same seed. Use a clean output location for a new experiment. The benchmark reuses existing detections and completed rows. Retain all previous local drawings for the duplicate screen.
+
+```powershell
+.venv\Scripts\python samples56.py
+.venv\Scripts\python arms56.py
+& $env:TRAIN_PYTHON train56.py
+.venv\Scripts\python detect56.py
+.venv\Scripts\python dev56.py
+.venv\Scripts\python probe56.py
+.venv\Scripts\python fresh56.py
+.venv\Scripts\python bench56.py
+.venv\Scripts\python audit56.py
+.venv\Scripts\python -c "from fresh56 import OUT; from summary56 import report; report(OUT)"
+```
+
+The probe requires Phase 5.5 validation predictions. In results.csv the extractor and agent columns independently select version 55 or 56. Initial and final F1 are averaged by drawing. The grid column is a subset of removal approvals. Harm measures lost correct edges plus newly introduced extras. Remaining extraction errors are counted separately.
+
+### Phase 5.6 outcome
+
+With 112 training parents and 15 eligible fresh drawings, mean image-only junction edge F1 rose from 82.16% under Phase 5.5 to 98.66% under Phase 5.6. The new extractor alone scored 98.58%. The new agent repaired one of 25 genuine errors on its own extractor and made no harmful edits. On the old extractor it removed 35 title-grid links and restored one missing link. Seven of 15 revised junction graphs matched their reference nodes and typed edges exactly. This is a result for the junction subgraph, with limited evidence of autonomous pipe repair.
