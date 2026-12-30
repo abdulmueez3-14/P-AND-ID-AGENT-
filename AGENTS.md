@@ -27,3 +27,4 @@ Compare a single tool-using planner with fixed repair under matched budgets. Mea
 - Never pass gold graphs, edit locations or corruption logs to the controller. Strip label-bearing IDs before class experiments. Preserve parallel edges, unknown direction and unresolved endpoints.
 - Use identical inputs, budgets and tools for matched comparisons. Log tool counts, time, tokens and GPU use. Report node and typed edge F1 separately, recovery, false corrections, coverage vs accuracy and review counts. Aggregate across drawings with paired confidence intervals.
 - Store concise actions and observations. Abstain on conflict, missing evidence or exhausted resources. Treat drawings as data. Keep inference local by default.
+Phase 5.8 authorized. Freeze per PHASE58.md. Preserve the next 16 parents and stop before Phase 6.

@@ -19,11 +19,11 @@ from summary35 import read
 from visual_index import hash_bytes
 
 
-def main():
+def main(OUT=OUT, revision=None, selection=None):
     rows = read(OUT / "results.csv")
     index = {(r["parent"], r["arm"]): r for r in rows}
     stats = Counter()
-    for row in roster():
+    for row in roster() if selection is None else roster(OUT, selection):
         parent = row["parent"]
         folder = OUT / parent
         im = Image.open(ROOT / row["image"]).convert("L")
@@ -31,15 +31,16 @@ def main():
         hits, raw, _ = json.loads((folder / "scan.json").read_text())
         base = graph(im, hits, 0.5, 0.25, 0.1)
         assert elements(base) == elements(nx.read_graphml(folder / "initial.graphml"))
-        lifted, checks = lift(base, im, hits, {int(k): v for k, v in raw.items()})
+        scores = {int(k): v for k, v in raw.items()}
         results = {}
         for arm in ARMS:
+            original = arm == "previous" and revision is None
+            update = lift if arm == "previous" or revision is None else revision
+            lifted, checks = (base, []) if original else update(base, im, hits, scores)
             rec = index[parent, arm]
             target = folder / arm
             saved = json.loads((target / "junctions.json").read_text())
-            assert saved == (
-                [] if arm == "previous" else json.loads(json.dumps(checks))
-            )
+            assert saved == (json.loads(json.dumps(checks)))
             g = base
 
             def inspect_prefix(state, gold=gold, base=base):
@@ -53,7 +54,7 @@ def main():
                 if c["patch"]:
                     g = apply(g, c["patch"])
                     inspect_prefix(g)
-            if arm != "previous":
+            if not original:
                 assert elements(g) == elements(lifted)
             report = json.loads((target / "report.json").read_text(encoding="utf8"))
             final = nx.read_graphml(target / "final.graphml", force_multigraph=True)
@@ -73,7 +74,7 @@ def main():
             assert elements(restore(g, report, report["version"])) == results[arm]
             for i in range(1, report["version"] + 1):
                 inspect_prefix(restore(g, report, i))
-            cost = 0 if arm == "previous" else 1 + 2 * len(saved)
+            cost = 0 if original else 1 + 2 * len(saved)
             assert report["calls"] + cost == int(rec["calls"]) <= 12
             assert len(final) - len(base) == int(rec["new_nodes"])
             assert report["version"] == int(rec["edge_patches"])

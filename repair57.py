@@ -38,7 +38,7 @@ def propose(g, hits, scores):
         yield i, elbow
 
 
-def verify(im, g, hits, i, elbow):
+def verify(im, g, hits, i, elbow, *, minimum=None):
     _, _, x, y, _, _, _ = hits[i]
     key = f"rescanned{i}"
     if key in g:
@@ -86,7 +86,7 @@ def verify(im, g, hits, i, elbow):
                 "support": votes,
             }
         )
-    if len(edges) < (1 if elbow else 2):
+    if len(edges) < (minimum or (1 if elbow else 2)):
         return None
     return {"node": key, "box": nodes[key], "edges": edges}
 

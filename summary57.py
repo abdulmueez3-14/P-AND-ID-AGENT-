@@ -11,11 +11,13 @@ def read(path):
         return list(csv.DictReader(stream))
 
 
-def summarize(root=Path("results/phase57")):
+def summarize(
+    root=Path("results/phase57"), seed=5701, prior=("phase5", "phase55", "phase56")
+):
     screen = read(root / "screen.csv")
     parents = [r["parent"] for r in screen if r["eligible"] == "1"]
     assert len({r["parent"] for r in screen}) == len(screen) == 16
-    for phase in ("phase5", "phase55", "phase56"):
+    for phase in prior:
         assert not {r["parent"] for r in read(root.parent / phase / "screen.csv")} & {
             r["parent"] for r in screen
         }
@@ -44,7 +46,7 @@ def summarize(root=Path("results/phase57")):
         "initial F1",
         col("agent", "initial").mean(),
     )
-    draws = np.random.default_rng(5701).integers(
+    draws = np.random.default_rng(seed).integers(
         len(parents), size=(10000, len(parents))
     )
     denom = total[draws].sum(axis=1)

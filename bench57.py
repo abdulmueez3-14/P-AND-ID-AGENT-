@@ -25,7 +25,7 @@ from verify56 import DirectionRun
 ARMS = ("previous", "fixed", "agent")
 
 
-def roster():
+def roster(OUT=OUT, selected_rows=selected_rows):
     check_weights()
     rows = read(OUT / "screen.csv")
     assert [r["parent"] for r in rows] == [r["parent"] for r in selected_rows()]
@@ -39,14 +39,15 @@ def roster():
         yield r
 
 
-def execute(arm, im, base, parent, hits, scores, folder, planner, lib):
+def execute(arm, im, base, parent, hits, scores, folder, planner, lib, revision=None):
     start = time.perf_counter()
-    if arm == "previous":
+    if arm == "previous" and revision is None:
         cls = DirectionRun
         g, checks, cost = base, [], 0
     else:
         cls = ReviewRun
-        g, checks = lift(base, im, hits, scores)
+        update = lift if arm == "previous" or revision is None else revision
+        g, checks = update(base, im, hits, scores)
         cost = 1 + 2 * len(checks)
     run = cls(
         im,
@@ -69,7 +70,7 @@ def execute(arm, im, base, parent, hits, scores, folder, planner, lib):
     return final, r, cost, elapsed
 
 
-def benchmark():
+def benchmark(OUT=OUT, selected_rows=selected_rows, revision=None):
     planner = StrategyPlanner()
     models = planner.http.get("http://127.0.0.1:11434/api/tags", timeout=10).json()[
         "models"
@@ -78,7 +79,7 @@ def benchmark():
     lib, det = ContextLibrary(), Detector()
     table = OUT / "results.csv"
     done = {(r["parent"], r["arm"]) for r in read(table)} if table.exists() else set()
-    for row in roster():
+    for row in roster(OUT, selected_rows):
         parent = row["parent"]
         folder = OUT / parent
         folder.mkdir(exist_ok=True, parents=True)
@@ -99,7 +100,16 @@ def benchmark():
             if (parent, arm) in done:
                 continue
             final, r, cost, elapsed = execute(
-                arm, im, base, parent, hits, scores, folder / arm, planner, lib
+                arm,
+                im,
+                base,
+                parent,
+                hits,
+                scores,
+                folder / arm,
+                planner,
+                lib,
+                revision,
             )
             events = r["events"]
             record(
