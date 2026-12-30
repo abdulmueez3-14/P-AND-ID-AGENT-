@@ -472,3 +472,17 @@ The [frozen protocol](PHASE57.md) compared three controllers on identical image-
 Both updated controllers restored the same wire and removed no false edges. Node F1 averaged 98.15% throughout. The recovery target was missed. The agent gained 2.17 percentage points over the previous agent on these drawings (paired bootstrap 95% interval 0 to 15) and zero over fixed. One drawing accounted for 24 of 46 errors. A single correction gives little evidence about safety.
 
 Run `python summary57.py` on [public scores](results/phase57/results.csv). Local replication with archived models and sources uses fresh57.py, bench57.py and audit57.py in order. See LOG.md for the separate validation follow-up. Phase 6 remains paused.
+
+## Phase 5.8 · Missing endpoints
+
+[Protocol](PHASE58.md) and [fresh results](results/phase58/results.csv). On 12 Dataset PID and two Synthetic drawings, only three drawings had any typed junction-edge errors. The raw detector missed four of 1,336 reference junctions and produced four extra junctions.
+
+| Controller | Junctions restored | Missing wires restored | Extra wires removed | Harmful edits | Mean typed edge F1 |
+|---|---:|---:|---:|---:|---:|
+| Phase 5.7 agent | 0/4 | 1/5 | 0/3 | 0 | 99.60% |
+| Phase 5.8 fixed | 1/4 | 2/5 | 0/3 | 0 | 99.66% |
+| Phase 5.8 agent | 1/4 | 2/5 | 0/3 | 0 | 99.66% |
+
+The shared endpoint check added one correct junction and wire on Dataset PID 3. Every arm restored the same wire on Synthetic 97. The revised agent and fixed pipeline produced identical graphs throughout. Eight genuine edge errors provide limited evidence. The recovery gain over the previous agent was 12.5 percentage points (paired 95% interval 0 to 33.33). Zero harmful edits observed does not establish safety.
+
+Run python phase58.py summary on the public CSVs. Local reproduction uses python fresh58.py, python phase58.py benchmark and python phase58.py audit. The separate replay58.py comparison uses previously seen Phase 5.7 inputs and tests the junction stage alone. It gained five junctions and six wires with zero observed harm. Keep it separate from fresh evaluation.

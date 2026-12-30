@@ -1,0 +1,43 @@
+parent,arm,calls,review,seconds,stop,tokens,errors,new_nodes,edge_patches,initial,final,node,missing,extra,node_harm,node_gain,restored,removed,harm,exact
+Dataset PID/112,previous,11,75,1.2367,insufficient budget,201,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/112,fixed,11,75,1.0861,insufficient budget,0,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/112,agent,11,75,1.324,insufficient budget,201,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/458,previous,11,54,1.1205,insufficient budget,192,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/458,fixed,11,54,0.926,insufficient budget,0,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/458,agent,11,54,1.0908,insufficient budget,192,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/385,previous,11,78,1.2408,insufficient budget,201,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/385,fixed,11,78,1.1031,insufficient budget,0,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/385,agent,11,78,1.3044,insufficient budget,201,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/346,previous,12,67,0.9927,budget,200,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/346,fixed,12,67,0.8407,budget,0,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/346,agent,12,67,0.9675,budget,200,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/79,previous,11,67,1.0893,insufficient budget,200,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/79,fixed,11,67,0.9335,insufficient budget,0,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/79,agent,11,67,1.068,insufficient budget,200,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/340,previous,11,54,1.0386,insufficient budget,200,0,0,0,1.0,1.0,0.9949748743718593,0,0,0,0,0,0,0,1
+Dataset PID/340,fixed,11,54,0.8261,insufficient budget,0,0,0,0,1.0,1.0,0.9949748743718593,0,0,0,0,0,0,0,1
+Dataset PID/340,agent,11,54,0.9371,insufficient budget,200,0,0,0,1.0,1.0,0.9949748743718593,0,0,0,0,0,0,0,1
+Dataset PID/381,previous,11,39,0.8317,insufficient budget,200,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/381,fixed,11,39,0.7017,insufficient budget,0,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/381,agent,11,39,0.8169,insufficient budget,200,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/60,previous,11,50,0.9167,insufficient budget,192,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/60,fixed,11,50,0.7761,insufficient budget,0,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/60,agent,11,50,0.8923,insufficient budget,192,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/3,previous,12,52,1.2651,budget,200,0,0,0,0.9739130434782609,0.9739130434782609,0.9824561403508771,3,0,0,0,0,0,0,0
+Dataset PID/3,fixed,12,54,1.153,budget,0,0,1,0,0.9739130434782609,0.9827586206896551,0.9868995633187773,3,0,0,1,1,0,0,0
+Dataset PID/3,agent,12,54,1.3221,budget,199,0,1,0,0.9739130434782609,0.9827586206896551,0.9868995633187773,3,0,0,1,1,0,0,0
+Dataset PID/495,previous,11,67,1.2503,insufficient budget,201,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/495,fixed,11,67,1.1396,insufficient budget,0,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/495,agent,11,67,1.2858,insufficient budget,201,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/480,previous,11,59,1.0292,insufficient budget,193,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/480,fixed,11,59,0.9264,insufficient budget,0,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/480,agent,11,59,1.0282,insufficient budget,193,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/474,previous,11,50,1.0599,insufficient budget,200,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/474,fixed,11,50,0.9822,insufficient budget,0,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+Dataset PID/474,agent,11,50,1.078,insufficient budget,200,0,0,0,1.0,1.0,1.0,0,0,0,0,0,0,0,1
+PID2Graph Synthetic/144,previous,11,32,0.8426,insufficient budget,199,0,0,0,0.9790209790209791,0.9790209790209791,0.9828571428571429,0,3,0,0,0,0,0,0
+PID2Graph Synthetic/144,fixed,11,32,0.7702,insufficient budget,0,0,0,0,0.9790209790209791,0.9790209790209791,0.9828571428571429,0,3,0,0,0,0,0,0
+PID2Graph Synthetic/144,agent,11,32,0.903,insufficient budget,199,0,0,0,0.9790209790209791,0.9790209790209791,0.9828571428571429,0,3,0,0,0,0,0,0
+PID2Graph Synthetic/97,previous,11,25,0.8205,insufficient budget,199,0,0,1,0.9818181818181818,0.990990990990991,1.0,2,0,0,0,1,0,0,0
+PID2Graph Synthetic/97,fixed,11,25,0.6785,insufficient budget,0,0,0,1,0.9818181818181818,0.990990990990991,1.0,2,0,0,0,1,0,0,0
+PID2Graph Synthetic/97,agent,11,25,0.7394,insufficient budget,199,0,0,1,0.9818181818181818,0.990990990990991,1.0,2,0,0,0,1,0,0,0

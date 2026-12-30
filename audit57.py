@@ -61,6 +61,13 @@ def main(OUT=OUT, revision=None, selection=None):
             results[arm] = elements(final)
             if arm == "agent":
                 ref, pred = aligned_edges(gold, final)
+                _, initial = aligned_edges(gold, base)
+                nodes = elements(ref)[0]
+                stats["reference_nodes"] += nodes.total()
+                for label, state in (("before", initial), ("after", pred)):
+                    observed = elements(state)[0]
+                    stats[label + "_missed"] += (nodes - observed).total()
+                    stats[label + "_extra"] += (observed - nodes).total()
                 missing = elements(ref)[1] - elements(pred)[1]
                 for (u, v, _), count in missing.items():
                     key = (
