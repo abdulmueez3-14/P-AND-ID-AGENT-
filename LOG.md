@@ -294,3 +294,6 @@ The full revised pipeline exceeded 90% mean typed edge F1 (95% drawing bootstrap
 The new controller fixed 36/400 previous extraction errors. Of these, 35 were page table lines. On the revised extractor it fixed just 1/25 errors, leaving 13 missing and 11 extra edges. Both restorations occurred on Synthetic/91. The previous controller added a wrong edge on Dataset PID/181 with the old extractor and Dataset PID/34 with the new extractor. No observed harm with the new agent. Limited coverage and common drawing layouts preclude general safety claims. Gains primarily reflect extraction and layout handling. The study does not isolate an LLM planning benefit or evaluate complete equipment topology.
 
 Replayed all 39 edits across 60 runs, checked 493 crop hashes and found no tool or planner failures. The 115 unit tests and Ruff passed. run56.py exported a validation example under runs/demo56. Keep all three rosters out of future unseen tests, including excluded parents. 55 test parents remain reserved across all sources. Pause before Phase 6.
+
+### Phase 5.7 validation and freeze
+Ran python probe57.py and python dev57.py locally. The junction stage alone recovered five genuine wires across two of 52 validation parents, no observed node or edge harm. Four centers reviewed. Validation was used for development. Freeze PHASE57.md before fresh57.py and bench57.py.
