@@ -458,3 +458,17 @@ The probe requires Phase 5.5 validation predictions. In results.csv the extracto
 ### Phase 5.6 outcome
 
 With 112 training parents and 15 eligible fresh drawings, mean image-only junction edge F1 rose from 82.16% under Phase 5.5 to 98.66% under Phase 5.6. The new extractor alone scored 98.58%. The new agent repaired one of 25 genuine errors on its own extractor and made no harmful edits. On the old extractor it removed 35 title-grid links and restored one missing link. Seven of 15 revised junction graphs matched their reference nodes and typed edges exactly. This is a result for the junction subgraph, with limited evidence of autonomous pipe repair.
+
+## Phase 5.7 · Genuine repairs on fresh drawings
+
+The [frozen protocol](PHASE57.md) compared three controllers on identical image-only junction graphs. Of 16 new parents, two exceeded the duplicate threshold. Nine of the 14 eligible drawings contained 36 missing and 10 extra typed edges in total. No errors were injected.
+
+| Controller | Repaired | Harmful nodes / edges | Mean edge F1 | Mean seconds per drawing |
+|---|---:|---:|---:|---:|
+| Previous agent | 0/46 | 0 / 0 | 96.86% | 0.47 |
+| Updated fixed | 1/46 | 0 / 0 | 96.91% | 0.70 |
+| Updated agent | 1/46 | 0 / 0 | 96.91% | 0.88 |
+
+Both updated controllers restored the same wire and removed no false edges. Node F1 averaged 98.15% throughout. The recovery target was missed. The agent gained 2.17 percentage points over the previous agent on these drawings (paired bootstrap 95% interval 0 to 15) and zero over fixed. One drawing accounted for 24 of 46 errors. A single correction gives little evidence about safety.
+
+Run `python summary57.py` on [public scores](results/phase57/results.csv). Local replication with archived models and sources uses fresh57.py, bench57.py and audit57.py in order. See LOG.md for the separate validation follow-up. Phase 6 remains paused.
