@@ -39,6 +39,12 @@ def roster(OUT=OUT, selected_rows=selected_rows):
         yield r
 
 
+def policy(arm, revision):
+    if isinstance(revision, dict):
+        return revision[arm]
+    return lift if arm == "previous" or revision is None else revision
+
+
 def execute(arm, im, base, parent, hits, scores, folder, planner, lib, revision=None):
     start = time.perf_counter()
     if arm == "previous" and revision is None:
@@ -46,7 +52,7 @@ def execute(arm, im, base, parent, hits, scores, folder, planner, lib, revision=
         g, checks, cost = base, [], 0
     else:
         cls = ReviewRun
-        update = lift if arm == "previous" or revision is None else revision
+        update = policy(arm, revision)
         g, checks = update(base, im, hits, scores)
         cost = 1 + 2 * len(checks)
     run = cls(

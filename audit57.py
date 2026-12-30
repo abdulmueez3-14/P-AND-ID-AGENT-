@@ -6,7 +6,7 @@ from collections import Counter
 import networkx as nx
 from PIL import Image
 
-from bench57 import ARMS, roster
+from bench57 import ARMS, policy, roster
 from compare import audit
 from dev57 import assess
 from experiment import elements, load
@@ -14,12 +14,12 @@ from extract5 import aligned_edges
 from fresh57 import OUT, ROOT
 from graph56 import graph
 from journal import restore
-from repair57 import apply, lift
+from repair57 import apply
 from summary35 import read
 from visual_index import hash_bytes
 
 
-def main(OUT=OUT, revision=None, selection=None):
+def main(OUT=OUT, revision=None, selection=None, replay=apply):
     rows = read(OUT / "results.csv")
     index = {(r["parent"], r["arm"]): r for r in rows}
     stats = Counter()
@@ -35,7 +35,7 @@ def main(OUT=OUT, revision=None, selection=None):
         results = {}
         for arm in ARMS:
             original = arm == "previous" and revision is None
-            update = lift if arm == "previous" or revision is None else revision
+            update = policy(arm, revision)
             lifted, checks = (base, []) if original else update(base, im, hits, scores)
             rec = index[parent, arm]
             target = folder / arm
@@ -52,7 +52,7 @@ def main(OUT=OUT, revision=None, selection=None):
 
             for c in saved:
                 if c["patch"]:
-                    g = apply(g, c["patch"])
+                    g = replay(g, c["patch"])
                     inspect_prefix(g)
             if not original:
                 assert elements(g) == elements(lifted)
