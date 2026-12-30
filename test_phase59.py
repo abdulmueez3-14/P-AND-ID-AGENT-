@@ -56,3 +56,22 @@ class BypassTests(unittest.TestCase):
         self.patch["remove"] = []
         with self.assertRaises(ValueError):
             apply(self.g, self.patch)
+
+    def test_budgeted_priority(self):
+        from unittest.mock import patch
+
+        from repair59 import lift
+
+        candidates = [
+            (2, 0.8, 0, [0.45, "crossing", 70, 80], [], [0, 2], True),
+            (2, 0.6, 1, [0.45, "crossing", 50, 40], [], [0, 1, 2], True),
+        ]
+        with (
+            patch("repair59.inventory", return_value=candidates),
+            patch("repair59.inspect", return_value=None),
+        ):
+            for adaptive in (False, True):
+                state, events = lift(self.g, None, [], {}, adaptive=adaptive, limit=1)
+                self.assertIs(state, self.g)
+                self.assertEqual(len(events), 1)
+                self.assertEqual(events[0]["i"], int(adaptive))

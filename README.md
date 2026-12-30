@@ -486,3 +486,19 @@ Run `python summary57.py` on [public scores](results/phase57/results.csv). Local
 The shared endpoint check added one correct junction and wire on Dataset PID 3. Every arm restored the same wire on Synthetic 97. The revised agent and fixed pipeline produced identical graphs throughout. Eight genuine edge errors provide limited evidence. The recovery gain over the previous agent was 12.5 percentage points (paired 95% interval 0 to 33.33). Zero harmful edits observed does not establish safety.
 
 Run python phase58.py summary on the public CSVs. Local reproduction uses python fresh58.py, python phase58.py benchmark and python phase58.py audit. The separate replay58.py comparison uses previously seen Phase 5.7 inputs and tests the junction stage alone. It gained five junctions and six wires with zero observed harm. Keep it separate from fresh evaluation.
+
+## Phase 5.9 · False direct links
+
+The [frozen protocol](PHASE59.md) tested replacing a direct edge only when both halves through a recovered junction passed verification. The [fresh evaluation](results/phase59/results.csv) contained 13 Dataset PID drawings and one Synthetic drawing. Three drawings accounted for all seven typed edge errors. All controllers abstained on every drawing.
+
+| Fresh outcome | Previous agent | Fixed 5.9 | Agent 5.9 |
+|---|---:|---:|---:|
+| Missing edges restored | 0/3 | 0/3 | 0/3 |
+| False edges removed | 0/4 | 0/4 | 0/4 |
+| Harmful edits | 0 | 0 | 0 |
+| Mean crossing F1 | 99.73% | 99.73% | 99.73% |
+| Mean typed edge F1 | 99.60% | 99.60% | 99.60% |
+
+All missing wires lacked a matched endpoint. Every false edge involved an unmatched predicted node. No junction reached inspection. The trial offers no evidence of safe editing or a planning advantage. The separate development comparison removed four false edges on 52 validation drawings. See LOG.md for limitations.
+
+Run python phase59.py summary and python secondary59.py for public scores. Local reproduction uses python fresh59.py, python phase59.py benchmark, python phase59.py audit and python replay59.py. Keep replay results separate from the fresh cohort.
