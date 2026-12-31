@@ -128,5 +128,5 @@ window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}}
 window.onresize=paint
 $('user').value=localStorage.getItem('reader')||'reader1'
 $('user').onchange=$('sheet').onchange=load
-api('/queue').then(q=>{if(q.length && 'baseline' in q[0]) document.querySelector('header strong').textContent='Filtered review · 5.17';q.forEach(r=>$('sheet').add(new Option(r.project+' · '+r.sheet+' ('+r.candidates+')',r.sheet)));$('sheet').selectedIndex=Math.max(0,q.findIndex(r=>Number(r.candidates)>4));load()}).catch(err)
+api('/queue').then(q=>{if(q.length && 'baseline' in q[0]) document.querySelector('header strong').textContent='Filtered review · '+(q[0].version||'5.17');q.forEach(r=>$('sheet').add(new Option(r.project+' · '+r.sheet+' ('+r.candidates+')',r.sheet)));$('sheet').selectedIndex=Math.max(0,q.findIndex(r=>Number(r.candidates)>4));load()}).catch(err)
 </script></html>

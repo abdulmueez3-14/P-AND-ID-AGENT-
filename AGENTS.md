@@ -29,6 +29,7 @@ Compare a single tool-using planner with fixed repair under matched budgets. Mea
 5.15. **Acquisition target reached locally** - 510 screened sheets in 60 project groups, including all 229 earlier sheets. Exclude variants, 54 PEFS and seven Preble County sheets with parser errors. See PHASE515.md and results/phase515. No publication rights inferred. Keep all related project sheets together.
 5.16. **Reviewer implemented, human review pending** - 10,519 suggestions across 496 of 510 sheets. Zero new verified connections toward 5,000. See PHASE516.md. Preserve source hashes, local database and independent blind review. Keep AI triage out of gold data. Keep the full queue available for omissions.
 5.17. **Filtered review implemented** - 7,718 retained proposals, separate reviewer database on port 8517. On 72 fresh crops the default hid 9/17 likely graphics and 6/44 plausible paths. See PHASE517.md. AI triage only. Reconcile deferred paths with independent readers. No training or Phase 6 yet.
+5.18. **Learned filter evaluated, targets missed** - Keep 5.17 as default. Frozen equipment detector plus learned filter retained 56/61 plausible paths with 18/86 likely graphics. Preserve all prior sampled project groups as seen. See PHASE518.md. No new human labels or Phase 6.
 6. Build Streamlit evidence review, export corrected GraphML/JSON, annotated images and traces. Audit evidence independently, analyze failures and uncertainty, review literature and draft the paper.
 
 ## Experiment contract

@@ -413,3 +413,11 @@ Ran python cad517.py, python filter517.py, python sample517.py and python summar
 On 72 fresh crops from 56 previously unsampled sheets, likely graphics fell from 17 to 8, plausible segments from 44 to 38 and uncertain from 11 to 8. This is AI triage without verified labels. Preserve deferred paths for manual checks. See PHASE517.md and results/phase517/comparison.csv.
 
 Ran python -m unittest (163 passed), ruff check . (passed), and local python data/browser517.py on an isolated database. Checked all 510 filtered batches, blind views, review, reload, manual trace and export. Started python annotate517.py --no-browser and checked both loopback queues. No model retraining or Phase 6.
+
+## Phase 5.18 | Learned evidence, targets missed
+
+Ran py -3.12 detect518.py with local detector56 weights SHA-256 db8925c4e3b3b371a7ffa5298be6a2a71ee53f6a08dfc52ed10fd1d2d9eac13d. RTX 5060 Laptop GPU, 284376064 peak allocated bytes, 15542 endpoint locations in 510 sheets. Ran .venv/Scripts/python features518.py and py -3.12 filter518.py. Trained two Extra Trees filters on 178 prior AI judgments with project-grouped calibration. Reused frozen detector weights. No new human labels.
+
+Ran sample518.py and summary518.py in the project environment. Frozen multithreaded decisions SHA-256 71d1b0e62d05194f726d01ce0968d620a63d74817c828a8ceb75d6914f5f5ca4 before visual assessment. Single-thread refit for reproducibility changed scores by at most 1.12e-16, with zero decision changes across 10,519 proposals. See results/phase518/fit.csv. Fresh sample of 120 proposals on 16 sheets from nine previously unsampled project groups. Phase 5.18 retained 56/61 plausible, 18 likely graphics and 12 uncertain. Phase 5.17 retained 58/61, 16 and 13. Post hoc sweep found no threshold meeting both targets. Keep 5.17. See PHASE518.md.
+
+Ran python -m unittest (168 passed), ruff check . (passed), data/browser518.py with a temporary history (510 batches, blind views, accept, reload, manual trace and export passed). Experimental reviewer uses port 8518. No Phase 6 work.

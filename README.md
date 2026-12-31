@@ -564,3 +564,7 @@ Run `python annotate516.py` with the local data present. The [reviewer](http://1
 ## Phase 5.17 filtered review
 
 Run `python annotate517.py` for the [filtered reviewer](http://127.0.0.1:8517/). Native PDF geometry, equipment outlines and neighboring lines reduced the first pass to 7,718 suggestions. On 72 fresh crops the filter deferred 9 of 17 likely graphics and 6 of 44 plausible segments. Keep the full 5.16 queue for omissions. [Methods and limitations](PHASE517.md) and [paired counts](results/phase517/comparison.csv) describe the AI spot-check. Human validation remains pending.
+
+## Phase 5.18 learned filter
+
+Keep Phase 5.17 as the default. In a paired check on 120 new crops, the learned filter showed 20.9% likely graphics and retained 91.8% of plausible segments. Phase 5.17 showed 18.4% and retained 95.1%. These are AI assessments. See [methods and limits](PHASE518.md) and [project results](results/phase518/comparison.csv). Run `python annotate518.py` for an isolated experimental review on port 8518.

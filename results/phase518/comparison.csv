@@ -1,0 +1,41 @@
+project,policy,all_queue,sheets_sampled,shown,plausible,graphics,uncertain
+ALL,5.16,10519,16,120,61,40,19
+ALL,5.17,7718,16,87,58,16,13
+ALL,geometry_model,8897,16,93,58,18,17
+ALL,5.18,8256,16,86,56,18,12
+Cayucos,5.16,10519,2,9,1,7,1
+Cayucos,5.17,7718,2,5,1,3,1
+Cayucos,geometry_model,8897,2,5,1,3,1
+Cayucos,5.18,8256,2,5,1,3,1
+East Greenwich,5.16,10519,2,8,5,2,1
+East Greenwich,5.17,7718,2,5,4,0,1
+East Greenwich,geometry_model,8897,2,5,4,0,1
+East Greenwich,5.18,8256,2,5,4,0,1
+Inuvik,5.16,10519,1,2,1,0,1
+Inuvik,5.17,7718,1,2,1,0,1
+Inuvik,geometry_model,8897,1,2,1,0,1
+Inuvik,5.18,8256,1,2,1,0,1
+Khurja,5.16,10519,1,6,5,1,0
+Khurja,5.17,7718,1,5,5,0,0
+Khurja,geometry_model,8897,1,6,5,1,0
+Khurja,5.18,8256,1,6,5,1,0
+King County South,5.16,10519,2,19,5,7,7
+King County South,5.17,7718,2,12,5,4,3
+King County South,geometry_model,8897,2,15,5,4,6
+King County South,5.18,8256,2,12,5,4,3
+Lacey,5.16,10519,4,29,17,8,4
+Lacey,5.17,7718,4,25,17,4,4
+Lacey,geometry_model,8897,4,25,17,4,4
+Lacey,5.18,8256,4,25,17,4,4
+Norman Wells,5.16,10519,2,14,13,1,0
+Norman Wells,5.17,7718,2,11,11,0,0
+Norman Wells,geometry_model,8897,2,12,11,1,0
+Norman Wells,5.18,8256,2,12,11,1,0
+Prairie Creek,5.16,10519,1,29,13,12,4
+Prairie Creek,5.17,7718,1,20,13,4,3
+Prairie Creek,geometry_model,8897,1,21,13,4,4
+Prairie Creek,5.18,8256,1,17,11,4,2
+Tulsa Third River,5.16,10519,1,4,1,2,1
+Tulsa Third River,5.17,7718,1,2,1,1,0
+Tulsa Third River,geometry_model,8897,1,2,1,1,0
+Tulsa Third River,5.18,8256,1,2,1,1,0
