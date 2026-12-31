@@ -1,0 +1,16 @@
+parent,arm,points,found,links,linked,proposed,wires
+Pahala/10,previous,3,1,0,0,14,11
+Pahala/10,geometry,3,3,0,0,7,2
+Pahala/10,conservative,3,0,0,0,2,0
+Pahala/11,previous,1,1,0,0,7,6
+Pahala/11,geometry,1,1,0,0,2,0
+Pahala/11,conservative,1,0,0,0,0,0
+Pahala/19,previous,1,1,0,0,8,6
+Pahala/19,geometry,1,1,0,0,2,0
+Pahala/19,conservative,1,0,0,0,1,0
+RuttanVerified/50,previous,26,21,6,3,34,8
+RuttanVerified/50,geometry,26,25,6,4,50,12
+RuttanVerified/50,conservative,26,17,6,2,25,5
+RuttanVerified/51,previous,36,22,17,5,28,9
+RuttanVerified/51,geometry,36,26,17,7,34,13
+RuttanVerified/51,conservative,36,12,17,3,14,4

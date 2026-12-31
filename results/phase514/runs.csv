@@ -1,0 +1,5 @@
+parent,arm,nodes,edges,calls,seconds,geometry_seconds,tokens,review,edits,unchanged,stop,errors
+RuttanVerified/50,fixed,149,105,11,5.046,2.9791,0,27,0,1,insufficient budget,0
+RuttanVerified/50,agent,149,105,11,16.0525,2.9791,200,27,0,1,insufficient budget,0
+RuttanVerified/51,fixed,107,80,11,1.6883,2.9073,0,22,0,1,insufficient budget,0
+RuttanVerified/51,agent,107,80,11,1.8826,2.9073,200,22,0,1,insufficient budget,0

@@ -502,3 +502,65 @@ The [frozen protocol](PHASE59.md) tested replacing a direct edge only when both 
 All missing wires lacked a matched endpoint. Every false edge involved an unmatched predicted node. No junction reached inspection. The trial offers no evidence of safe editing or a planning advantage. The separate development comparison removed four false edges on 52 validation drawings. See LOG.md for limitations.
 
 Run python phase59.py summary and python secondary59.py for public scores. Local reproduction uses python fresh59.py, python phase59.py benchmark, python phase59.py audit and python replay59.py. Keep replay results separate from the fresh cohort.
+
+## Phase 5.10 · Real industrial pilot, local only
+
+[Protocol](PHASE510.md) and [results](results/phase510/results.csv). No retraining. Across 29 real public facility sheets the frozen detector predicted 476 crossing nodes and 277 typed links. Twelve graphs contained no links. Neither controller edited any graph. A provisional visual sample on eight sheets matched 5/41 marked points and 2/20 marked links. These are positive-only checks without expert adjudication. Full industrial graph accuracy remains unknown. The earlier 99.60% typed edge F1 came from a synthetic cohort.
+
+Run python summary510.py for descriptive counts. See LOG.md for provenance and reproducibility.
+
+## Phase 5.11 · Local transfer pilot
+
+[Protocol](PHASE511.md) and [scores](results/phase511/scores.csv). Fine-tuned the Phase 5.6 network for 300 CUDA steps on 33 visually checked Virden points from five pages. Pahala supplied validation only. Ruttan was excluded from fitting. Its two pages were previously seen during the Phase 5.10 pilot.
+
+Within six selected Ruttan regions, original weights on raw inputs matched 1/23 nodes and 0/8 typed links. Contrast enhancement plus adaptation matched 17/23 and 4/8. There were two extra node predictions and one extra link. Mean per-page regional node and link F1 rose from 8.33% and 0% to 81.36% and 59.52%. These are provisional single-reviewer regions, with no independent expert review or whole-sheet accuracy claim. The production model remains unchanged.
+
+Run python summary511.py to reproduce aggregates. See LOG.md for the training and evaluation environments.
+
+## Phase 5.12 · Local expanded-region comparison
+
+[Protocol](PHASE512.md) and [per-sheet results](results/phase512/scores.csv). Fourteen manually marked regions across two previously seen Ruttan sheets contained 62 junctions and 23 typed links. All numbers here are regional estimates. Single-reader labels still require independent review.
+
+| Method | Node F1 | Connection F1 | True links | Extra links |
+|---|---:|---:|---:|---:|
+| Phase 5.11 on expanded regions | 69.38% | 40.66% | 8 | 9 |
+| Geometry plus fixed repair | 70.04% | 45.56% | 11 | 14 |
+| Geometry plus adaptive repair | 70.04% | 45.56% | 11 | 14 |
+| Exploratory stricter extraction | 57.33% | 32.47% | 5 | 4 |
+
+The main method missed the 85% connection target and increased false positives. Both controllers abstained. No checkpoint was promoted. The original six regions alone scored 59.52% under Phase 5.11 and 66.67% under Phase 5.12. Run python summary512.py to reproduce the primary comparison.
+
+## Phase 5.13 · Local segmentation experiment
+
+[Protocol](PHASE513.md) and [regional scores](results/phase513/scores.csv). Compared the frozen Phase 5.12 extractor and a U-Net foreground filter on 23 windows from two Ruttan sheets. The same samples were scored for both. Training used six manually marked Virden crops. Pahala supplied development data.
+
+| Extractor | Node F1 | Typed edge F1 | Correct links | Extra links |
+|---|---:|---:|---:|---:|
+| Phase 5.12 | 56.76% | 34.06% | 13/30 | 33 |
+| Phase 5.13 | 38.79% | 10.85% | 2/30 | 9 |
+
+The model suppressed too many true pipes. Keep Phase 5.12 as the comparison baseline. Native PDF paths supported 76/78 point markers and 30/30 link corridors. This is an independent geometric check of the same source. Engineering interpretation and completeness remain unverified. Run python summary513.py to reproduce the summary.
+
+## Phase 5.14 local PDF geometry experiment
+
+Trained on 14 real Virden crops and developed on Pahala. The comparison uses 23 previously studied regions across two Ruttan sheets. F1 is the mean of the two sheet scores.
+
+| Method | Junction F1 | Connection F1 | Correct connections | Extra connections |
+|---|---:|---:|---:|---:|
+| Preserved Phase 5.12 | 56.76% | 34.06% | 13/30 | 33 |
+| PDF lines and computer vision | 69.46% | 44.70% | 15/30 | 26 |
+| With segmentation support | 68.10% | 42.78% | 15/30 | 28 |
+
+Fixed and agent verification made no edits to the last row. Neither improved extraction. PDF lines also informed earlier annotation checks, limiting independence. See [protocol](PHASE514.md) and [per-sheet results](results/phase514/scores.csv). Run `python summary514.py` to reproduce the comparison.
+
+## Phase 5.15 local industrial collection
+
+The [inventory](results/phase515/manifest.csv) includes 510 screened industrial P&IDs in 60 project groups, up from 229. See [screening and limitations](PHASE515.md) and the [source register](results/phase515/sources.csv). Group counts do not establish the number of independent facilities.
+
+## Phase 5.16 connection annotation
+
+Run `python annotate516.py` with the local data present. The [reviewer](http://127.0.0.1:8516/) supports assisted and blind tracing. The [queue](results/phase516/queue.csv) contains 10,519 machine suggestions on 496 sheets. Fourteen sheets need fully manual tracing. Progress toward 5,000 new verified connections is **0**. See the [review guide and spot-check](PHASE516.md) before using the queue.
+
+## Phase 5.17 filtered review
+
+Run `python annotate517.py` for the [filtered reviewer](http://127.0.0.1:8517/). Native PDF geometry, equipment outlines and neighboring lines reduced the first pass to 7,718 suggestions. On 72 fresh crops the filter deferred 9 of 17 likely graphics and 6 of 44 plausible segments. Keep the full 5.16 queue for omissions. [Methods and limitations](PHASE517.md) and [paired counts](results/phase517/comparison.csv) describe the AI spot-check. Human validation remains pending.

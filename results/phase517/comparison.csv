@@ -1,0 +1,10 @@
+sample,arm,sheets,all_queue,sample_retained,plausible,graphics,uncertain
+pilot,5.16,44,10519,48,22,14,12
+pilot,strict,44,5857,32,18,6,8
+pilot,5.17,44,7718,36,21,6,9
+development,5.16,84,10519,96,58,23,15
+development,strict,84,5857,52,38,7,7
+development,5.17,84,7718,69,50,9,10
+fresh,5.16,56,10519,72,44,17,11
+fresh,strict,56,5857,45,31,7,7
+fresh,5.17,56,7718,54,38,8,8

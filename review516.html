@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Pipe review · Local workspace</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#152d36;background:#eef2f2;font:14px system-ui;display:grid;grid-template-rows:auto 1fr;height:100dvh}
+header,nav,.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header{background:#102e37;color:white;padding:14px 20px}strong{font-size:18px;margin-right:auto}
+main{display:grid;grid-template-columns:minmax(0,1fr) 292px;min-height:0}section{display:grid;grid-template-rows:auto 1fr;min-height:0}nav{padding:9px 14px}
+aside{background:white;padding:18px;overflow:auto}button,input,select,textarea,a{font:inherit;border:1px solid #c5d1d3;border-radius:6px;background:white;padding:8px 10px;color:#132e38;max-width:100%}
+button,a{cursor:pointer;text-decoration:none}button:hover,a:hover{box-shadow:inset 0 0 0 2px #37a3b6}button:disabled{opacity:.48;cursor:default}
+#accept{background:#00644e;color:white}#reject{color:#a32e24}#uncertain{color:#825106}#stage{position:relative;overflow:hidden;background:#cdd7d9}
+canvas{width:100%;height:100%;position:absolute;touch-action:none;cursor:crosshair}
+h2{font-size:17px;margin:12px 0 6px}p{line-height:1.45;color:#48606c}label{display:block;margin:13px 0 5px}
+aside select,textarea,aside button{width:100%;margin:3px 0}#error{color:#a12f25}#status{color:#03605c;font-weight:600}
+hr{border:0;border-top:1px solid #d5dfe1;margin:15px 0}#user{width:120px}#sheet{max-width:min(420px,55vw)}
+@media(max-width:700px){main{grid-template-columns:1fr;grid-template-rows:48vh auto}body{height:auto}header{padding:9px}aside{overflow:visible}}
+</style>
+<header><strong>Pipe review</strong> Reviewer <input id=user aria-label="Reviewer ID" placeholder="Reviewer ID" maxlength=40>
+<select id=sheet aria-label="Drawing"></select><a id=download download="reviewed.json">Export accepted</a></header>
+<main><section><nav><button id=forward>Next sheet</button><button id=fit>Fit sheet</button><button id=focus>Focus</button><button id=prev>←</button><button id=next>Next pending →</button><button id=toggle>Hide overlay</button><button id=draw>Draw connection</button></nav>
+<div id=stage><canvas id=c></canvas></div></section>
+<aside><small id=totals></small><hr><div id=status></div><p id=progress></p><div id=error role=alert></div>
+<h2 id=detail>Select a connection</h2><p id=evidence></p>
+<label for=kind>Line type</label><select id=kind><option value=solid>Solid</option><option value=non-solid>Non-solid</option><option value=unknown>Unresolved</option></select>
+<label for=note>Reviewer note</label><textarea id=note rows=2 maxlength=500></textarea>
+<button id=accept>Accept geometry [A]</button><button id=reject>Reject [R]</button><button id=uncertain>Uncertain [U]</button><button id=reset>Reopen [P]</button>
+<button id=discard>Discard unsaved changes</button>
+<hr><p>Scroll to zoom. Drag empty space to pan. Select a line and drag its endpoints to correct it. Draw by clicking two or more points, then choose a decision to save.</p>
+<p>Orange lines await review. Green marks accepted lines, purple marks uncertain ones. Rejected lines are gray. Blue highlights the selection.</p>
+<p>Use a unique ID starting with <b>blind-</b> to trace from a blank overlay. IDs separate local work and do not authenticate reviewers.</p>
+<p>Single-reader labels only. No engineering approvals.</p></aside></main>
+<script>
+const $=id=>document.getElementById(id),canvas=$('c'),ctx=canvas.getContext('2d')
+let data,im,index=-1,edit=null,z=1,ox=0,oy=0,drag=null,draft=null,hidden=false,busy=false,dirty=false,seq=0
+const current=()=>draft||edit,buttons=['accept','reject','uncertain','reset']
+function err(e){$('error').textContent=e?.message||e||''}
+async function api(path,opt){let r=await fetch(path,opt),x=await r.json();if(!r.ok)throw Error(x.error||'Request failed');return x}
+function paint(){
+ canvas.width=canvas.clientWidth;canvas.height=canvas.clientHeight
+ if(!im)return
+ ctx.setTransform(z,0,0,z,ox,oy);ctx.drawImage(im,0,0)
+ const colors={pending:'#ef7100',accepted:'#008957',rejected:'#8e9496',uncertain:'#8346c7'}
+ function line(edge,active){
+  let pts=edge.points;if(!pts.length)return
+  ctx.strokeStyle=active?'#0075e9':colors[edge.state];ctx.lineWidth=(active?3:2)/z
+  ctx.globalAlpha=active?.96:.6;ctx.beginPath();pts.forEach(p=>ctx.lineTo(...p));ctx.stroke()
+  if(active)for(let p of pts){ctx.beginPath();ctx.arc(...p,5/z,0,7);ctx.fillStyle='white';ctx.fill();ctx.stroke()}
+ }
+ if(!hidden){data.edges.forEach((e,i)=>{if(i!==index)line(e,false)});if(current())line(current(),true)}
+ ctx.globalAlpha=1
+}
+function frame(full=false){
+ if(!im)return
+ let pts=full?null:current()?.points
+ let [x,y,w,h]=[0,0,im.width,im.height]
+ if(pts?.length){let a=pts.map(p=>p[0]),b=pts.map(p=>p[1]);x=Math.min(...a)-130;y=Math.min(...b)-110;w=Math.max(...a)-x+130;h=Math.max(...b)-y+110}
+ z=Math.min(canvas.clientWidth/w,canvas.clientHeight/h,4);ox=(canvas.clientWidth-w*z)/2-x*z;oy=(canvas.clientHeight-h*z)/2-y*z;paint()
+}
+async function tally(){
+ let u=data.reviewer
+ try{const p=await api('/progress/'+u)
+ if(data?.reviewer===u)$('totals').textContent=p.accepted+' accepted overall · '+p.touched+' sheets touched by '+u
+ }catch(e){err(e)}
+}
+function show(){
+ let e=current(),a=data.edges
+ $('status').textContent=data.sheet+' · '+data.reviewer
+ $('progress').textContent=a.filter(e=>e.state==='accepted').length+' accepted · '+a.filter(e=>e.state==='pending').length+' pending · '+a.filter(e=>e.state==='uncertain').length+' uncertain'
+ $('detail').textContent=draft?'New connection':e?'Connection '+(index+1)+' of '+a.length:'No selection'
+ $('evidence').textContent=e?(e.origin||'manual')+' · '+e.state+(e.coverage?' · '+Math.round(e.coverage*100)+'% ink coverage':''):'Use Draw connection to add a missing path.'
+ $('kind').value=e?.kind||'solid';$('note').value=e?.note||''
+ buttons.forEach(k=>$(k).disabled=!e||busy)
+ $('reset').disabled=!!draft||!e||busy;paint()
+}
+function leave(){return !busy&&(!dirty||confirm('Discard unsaved changes?'))}
+function pick(i,focus=true){draft=null;index=i;edit=structuredClone(data.edges[i]);dirty=false;show();if(focus)frame()}
+function advance(){let a=data.edges;for(let j=1;j<=a.length;j++){let i=(index+j)%a.length;if(a[i].state==='pending'){pick(i);return}}pick(-1,false);err('No pending proposals on this sheet. Check for missing paths.')}
+async function load(){
+ const user=$('user').value.trim(),key=$('sheet').value
+ if(!leave()){if(data){$('sheet').value=data.sheet;$('user').value=data.reviewer}return}
+ const ticket=++seq
+ if(!/^[\w-]{1,40}$/.test(user)){if(data)$('user').value=data.reviewer;err('Enter a reviewer ID using letters, numbers, dashes or underscores.');return}
+ busy=true;err('Loading…')
+ try{
+  let d=await api('/view/'+key+'/'+user),i=new Image();i.src='/image/'+key;await i.decode()
+  if(ticket!==seq)return
+  data=d;im=i;tally();localStorage.setItem('reader',user);$('download').href='/export/'+user;err('');index=-1;busy=false;frame(true);advance()
+ }catch(e){err(e);im=null;data=null;paint()}finally{busy=false}
+}
+async function save(state){
+ if(!current()||busy||!im||hidden)return
+ busy=true;err('')
+ try{let edge={...current(),kind:$('kind').value,state,note:$('note').value}
+ data=await api('/save',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({edge,sheet:data.sheet,reviewer:data.reviewer,rev:data.rev})})
+ dirty=false;busy=false;tally();if(state==='pending')pick(index,false);else advance()
+ }catch(e){err(e)}finally{busy=false}
+}
+function point(e){let b=canvas.getBoundingClientRect();return [(e.clientX-b.left-ox)/z,(e.clientY-b.top-oy)/z]}
+function rounded(x,y){return [Math.max(0,Math.min(im.width-1,Math.round(x))),Math.max(0,Math.min(im.height-1,Math.round(y)))]}
+canvas.onwheel=e=>{e.preventDefault();if(!im)return;let [x,y]=point(e),s=Math.max(.04,Math.min(15,z*Math.exp(-e.deltaY*.0015)));ox+=(z-s)*x;oy+=(z-s)*y;z=s;paint()}
+canvas.onpointerdown=e=>{
+ if(!im||busy)return
+ canvas.setPointerCapture(e.pointerId)
+ let [x,y]=point(e),p=current()?.points||[]
+ let handle=p.findIndex(([a,b])=>Math.hypot(x-a,y-b)*z<9)
+ if(!hidden&&handle>=0){drag={handle};return}
+ if(!hidden&&draft&&!e.shiftKey){draft.points.push(rounded(x,y));dirty=true;paint();return}
+ let hit=-1,best=8/z
+ if(!hidden&&!e.shiftKey)data.edges.forEach((edge,i)=>edge.points.slice(1).forEach(([a,b],j)=>{
+ let [u,v]=edge.points[j],dx=a-u,dy=b-v,t=Math.min(1,Math.max(0,((x-u)*dx+(y-v)*dy)/(dx*dx+dy*dy||1))),dist=Math.hypot(x-u-t*dx,y-v-t*dy)
+ if(dist<best){hit=i;best=dist}
+ }))
+ if(hit>=0){if(leave())pick(hit,false);return}
+ drag={x:e.clientX,y:e.clientY,ox,oy}
+}
+canvas.onpointermove=e=>{if(!drag)return;if('handle' in drag){current().points[drag.handle]=rounded(...point(e));dirty=true}else{ox=drag.ox+e.clientX-drag.x;oy=drag.oy+e.clientY-drag.y}paint()}
+canvas.onpointerup=canvas.onpointercancel=()=>drag=null
+$('forward').onclick=()=>{if(!busy){let s=$('sheet');s.selectedIndex=(s.selectedIndex+1)%s.options.length;load()}}
+$('next').onclick=()=>{if(im&&leave())advance()}
+$('prev').onclick=()=>{if(im&&leave()&&data.edges.length)pick(index<=0?data.edges.length-1:index-1)}
+$('fit').onclick=()=>frame(true);$('focus').onclick=()=>frame()
+$('toggle').onclick=()=>{hidden=!hidden;$('toggle').textContent=hidden?'Show overlay':'Hide overlay';paint()}
+$('draw').onclick=()=>{if(!im||!leave())return;if(hidden)$('toggle').click();index=-1;edit=null;draft={points:[],state:'pending',kind:'solid'};dirty=false;show();err('Click each vertex. Shift-drag to pan.')}
+$('discard').onclick=()=>{dirty=false;load()}
+$('note').oninput=$('kind').onchange=()=>dirty=!!current()
+buttons.forEach((b,i)=>$(b).onclick=()=>save(['accepted','rejected','uncertain','pending'][i]))
+document.onkeydown=e=>{if(!['INPUT','TEXTAREA','SELECT'].includes(e.target.tagName)&&!e.repeat&&!e.ctrlKey&&!e.metaKey){let i='arup'.indexOf(e.key.toLowerCase());if(i>=0)$(buttons[i]).click()}}
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}}
+window.onresize=paint
+$('user').value=localStorage.getItem('reader')||'reader1'
+$('user').onchange=$('sheet').onchange=load
+api('/queue').then(q=>{if(q.length && 'baseline' in q[0]) document.querySelector('header strong').textContent='Filtered review · 5.17';q.forEach(r=>$('sheet').add(new Option(r.project+' · '+r.sheet+' ('+r.candidates+')',r.sheet)));$('sheet').selectedIndex=Math.max(0,q.findIndex(r=>Number(r.candidates)>4));load()}).catch(err)
+</script></html>

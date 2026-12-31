@@ -1,0 +1,5 @@
+# Facility-held-out detector pilot
+
+Use only Virden for adaptation and Pahala for validation. Hold both Ruttan pages out of training, validation and model selection. Prior Phase 5.10 inspected these pages, so this is a retrospective transfer test. Six visually read regions on the original Ruttan sheets were marked before adapted inference. Count bends and junctions, skip line hops, and score direct, typed links between marked points inside the same region. Ignore boundary exits. Use greedy one-to-one matching within eight pixels. The reference labels have one visual reviewer and no engineering adjudication.
+
+Compare original weights and step 300 both with and without fixed contrast enhancement and two-pixel dilation. Use the same native CUDA backend, thresholds and graph extraction throughout. Primary comparison is original raw versus adapted enhanced. No threshold fitting, controller changes or test-dependent model selection. Preserve intermediate checkpoints locally. Report counts, region F1 and drawing-paired descriptive differences. Two pages from one facility cannot support population claims.

@@ -1,0 +1,5 @@
+# Real facility pilot before retraining
+
+Freeze the Phase 5.6 detector, 0.50/0.25/0.10 graph thresholds and Phase 5.9 fixed and adaptive controllers, 12 calls each. No fitting. Use full grayscale sheets rendered at 5100 pixels wide. Include only public engineering drawings tied to a documented facility. Exclude generic web collections, synthetic diagrams and partial files. Screen normalized ink thumbnails at 0.98 against previous local PID2Graph images and preceding facility sheets. Group by facility and reserve all pages from training.
+
+The PDFs lack reference graphs. Before any inference I visually picked a convenience sample of visible line bends, tees and uninterrupted links on the raw page crops. Coordinates in landmarks510.py are provisional single-reader annotations. Use one-to-one matching within eight pixels and require matching wire type. This measures only the hit rate on sampled positives. Do not infer precision, full recall, F1, recovery, safety or agent superiority. Predictions and traces stay local. No redistribution of drawings.
